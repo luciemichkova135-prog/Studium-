@@ -1,0 +1,38 @@
+MOJE STUDIUM – PWA PRO ANDROID
+
+INSTALACE / AKTUALIZACE
+1. Rozbal ZIP.
+2. Nahraj všech 8 souborů přímo do kořenové složky GitHub Pages repozitáře a přepiš staré soubory.
+3. Proveď Commit changes a počkej na publikování GitHub Pages.
+4. Otevři již nainstalovanou aplikaci online, aby se stáhla aktualizace. Není nutné aplikaci odinstalovat ani znovu instalovat.
+
+OBSAH
+- Matematika, fyzika a chemie: 60 kapitol a 363 podtémat.
+- Výklady, ukázkové příklady, vlastní poznámky, sebehodnocení 1–5, testy a souhrnné testy kapitol.
+- Denní plán, opakování, časovač, kalendář, statistiky, osmipololetní plán a milníky.
+- Banka úloh, deník chyb, adaptivní označení obtížnosti, související témata a predikce dokončení.
+- Správa úložiště v Nastavení, selektivní mazání dat a offline cache.
+- Nově: kartičky pro aktivní vybavování, vyhledávání témat a poznámek, oblíbená témata, týdenní časový cíl, vzorcovník, orientační mapa předpokladů, SAT Math cíl/poslední cvičné skóre a EJU vlastní připravenost v matematice/fyzice/chemii, export jednoho předmětu a import vlastních úloh v JSON.
+
+NOVÉ STUDIJNÍ NÁSTROJE
+- Kartičky se tvoří z dostupných výkladů a odborného slovníčku. Jde o automaticky sestavené podněty k vybavování, nikoli o ručně ověřené flashcards.
+- Mapa předpokladů vychází z pořadí témat v osnově; není odborně validovaným grafem znalostních závislostí.
+- Vzorcovník obsahuje vybraný základní soubor vztahů. Vždy kontroluj podmínky použití a značení veličin podle učebnice.
+- SAT Math a EJU režimy slouží pro evidenci přípravy, vlastních výsledků a poznámek. SAT skóre není predikcí oficiálního výsledku. Neobsahují licencovanou ani oficiální databázi zkouškových otázek a nezaručují shodu s aktuálními požadavky.
+- Import vlastních úloh: JSON pole nebo objekt {"questions":[...]}. Každá položka může obsahovat prompt, solution, subject, topic a level (basic, advanced, challenge). Před použitím ověř správnost zadání a řešení.
+- Úlohy importované z JSON se ukládají do banky. Automaticky generované otázky k tématům jsou pomocné a nebyly všechny odborně ručně ověřeny.
+- Analýza chyb dovoluje označit příčinu chyby; neurčuje ji automaticky.
+- Týdenní cíl měří pouze čas z časovače, ne ručně zaznamenané studijní aktivity.
+- Graf vývoje znalostí zobrazuje historické vlastní známky při zaznamenaném studiu; není nezávislým testem znalostí.
+
+ZÁLOHOVÁNÍ A SOUKROMÍ
+- Všechna data zůstávají v lokálním úložišti prohlížeče v daném zařízení. Automatická synchronizace mezi zařízeními není implementována.
+- Před importem zálohy doporučujeme exportovat současná data. Import nahrazuje uloženou osnovu a související studijní data.
+- Export jednoho předmětu je určen k samostatnému uložení; import jednoho předmětu jako slučování není implementován.
+- Google Fonts nejsou nutné; při offline použití se použije systémové písmo.
+
+OMEZENÍ A OVĚŘENÍ
+- Obsah osnovy je pracovní plán, nikoli oficiální seznam požadavků EJU/MEXT/SAT.
+- Ověř aktuální požadavky EJU u JASSO a konkrétní univerzity, SAT u College Board.
+- PWA potřebuje HTTPS (např. GitHub Pages) a první načtení online, aby se uložila offline cache.
+- Data mohou být odstraněna vymazáním dat webu v prohlížeči; pravidelně zálohuj.
