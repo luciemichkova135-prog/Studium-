@@ -5593,7 +5593,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Fyzikální veličina je měřitelná vlastnost tělesa nebo děje. Vyjadřujeme ji číselnou hodnotou a jednotkou. Soustava SI má sedm základních jednotek: metr (m), kilogram (kg), sekunda (s), ampér (A), kelvin (K), mol (mol) a kandela (cd). Odvozené jednotky vznikají kombinací základních, například rychlost m/s a síla newton N = kg·m/s².",
-          "examples": "Příklad: Zápis délky 2,5 m znamená číselnou hodnotu 2,5 a jednotku metr. Síla 10 N odpovídá rozměrově 10 kg·m/s²."
+          "examples": "Ukázková úloha: Jakou jednotkou SI se měří elektrický proud?\nŘešení: Elektrický proud je základní veličina SI a jeho jednotkou je ampér.\nSprávný výsledek: ampér (A).",
+          "questions": [
+            {
+              "prompt": "Jakou jednotkou SI se měří elektrický proud?",
+              "options": [
+                "ampér (A)",
+                "volt (V)",
+                "ohm (Ω)",
+                "watt (W)"
+              ],
+              "answer": 0,
+              "explanation": "Elektrický proud je základní veličina SI a jeho jednotkou je ampér."
+            },
+            {
+              "prompt": "Jaká je jednotka síly vyjádřená v základních jednotkách SI?",
+              "options": [
+                "kg·m²/s",
+                "kg/s²",
+                "m/s²",
+                "kg·m/s²"
+              ],
+              "answer": 1,
+              "explanation": "Platí 1 N = 1 kg·m/s² podle vztahu F = ma."
+            },
+            {
+              "prompt": "Který zápis obsahuje veličinu i její jednotku?",
+              "options": [
+                "kilogram 2,5 m",
+                "2,5 kilogram za sekundu",
+                "hmotnost 2,5 kg",
+                "hmotnost 2,5"
+              ],
+              "answer": 2,
+              "explanation": "Číselná hodnota bez jednotky není úplným zápisem měření."
+            }
+          ]
         },
         {
           "title": "Převody jednotek",
@@ -5602,7 +5637,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Při převodu jednotek měníme číselnou hodnotu tak, aby fyzikální veličina zůstala stejná. U délky platí 1 km = 1000 m, u času 1 h = 3600 s. U plošných a objemových jednotek se převodní faktor umocňuje: 1 m² = 10 000 cm² a 1 m³ = 1 000 000 cm³. U složených jednotek převádíme každou část zvlášť.",
-          "examples": "Příklad: 72 km/h převedeme na m/s: 72 · 1000 / 3600 = 20 m/s. Naopak 5 m² = 5 · 10 000 = 50 000 cm²."
+          "examples": "Ukázková úloha: Převeď 3,6 km na metry.\nŘešení: 1 km = 1 000 m, tedy 3,6 · 1 000 = 3 600 m.\nSprávný výsledek: 3 600 m.",
+          "questions": [
+            {
+              "prompt": "Převeď 3,6 km na metry.",
+              "options": [
+                "3,6 m",
+                "3 600 m",
+                "360 m",
+                "36 000 m"
+              ],
+              "answer": 3,
+              "explanation": "1 km = 1 000 m, tedy 3,6 · 1 000 = 3 600 m."
+            },
+            {
+              "prompt": "Kolik sekund je 2,5 minuty?",
+              "options": [
+                "150 s",
+                "25 s",
+                "120 s",
+                "250 s"
+              ],
+              "answer": 0,
+              "explanation": "2,5 · 60 = 150 sekund."
+            },
+            {
+              "prompt": "Převeď rychlost 54 km/h na m/s.",
+              "options": [
+                "5,4 m/s",
+                "19,44 m/s",
+                "150 m/s",
+                "15 m/s"
+              ],
+              "answer": 1,
+              "explanation": "54 · 1 000 / 3 600 = 15 m/s."
+            }
+          ]
         },
         {
           "title": "Skalární a vektorové veličiny",
@@ -5611,7 +5681,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Skalární veličina má pouze velikost, například hmotnost, čas nebo teplota. Vektorová veličina má velikost i směr, například posunutí, rychlost, zrychlení a síla. Vektory znázorňujeme orientovanou úsečkou. Při sčítání vektorů používáme pravidlo rovnoběžníku nebo rozklad do kolmých složek.",
-          "examples": "Příklad: Ujdeš-li 3 m na východ a 4 m na sever, uražená dráha je 7 m, ale velikost výsledného posunutí je √(3² + 4²) = 5 m."
+          "examples": "Ukázková úloha: Která z uvedených veličin je vektorová?\nŘešení: Zrychlení má velikost i směr, proto je vektorovou veličinou.\nSprávný výsledek: zrychlení.",
+          "questions": [
+            {
+              "prompt": "Která z uvedených veličin je vektorová?",
+              "options": [
+                "čas",
+                "energie",
+                "zrychlení",
+                "teplota"
+              ],
+              "answer": 2,
+              "explanation": "Zrychlení má velikost i směr, proto je vektorovou veličinou."
+            },
+            {
+              "prompt": "Turista ujde 3 km na východ a 4 km na sever. Jak velká je jeho výsledná změna polohy?",
+              "options": [
+                "12 km",
+                "5 km",
+                "7 km",
+                "1 km"
+              ],
+              "answer": 3,
+              "explanation": "Kolmé složky se skládají Pythagorovou větou: √(3² + 4²) = 5 km."
+            },
+            {
+              "prompt": "Loď pluje 8 km na východ a pak 3 km na západ. Jaké je výsledné posunutí?",
+              "options": [
+                "5 km na východ",
+                "11 km na východ",
+                "5 km na západ",
+                "11 km na západ"
+              ],
+              "answer": 0,
+              "explanation": "Zvolíme východ jako kladný směr: 8 − 3 = 5 km."
+            }
+          ]
         },
         {
           "title": "Měření a nejistoty",
@@ -5620,7 +5725,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Každé měření má omezenou přesnost. Výsledek zapisujeme jako naměřenou hodnotu a nejistotu, například (12,4 ± 0,2) cm. Náhodné chyby způsobují rozptyl opakovaných měření; systematická chyba posouvá výsledky stejným směrem. Přesnost zvyšujeme vhodným přístrojem, opakováním měření a průměrováním, pokud jsou chyby náhodné.",
-          "examples": "Příklad: Naměříš délky 10,1 cm, 10,2 cm a 10,0 cm. Aritmetický průměr je (10,1 + 10,2 + 10,0)/3 = 10,1 cm. Samotný průměr ale neodstraňuje systematickou chybu pravítka."
+          "examples": "Ukázková úloha: Tři měření délky jsou 12,1 cm; 12,3 cm; 12,2 cm. Jaký je jejich aritmetický průměr?\nŘešení: (12,1 + 12,3 + 12,2)/3 = 12,2 cm.\nSprávný výsledek: 12,2 cm.",
+          "questions": [
+            {
+              "prompt": "Tři měření délky jsou 12,1 cm; 12,3 cm; 12,2 cm. Jaký je jejich aritmetický průměr?",
+              "options": [
+                "12,1 cm",
+                "12,3 cm",
+                "36,6 cm",
+                "12,2 cm"
+              ],
+              "answer": 1,
+              "explanation": "(12,1 + 12,3 + 12,2)/3 = 12,2 cm."
+            },
+            {
+              "prompt": "Co nejlépe popisuje systematickou chybu měření?",
+              "options": [
+                "Vždy se sama vyruší průměrováním.",
+                "Vzniká pouze překlepem při zápisu.",
+                "Opakovaně posouvá výsledek podobným směrem.",
+                "Při každém měření má náhodný směr."
+              ],
+              "answer": 2,
+              "explanation": "Systematická chyba souvisí například s chybnou kalibrací přístroje a opakovaně zkresluje výsledek."
+            },
+            {
+              "prompt": "Měřidlo má nejmenší dílek 1 mm. Který údaj je bez dalšího zdůvodnění nejpřiměřenější?",
+              "options": [
+                "0,000024 mm",
+                "24 mm",
+                "24,000 mm",
+                "24,37 mm"
+              ],
+              "answer": 3,
+              "explanation": "Zápis na celé milimetry odpovídá rozlišení stupnice; desetiny milimetru by nebyly přímo odečitatelné."
+            }
+          ]
         },
         {
           "title": "Významné číslice",
@@ -5629,7 +5769,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Významné číslice vyjadřují přesnost zápisu měřené hodnoty. Nuly před první nenulovou číslicí jsou pouze poziční; nuly za desetinnou čárkou mohou být významné. Při násobení a dělení se výsledek obvykle zaokrouhluje na tolik významných číslic, kolik jich má nejméně přesné zadání. Při sčítání a odčítání rozhoduje počet desetinných míst.",
-          "examples": "Příklad: 2,4 · 3,12 = 7,488. Protože 2,4 má dvě významné číslice, výsledek zapíšeme 7,5. Při sčítání 2,34 + 1,2 = 3,54 zaokrouhlíme na desetiny: 3,5."
+          "examples": "Ukázková úloha: Kolik významných číslic má číslo 0,00450?\nŘešení: Nuly před čtyřkou jsou pouze poziční; číslice 4, 5 a koncová desetinná nula jsou významné.\nSprávný výsledek: 3.",
+          "questions": [
+            {
+              "prompt": "Kolik významných číslic má číslo 0,00450?",
+              "options": [
+                "3",
+                "2",
+                "4",
+                "5"
+              ],
+              "answer": 0,
+              "explanation": "Nuly před čtyřkou jsou pouze poziční; číslice 4, 5 a koncová desetinná nula jsou významné."
+            },
+            {
+              "prompt": "Vypočítej 2,5 · 3,42 a výsledek zaokrouhli na správný počet významných číslic.",
+              "options": [
+                "8,55",
+                "8,5",
+                "9",
+                "8,6"
+              ],
+              "answer": 1,
+              "explanation": "Součin je 8,55. Číslo 2,5 má dvě významné číslice, proto zaokrouhlíme na 8,6."
+            },
+            {
+              "prompt": "Jak zaokrouhlíme součet 12,34 + 1,2 podle pravidla desetinných míst?",
+              "options": [
+                "13,6",
+                "14",
+                "13,5",
+                "13,54"
+              ],
+              "answer": 2,
+              "explanation": "Součet je 13,54; nejméně přesný sčítanec má jedno desetinné místo, proto 13,5."
+            }
+          ]
         },
         {
           "title": "Rozměrová analýza",
@@ -5638,7 +5813,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Rozměrová analýza kontroluje, zda mají obě strany fyzikální rovnice stejné jednotky. Například v = s/t má jednotku metr za sekundu. Nelze sčítat veličiny různých rozměrů, například délku a čas. Rozměrová kontrola odhalí některé chyby ve vzorcích, ale sama nedokáže určit číselné konstanty bez rozměru.",
-          "examples": "Příklad: Pro dráhu při rovnoměrném pohybu platí s = vt. Jednotka na pravé straně je (m/s)·s = m, tedy stejná jako jednotka dráhy."
+          "examples": "Ukázková úloha: Jaký rozměr má rychlost?\nŘešení: Rychlost v = s/t, tedy rozměr L·T⁻¹.\nSprávný výsledek: délka / čas.",
+          "questions": [
+            {
+              "prompt": "Jaký rozměr má rychlost?",
+              "options": [
+                "hmotnost / čas",
+                "délka / čas",
+                "délka · čas",
+                "čas / délka"
+              ],
+              "answer": 3,
+              "explanation": "Rychlost v = s/t, tedy rozměr L·T⁻¹."
+            },
+            {
+              "prompt": "Který vztah může být rozměrově správný pro dráhu při rovnoměrném pohybu?",
+              "options": [
+                "s = v · t",
+                "s = v/t",
+                "s = v + t",
+                "s = t/v"
+              ],
+              "answer": 0,
+              "explanation": "(m/s) · s = m, což je rozměr délky."
+            },
+            {
+              "prompt": "Jaký je rozměr součinu hmotnosti a zrychlení?",
+              "options": [
+                "energie",
+                "výkon",
+                "tlak",
+                "síla"
+              ],
+              "answer": 1,
+              "explanation": "kg · m/s² je jednotka newton, tedy rozměr síly."
+            }
+          ]
         }
       ]
     },
@@ -5653,7 +5863,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: Běžec oběhne ovál dlouhý 400 m a skončí v místě startu. Jaké je jeho posunutí?\nŘešení: Počáteční a konečná poloha jsou stejné, proto je výsledné posunutí nulové.\nSprávný výsledek: 0 m.",
+          "questions": [
+            {
+              "prompt": "Běžec oběhne ovál dlouhý 400 m a skončí v místě startu. Jaké je jeho posunutí?",
+              "options": [
+                "800 m",
+                "0 m",
+                "400 m",
+                "200 m"
+              ],
+              "answer": 3,
+              "explanation": "Počáteční a konečná poloha jsou stejné, proto je výsledné posunutí nulové."
+            },
+            {
+              "prompt": "Auto ujede 2 km na východ a 2 km na západ. Jaká je celková uražená dráha?",
+              "options": [
+                "4 km",
+                "0 km",
+                "2 km",
+                "1 km"
+              ],
+              "answer": 0,
+              "explanation": "Dráha je délka celé trajektorie: 2 + 2 = 4 km."
+            },
+            {
+              "prompt": "Který výrok správně rozlišuje dráhu a posunutí?",
+              "options": [
+                "Dráha i posunutí jsou vždy stejné.",
+                "Posunutí je vždy větší než dráha.",
+                "Dráha je vektor a posunutí skalár.",
+                "Dráha závisí na celé trase, posunutí jen na počáteční a konečné poloze."
+              ],
+              "answer": 1,
+              "explanation": "Dráha je délka trajektorie; posunutí je vektor mezi počáteční a konečnou polohou."
+            }
+          ]
         },
         {
           "title": "Rychlost a průměrná rychlost",
@@ -5662,7 +5907,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: Cyklista ujede 18 km za 1,5 h. Jaká je jeho průměrná rychlost?\nŘešení: v̄ = s/t = 18/1,5 = 12 km/h.\nSprávný výsledek: 12 km/h.",
+          "questions": [
+            {
+              "prompt": "Cyklista ujede 18 km za 1,5 h. Jaká je jeho průměrná rychlost?",
+              "options": [
+                "18 km/h",
+                "27 km/h",
+                "12 km/h",
+                "9 km/h"
+              ],
+              "answer": 2,
+              "explanation": "v̄ = s/t = 18/1,5 = 12 km/h."
+            },
+            {
+              "prompt": "Auto ujede 60 km rychlostí 30 km/h. Jak dlouho jede?",
+              "options": [
+                "3 h",
+                "2 h",
+                "0,5 h",
+                "1 h"
+              ],
+              "answer": 3,
+              "explanation": "t = s/v = 60/30 = 2 h."
+            },
+            {
+              "prompt": "Během poloviny času jede vlak 40 km/h a během druhé poloviny 60 km/h. Jaká je průměrná rychlost?",
+              "options": [
+                "50 km/h",
+                "48 km/h",
+                "60 km/h",
+                "100 km/h"
+              ],
+              "answer": 0,
+              "explanation": "Při stejných časových intervalech je průměr (40 + 60)/2 = 50 km/h."
+            }
+          ]
         },
         {
           "title": "Zrychlení",
@@ -5671,7 +5951,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: Rychlost tělesa vzroste z 4 m/s na 16 m/s za 3 s. Jaké je průměrné zrychlení?\nŘešení: a = Δv/Δt = (16 − 4)/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
+          "questions": [
+            {
+              "prompt": "Rychlost tělesa vzroste z 4 m/s na 16 m/s za 3 s. Jaké je průměrné zrychlení?",
+              "options": [
+                "3 m/s²",
+                "6 m/s²",
+                "12 m/s²",
+                "4 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a = Δv/Δt = (16 − 4)/3 = 4 m/s²."
+            },
+            {
+              "prompt": "Těleso zpomalí z 20 m/s na 8 m/s za 4 s. Jaké je jeho zrychlení?",
+              "options": [
+                "−7 m/s²",
+                "−12 m/s²",
+                "−3 m/s²",
+                "3 m/s²"
+              ],
+              "answer": 2,
+              "explanation": "a = (8 − 20)/4 = −3 m/s²; záporné znaménko značí změnu rychlosti proti kladnému směru."
+            },
+            {
+              "prompt": "Co znamená zrychlení 2 m/s² při pohybu v kladném směru?",
+              "options": [
+                "Poloha se každou sekundu zvětší o 2 m.",
+                "Rychlost se každou sekundu zvětší o 2 m/s.",
+                "Těleso urazí každou sekundu 2 m.",
+                "Rychlost je stále 2 m/s."
+              ],
+              "answer": 3,
+              "explanation": "Zrychlení udává změnu rychlosti za jednotku času."
+            }
+          ]
         },
         {
           "title": "Rovnoměrný přímočarý pohyb",
@@ -5680,7 +5995,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Rovnoměrný přímočarý pohyb“ je součástí kapitoly Kinematika. Fyzikální popis začni určením soustavy, sledované veličiny a předpokladů modelu. Potom vyber zákon, který veličiny propojuje. Vždy zapisuj jednotky, převáděj je na soustavu SI a kontroluj, zda výsledek dává fyzikální smysl. Model může být zjednodušený – například zanedbává tření, odpor vzduchu nebo rozměry tělesa.",
-          "examples": "Ukázkový postup: Při řešení úlohy k tématu „Rovnoměrný přímočarý pohyb“ nejprve napiš známé hodnoty včetně jednotek, vyznač hledanou veličinu a načrtni situaci. Vyber odpovídající fyzikální zákon, uprav vztah na hledanou veličinu a teprve potom dosazuj. Na konci uveď výsledek s jednotkou a krátce zhodnoť jeho velikost. Pokud se výsledek zdá nereálný, zkontroluj převody a předpoklady."
+          "examples": "Ukázková úloha: Vlak jede stálou rychlostí 25 m/s po dobu 12 s. Jakou dráhu ujede?\nŘešení: s = v·t = 25·12 = 300 m.\nSprávný výsledek: 300 m.",
+          "questions": [
+            {
+              "prompt": "Vlak jede stálou rychlostí 25 m/s po dobu 12 s. Jakou dráhu ujede?",
+              "options": [
+                "300 m",
+                "37 m",
+                "250 m",
+                "3 000 m"
+              ],
+              "answer": 0,
+              "explanation": "s = v·t = 25·12 = 300 m."
+            },
+            {
+              "prompt": "Chodec urazí 900 m za 15 min rovnoměrným pohybem. Jaká je rychlost v m/s?",
+              "options": [
+                "15 m/s",
+                "0,5 m/s",
+                "60 m/s",
+                "1 m/s"
+              ],
+              "answer": 1,
+              "explanation": "15 min = 900 s; v = 900/900 = 1 m/s."
+            },
+            {
+              "prompt": "Jak vypadá graf polohy v závislosti na čase při rovnoměrném pohybu?",
+              "options": [
+                "Parabola.",
+                "Kružnice.",
+                "Přímka se stálým sklonem.",
+                "Vodorovná přímka vždy."
+              ],
+              "answer": 2,
+              "explanation": "Poloha se mění lineárně s časem; sklon přímky odpovídá rychlosti."
+            }
+          ]
         },
         {
           "title": "Rovnoměrně zrychlený pohyb",
@@ -5689,7 +6039,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Rovnoměrně zrychlený pohyb“ je součástí kapitoly Kinematika. Fyzikální popis začni určením soustavy, sledované veličiny a předpokladů modelu. Potom vyber zákon, který veličiny propojuje. Vždy zapisuj jednotky, převáděj je na soustavu SI a kontroluj, zda výsledek dává fyzikální smysl. Model může být zjednodušený – například zanedbává tření, odpor vzduchu nebo rozměry tělesa.",
-          "examples": "Ukázkový postup: Při řešení úlohy k tématu „Rovnoměrně zrychlený pohyb“ nejprve napiš známé hodnoty včetně jednotek, vyznač hledanou veličinu a načrtni situaci. Vyber odpovídající fyzikální zákon, uprav vztah na hledanou veličinu a teprve potom dosazuj. Na konci uveď výsledek s jednotkou a krátce zhodnoť jeho velikost. Pokud se výsledek zdá nereálný, zkontroluj převody a předpoklady."
+          "examples": "Ukázková úloha: Těleso startuje z klidu a zrychluje 2 m/s² po dobu 5 s. Jakou rychlost získá?\nŘešení: v = v₀ + at = 0 + 2·5 = 10 m/s.\nSprávný výsledek: 10 m/s.",
+          "questions": [
+            {
+              "prompt": "Těleso startuje z klidu a zrychluje 2 m/s² po dobu 5 s. Jakou rychlost získá?",
+              "options": [
+                "20 m/s",
+                "10 m/s",
+                "2 m/s",
+                "5 m/s"
+              ],
+              "answer": 3,
+              "explanation": "v = v₀ + at = 0 + 2·5 = 10 m/s."
+            },
+            {
+              "prompt": "Auto jede 10 m/s a zrychluje 3 m/s² po dobu 4 s. Jakou rychlost má na konci?",
+              "options": [
+                "22 m/s",
+                "13 m/s",
+                "17 m/s",
+                "40 m/s"
+              ],
+              "answer": 0,
+              "explanation": "v = 10 + 3·4 = 22 m/s."
+            },
+            {
+              "prompt": "Těleso z klidu zrychluje 2 m/s² po dobu 4 s. Jakou dráhu urazí?",
+              "options": [
+                "8 m",
+                "4 m",
+                "32 m",
+                "16 m"
+              ],
+              "answer": 1,
+              "explanation": "s = ½at² = 0,5·2·4² = 16 m."
+            }
+          ]
         },
         {
           "title": "Grafy pohybu a volný pád",
@@ -5698,7 +6083,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: V grafu rychlosti na čase je vodorovná čára na hodnotě 6 m/s po dobu 5 s. Jakou dráhu těleso urazí?\nŘešení: Dráha je obsah pod grafem v–t: 6·5 = 30 m.\nSprávný výsledek: 30 m.",
+          "questions": [
+            {
+              "prompt": "V grafu rychlosti na čase je vodorovná čára na hodnotě 6 m/s po dobu 5 s. Jakou dráhu těleso urazí?",
+              "options": [
+                "1,2 m",
+                "60 m",
+                "30 m",
+                "11 m"
+              ],
+              "answer": 2,
+              "explanation": "Dráha je obsah pod grafem v–t: 6·5 = 30 m."
+            },
+            {
+              "prompt": "Těleso padá z klidu 2 s. Použij g = 10 m/s². Jakou rychlostí dopadá (zanedbej odpor vzduchu)?",
+              "options": [
+                "40 m/s",
+                "20 m/s",
+                "5 m/s",
+                "10 m/s"
+              ],
+              "answer": 3,
+              "explanation": "v = gt = 10·2 = 20 m/s."
+            },
+            {
+              "prompt": "Jaký tvar má graf rychlosti volného pádu z klidu v závislosti na čase při konstantním g?",
+              "options": [
+                "Přímka procházející počátkem.",
+                "Vodorovná přímka.",
+                "Parabola.",
+                "Klesající hyperbola."
+              ],
+              "answer": 0,
+              "explanation": "Rychlost roste podle v = gt, tedy lineárně s časem."
+            }
+          ]
         }
       ]
     },
@@ -5713,7 +6133,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Na těleso o hmotnosti 3 kg působí výsledná síla 12 N. Jaké má zrychlení?\nŘešení: Z druhého Newtonova zákona a = F/m = 12/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
+          "questions": [
+            {
+              "prompt": "Na těleso o hmotnosti 3 kg působí výsledná síla 12 N. Jaké má zrychlení?",
+              "options": [
+                "15 m/s²",
+                "36 m/s²",
+                "4 m/s²",
+                "9 m/s²"
+              ],
+              "answer": 2,
+              "explanation": "Z druhého Newtonova zákona a = F/m = 12/3 = 4 m/s²."
+            },
+            {
+              "prompt": "Těleso se pohybuje přímočaře stálou rychlostí. Jaká je výsledná síla?",
+              "options": [
+                "Musí být kladná.",
+                "0 N",
+                "Stejná jako tíha.",
+                "Závisí jen na rychlosti."
+              ],
+              "answer": 3,
+              "explanation": "Při nulovém zrychlení je podle F = ma výsledná síla nulová."
+            },
+            {
+              "prompt": "Bruslař tlačí do zábradlí silou 40 N. Jakou silou působí zábradlí na bruslaře?",
+              "options": [
+                "40 N opačným směrem",
+                "0 N",
+                "20 N stejným směrem",
+                "80 N opačným směrem"
+              ],
+              "answer": 0,
+              "explanation": "Akce a reakce mají stejnou velikost a opačný směr a působí na různá tělesa."
+            }
+          ]
         },
         {
           "title": "Síla a skládání sil",
@@ -5722,7 +6177,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Na vozík působí dvě síly stejným směrem: 7 N a 5 N. Jaká je výsledná síla?\nŘešení: Síly ve stejném směru sčítáme: 7 + 5 = 12 N.\nSprávný výsledek: 12 N.",
+          "questions": [
+            {
+              "prompt": "Na vozík působí dvě síly stejným směrem: 7 N a 5 N. Jaká je výsledná síla?",
+              "options": [
+                "2 N",
+                "35 N",
+                "0 N",
+                "12 N"
+              ],
+              "answer": 1,
+              "explanation": "Síly ve stejném směru sčítáme: 7 + 5 = 12 N."
+            },
+            {
+              "prompt": "Na těleso působí dvě opačné síly 18 N a 11 N. Jaká je výsledná síla?",
+              "options": [
+                "7 N ve směru síly 11 N",
+                "198 N",
+                "7 N ve směru síly 18 N",
+                "29 N"
+              ],
+              "answer": 2,
+              "explanation": "Při opačných směrech odečteme velikosti: 18 − 11 = 7 N."
+            },
+            {
+              "prompt": "Dvě kolmé síly mají velikosti 6 N a 8 N. Jak velká je jejich výslednice?",
+              "options": [
+                "48 N",
+                "10 N",
+                "14 N",
+                "2 N"
+              ],
+              "answer": 3,
+              "explanation": "R = √(6² + 8²) = √100 = 10 N."
+            }
+          ]
         },
         {
           "title": "Tíhová síla a normálová síla",
@@ -5731,7 +6221,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Jak velká je tíhová síla na těleso o hmotnosti 5 kg? Použij g = 10 m/s².\nŘešení: F_g = mg = 5·10 = 50 N.\nSprávný výsledek: 50 N.",
+          "questions": [
+            {
+              "prompt": "Jak velká je tíhová síla na těleso o hmotnosti 5 kg? Použij g = 10 m/s².",
+              "options": [
+                "50 N",
+                "5 N",
+                "0,5 N",
+                "500 N"
+              ],
+              "answer": 0,
+              "explanation": "F_g = mg = 5·10 = 50 N."
+            },
+            {
+              "prompt": "Kniha o tíze 12 N leží na vodorovném stole a svisle nezrychluje. Jak velká je normálová síla stolu?",
+              "options": [
+                "0 N",
+                "6 N vzhůru",
+                "24 N vzhůru",
+                "12 N vzhůru"
+              ],
+              "answer": 1,
+              "explanation": "Ve svislém směru jsou síly v rovnováze, normálová síla vyrovnává tíhu."
+            },
+            {
+              "prompt": "Kdy se normálová síla na vodorovné podložce rovná tíze?",
+              "options": [
+                "Jen když se těleso pohybuje.",
+                "Nikdy.",
+                "Když na těleso nepůsobí další svislá síla a nemá svislé zrychlení.",
+                "Vždy bez výjimky."
+              ],
+              "answer": 2,
+              "explanation": "Rovnost N = mg platí za uvedených podmínek; při tahu či tlaku navíc se může změnit."
+            }
+          ]
         },
         {
           "title": "Tření a odpor prostředí",
@@ -5740,7 +6265,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Součinitel smykového tření je 0,2 a normálová síla 50 N. Jak velká je třecí síla?\nŘešení: F_t = μN = 0,2·50 = 10 N.\nSprávný výsledek: 10 N.",
+          "questions": [
+            {
+              "prompt": "Součinitel smykového tření je 0,2 a normálová síla 50 N. Jak velká je třecí síla?",
+              "options": [
+                "250 N",
+                "10 N",
+                "2,5 N",
+                "50,2 N"
+              ],
+              "answer": 3,
+              "explanation": "F_t = μN = 0,2·50 = 10 N."
+            },
+            {
+              "prompt": "Jak se obvykle změní odpor vzduchu při výrazném zvýšení rychlosti tělesa?",
+              "options": [
+                "Zvětší se.",
+                "Zmenší se na nulu.",
+                "Zůstane vždy stejný.",
+                "Změní směr pohybu na opačný bez působení síly."
+              ],
+              "answer": 0,
+              "explanation": "Odpor vzduchu s rychlostí roste; při běžných turbulentních podmínkách přibližně s druhou mocninou rychlosti."
+            },
+            {
+              "prompt": "Těleso klouže po vodorovné podložce. Kterým směrem působí smykové tření?",
+              "options": [
+                "Vždy svisle dolů.",
+                "Vždy ve směru pohybu.",
+                "Vždy kolmo k podložce.",
+                "Proti relativnímu pohybu styčných ploch."
+              ],
+              "answer": 1,
+              "explanation": "Třecí síla brání vzájemnému posouvání dotýkajících se povrchů."
+            }
+          ]
         },
         {
           "title": "Pohyb po nakloněné rovině",
@@ -5749,7 +6309,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Těleso o hmotnosti 4 kg je na hladké nakloněné rovině se sklonem 30°. Použij g = 10 m/s² a sin 30° = 0,5. Jaká je složka tíhy po rovině?\nŘešení: F_∥ = mg sin α = 4·10·0,5 = 20 N.\nSprávný výsledek: 20 N.",
+          "questions": [
+            {
+              "prompt": "Těleso o hmotnosti 4 kg je na hladké nakloněné rovině se sklonem 30°. Použij g = 10 m/s² a sin 30° = 0,5. Jaká je složka tíhy po rovině?",
+              "options": [
+                "10 N",
+                "80 N",
+                "20 N",
+                "40 N"
+              ],
+              "answer": 2,
+              "explanation": "F_∥ = mg sin α = 4·10·0,5 = 20 N."
+            },
+            {
+              "prompt": "Jak velká je normálová síla na těleso 2 kg na hladké rovině se sklonem 60°? Použij g = 10 m/s² a cos 60° = 0,5.",
+              "options": [
+                "40 N",
+                "10 N",
+                "20 N",
+                "5 N"
+              ],
+              "answer": 3,
+              "explanation": "N = mg cos α = 2·10·0,5 = 10 N."
+            },
+            {
+              "prompt": "Proč se těleso na hladké nakloněné rovině rozjíždí dolů?",
+              "options": [
+                "Protože po rovině působí nenulová složka tíhové síly.",
+                "Protože normálová síla táhne těleso dolů.",
+                "Protože hmotnost při naklonění vzroste.",
+                "Protože na těleso přestane působit gravitace."
+              ],
+              "answer": 0,
+              "explanation": "Tíha se rozkládá na složku kolmou k rovině a složku rovnoběžnou s rovinou."
+            }
+          ]
         },
         {
           "title": "Dynamika soustav těles",
@@ -5758,7 +6353,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Dvě tělesa o hmotnostech 2 kg a 3 kg jsou spojena a táhne je výsledná vnější síla 10 N. Jaké je zrychlení soustavy?\nŘešení: Celková hmotnost je 5 kg; a = F/m = 10/5 = 2 m/s².\nSprávný výsledek: 2 m/s².",
+          "questions": [
+            {
+              "prompt": "Dvě tělesa o hmotnostech 2 kg a 3 kg jsou spojena a táhne je výsledná vnější síla 10 N. Jaké je zrychlení soustavy?",
+              "options": [
+                "5 m/s²",
+                "10 m/s²",
+                "30 m/s²",
+                "2 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "Celková hmotnost je 5 kg; a = F/m = 10/5 = 2 m/s²."
+            },
+            {
+              "prompt": "Dvě tělesa o hmotnostech 1 kg a 4 kg se pohybují společně. Jakou silou musí být urychlována soustava, aby měla zrychlení 3 m/s²?",
+              "options": [
+                "3 N",
+                "5 N",
+                "15 N",
+                "12 N"
+              ],
+              "answer": 2,
+              "explanation": "F = (1 + 4)·3 = 15 N."
+            },
+            {
+              "prompt": "Při řešení soustavy dvou spojených těles je vhodné nejprve určit:",
+              "options": [
+                "pouze objem soustavy",
+                "celkovou hmotnost a vnější výslednou sílu na soustavu",
+                "jen hmotnost těžšího tělesa",
+                "sílu mezi tělesy bez znalosti pohybu"
+              ],
+              "answer": 3,
+              "explanation": "Vnější síla a celková hmotnost určují zrychlení těžiště soustavy."
+            }
+          ]
         }
       ]
     },
@@ -5773,7 +6403,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Moment síly vyjadřuje otáčivý účinek síly: M=F·r⊥, kde r⊥ je kolmá vzdálenost přímky působení síly od osy otáčení. Pro rovnováhu tuhého tělesa musí být výsledná síla i výsledný moment nulový. Těžiště je bod, ve kterém můžeme uvažovat působení tíhové síly. Stabilita závisí na poloze těžiště a velikosti opěrné plochy.",
-          "examples": "Na páce působí síla 20 N ve vzdálenosti 0,3 m od osy. Moment je M=20·0,3=6 N·m. K vyrovnání stačí na opačné straně síla 10 N ve vzdálenosti 0,6 m, protože její moment je také 6 N·m."
+          "examples": "Ukázková úloha: Síla 20 N působí kolmo na páku ve vzdálenosti 0,3 m od osy. Jaký je moment síly?\nŘešení: M = F·r = 20·0,3 = 6 N·m.\nSprávný výsledek: 6 N·m.",
+          "questions": [
+            {
+              "prompt": "Síla 20 N působí kolmo na páku ve vzdálenosti 0,3 m od osy. Jaký je moment síly?",
+              "options": [
+                "20,3 N·m",
+                "60 N·m",
+                "0,15 N·m",
+                "6 N·m"
+              ],
+              "answer": 1,
+              "explanation": "M = F·r = 20·0,3 = 6 N·m."
+            },
+            {
+              "prompt": "Na jedné straně páky působí 10 N ve vzdálenosti 0,4 m. Jaká síla v opačné straně ve vzdálenosti 0,2 m zajistí rovnováhu?",
+              "options": [
+                "10 N",
+                "40 N",
+                "20 N",
+                "5 N"
+              ],
+              "answer": 2,
+              "explanation": "Pro rovnováhu momentů: 10·0,4 = F·0,2, tedy F = 20 N."
+            },
+            {
+              "prompt": "Kdy je tuhé těleso v rotační rovnováze kolem zvolené osy?",
+              "options": [
+                "Když je jeho hmotnost nulová.",
+                "Když je součet momentů sil kolem osy nulový.",
+                "Když na něj nepůsobí žádná síla.",
+                "Když jsou všechny síly stejně velké."
+              ],
+              "answer": 3,
+              "explanation": "Výsledný moment nulový znamená nulové úhlové zrychlení."
+            }
+          ]
         },
         {
           "title": "Těžiště a stabilita",
@@ -5782,7 +6447,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Moment síly vyjadřuje otáčivý účinek síly: M=F·r⊥, kde r⊥ je kolmá vzdálenost přímky působení síly od osy otáčení. Pro rovnováhu tuhého tělesa musí být výsledná síla i výsledný moment nulový. Těžiště je bod, ve kterém můžeme uvažovat působení tíhové síly. Stabilita závisí na poloze těžiště a velikosti opěrné plochy.",
-          "examples": "Na páce působí síla 20 N ve vzdálenosti 0,3 m od osy. Moment je M=20·0,3=6 N·m. K vyrovnání stačí na opačné straně síla 10 N ve vzdálenosti 0,6 m, protože její moment je také 6 N·m."
+          "examples": "Ukázková úloha: Kde leží těžiště homogenní tenké obdélníkové desky?\nŘešení: U homogenního obdélníku je těžiště v geometrickém středu.\nSprávný výsledek: V průsečíku úhlopříček.",
+          "questions": [
+            {
+              "prompt": "Kde leží těžiště homogenní tenké obdélníkové desky?",
+              "options": [
+                "V průsečíku úhlopříček",
+                "V jednom z rohů",
+                "V polovině delší strany",
+                "Vně desky"
+              ],
+              "answer": 0,
+              "explanation": "U homogenního obdélníku je těžiště v geometrickém středu."
+            },
+            {
+              "prompt": "Co obvykle zvýší stabilitu stojícího tělesa?",
+              "options": [
+                "Vyšší těžiště a užší základna",
+                "Menší opěrná plocha",
+                "Posunutí těžiště nad okraj základny",
+                "Širší opěrná plocha a nižší těžiště"
+              ],
+              "answer": 1,
+              "explanation": "Těleso je stabilnější, pokud svislice z těžiště zůstává uvnitř širší opěrné plochy."
+            },
+            {
+              "prompt": "Těleso se začne převracet, když:",
+              "options": [
+                "se těžiště dostane přesně do středu základny",
+                "se přestane měnit jeho poloha",
+                "svislice procházející těžištěm opustí opěrnou plochu",
+                "se jeho hmotnost zdvojnásobí"
+              ],
+              "answer": 2,
+              "explanation": "Pak tíhová síla vytváří převracející moment kolem hrany opěrné plochy."
+            }
+          ]
         },
         {
           "title": "Tlak v kapalinách",
@@ -5791,7 +6491,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Voda má hustotu přibližně 1000 kg/m³. V hloubce 2 m je hydrostatický příspěvek k tlaku p=ρgh≈1000·9,81·2=19 620 Pa. Atmosférický tlak se k němu přičítá, pokud hledáme absolutní tlak."
+          "examples": "Ukázková úloha: Jaký hydrostatický tlak vytvoří voda v hloubce 2 m? Použij ρ = 1 000 kg/m³ a g = 10 m/s².\nŘešení: p = ρgh = 1 000·10·2 = 20 000 Pa.\nSprávný výsledek: 20 000 Pa.",
+          "questions": [
+            {
+              "prompt": "Jaký hydrostatický tlak vytvoří voda v hloubce 2 m? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
+              "options": [
+                "200 000 Pa",
+                "20 000 Pa",
+                "2 000 Pa",
+                "10 000 Pa"
+              ],
+              "answer": 3,
+              "explanation": "p = ρgh = 1 000·10·2 = 20 000 Pa."
+            },
+            {
+              "prompt": "Jak se změní hydrostatický tlak, když se hloubka ve stejné kapalině zdvojnásobí?",
+              "options": [
+                "Zdvojnásobí se.",
+                "Zůstane stejný.",
+                "Zmenší se na polovinu.",
+                "Zvětší se čtyřikrát."
+              ],
+              "answer": 0,
+              "explanation": "Platí p = ρgh, takže tlak je přímo úměrný hloubce."
+            },
+            {
+              "prompt": "Na čem hydrostatický tlak v klidné kapalině závisí?",
+              "options": [
+                "Jen na tvaru nádoby.",
+                "Jen na ploše dna.",
+                "Pouze na objemu kapaliny.",
+                "Na hustotě kapaliny, tíhovém zrychlení a hloubce."
+              ],
+              "answer": 1,
+              "explanation": "Vztah p = ρgh neobsahuje tvar nádoby ani celkový objem kapaliny."
+            }
+          ]
         },
         {
           "title": "Pascalův zákon",
@@ -5800,7 +6535,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Voda má hustotu přibližně 1000 kg/m³. V hloubce 2 m je hydrostatický příspěvek k tlaku p=ρgh≈1000·9,81·2=19 620 Pa. Atmosférický tlak se k němu přičítá, pokud hledáme absolutní tlak."
+          "examples": "Ukázková úloha: Hydraulický lis má písty o plochách 5 cm² a 100 cm². Jakou silou působí větší píst, působí-li na menší síla 20 N?\nŘešení: Tlak se přenáší stejně: F₂/F₁ = S₂/S₁ = 100/5 = 20; F₂ = 400 N.\nSprávný výsledek: 400 N.",
+          "questions": [
+            {
+              "prompt": "Hydraulický lis má písty o plochách 5 cm² a 100 cm². Jakou silou působí větší píst, působí-li na menší síla 20 N?",
+              "options": [
+                "20 N",
+                "2 000 N",
+                "400 N",
+                "100 N"
+              ],
+              "answer": 2,
+              "explanation": "Tlak se přenáší stejně: F₂/F₁ = S₂/S₁ = 100/5 = 20; F₂ = 400 N."
+            },
+            {
+              "prompt": "V uzavřené kapalině vzroste tlak o 3 kPa. Jak se podle Pascalova zákona projeví změna?",
+              "options": [
+                "Tlak se přenese jen do nejbližšího pístu.",
+                "Stejný přírůstek tlaku se přenese do všech míst kapaliny.",
+                "Jen na dně nádoby.",
+                "Pouze směrem dolů."
+              ],
+              "answer": 3,
+              "explanation": "Pascalův zákon popisuje přenos změny tlaku v uzavřené kapalině."
+            },
+            {
+              "prompt": "Na píst o ploše 0,02 m² působí síla 100 N. Jaký tlak vytváří?",
+              "options": [
+                "5 000 Pa",
+                "2 000 Pa",
+                "50 Pa",
+                "500 000 Pa"
+              ],
+              "answer": 0,
+              "explanation": "p = F/S = 100/0,02 = 5 000 Pa."
+            }
+          ]
         },
         {
           "title": "Archimédův zákon",
@@ -5809,7 +6579,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Voda má hustotu přibližně 1000 kg/m³. V hloubce 2 m je hydrostatický příspěvek k tlaku p=ρgh≈1000·9,81·2=19 620 Pa. Atmosférický tlak se k němu přičítá, pokud hledáme absolutní tlak."
+          "examples": "Ukázková úloha: Jak velká je vztlaková síla na těleso, které vytlačí 0,003 m³ vody? Použij ρ = 1 000 kg/m³ a g = 10 m/s².\nŘešení: F_vz = ρgV = 1 000·10·0,003 = 30 N.\nSprávný výsledek: 30 N.",
+          "questions": [
+            {
+              "prompt": "Jak velká je vztlaková síla na těleso, které vytlačí 0,003 m³ vody? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
+              "options": [
+                "3 N",
+                "300 N",
+                "0,3 N",
+                "30 N"
+              ],
+              "answer": 1,
+              "explanation": "F_vz = ρgV = 1 000·10·0,003 = 30 N."
+            },
+            {
+              "prompt": "Těleso má tíhu 50 N a ve vodě na něj působí vztlaková síla 30 N. Jaká je výsledná síla směrem dolů?",
+              "options": [
+                "30 N",
+                "0 N",
+                "20 N",
+                "80 N"
+              ],
+              "answer": 2,
+              "explanation": "Výsledná síla = 50 − 30 = 20 N směrem dolů."
+            },
+            {
+              "prompt": "Kdy těleso v klidné kapalině plove v rovnováze?",
+              "options": [
+                "Když tíha působí vzhůru.",
+                "Když se vztlaková síla rovná tíze tělesa.",
+                "Když je vztlaková síla nulová.",
+                "Když je hustota tělesa vždy větší než hustota kapaliny."
+              ],
+              "answer": 3,
+              "explanation": "V rovnováze se svislé síly vyruší."
+            }
+          ]
         },
         {
           "title": "Proudění tekutin – základy",
@@ -5818,7 +6623,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Voda má hustotu přibližně 1000 kg/m³. V hloubce 2 m je hydrostatický příspěvek k tlaku p=ρgh≈1000·9,81·2=19 620 Pa. Atmosférický tlak se k němu přičítá, pokud hledáme absolutní tlak."
+          "examples": "Ukázková úloha: Voda proudí trubicí. Průřez se zmenší na polovinu. Jaká bude rychlost při ustáleném proudění nestlačitelné kapaliny?\nŘešení: Z rovnice kontinuity S₁v₁ = S₂v₂ plyne při poloviční ploše dvojnásobná rychlost.\nSprávný výsledek: Zdvojnásobí se..",
+          "questions": [
+            {
+              "prompt": "Voda proudí trubicí. Průřez se zmenší na polovinu. Jaká bude rychlost při ustáleném proudění nestlačitelné kapaliny?",
+              "options": [
+                "Zdvojnásobí se.",
+                "Zmenší se na polovinu.",
+                "Zůstane stejná.",
+                "Zvětší se čtyřikrát."
+              ],
+              "answer": 0,
+              "explanation": "Z rovnice kontinuity S₁v₁ = S₂v₂ plyne při poloviční ploše dvojnásobná rychlost."
+            },
+            {
+              "prompt": "Voda protéká průřezem 0,01 m² rychlostí 2 m/s. Jaký je objemový průtok?",
+              "options": [
+                "0,005 m³/s",
+                "0,01 m³/s",
+                "0,2 m³/s",
+                "0,02 m³/s"
+              ],
+              "answer": 1,
+              "explanation": "Q = S·v = 0,01·2 = 0,02 m³/s."
+            },
+            {
+              "prompt": "Co obecně vyjadřuje rovnice kontinuity pro ustálené proudění nestlačitelné kapaliny?",
+              "options": [
+                "Rychlost kapaliny nezávisí na průřezu.",
+                "Hustota kapaliny se musí měnit.",
+                "Objemový průtok je podél trubice stejný.",
+                "Tlak je v každém místě nulový."
+              ],
+              "answer": 2,
+              "explanation": "Když se zmenší průřez, musí se zvětšit rychlost, aby za čas prošel stejný objem."
+            }
+          ]
         }
       ]
     },
@@ -5833,7 +6673,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Síla 30 N posune bednu o 4 m ve směru síly. Jakou práci vykoná?\nŘešení: W = F·s = 30·4 = 120 J.\nSprávný výsledek: 120 J.",
+          "questions": [
+            {
+              "prompt": "Síla 30 N posune bednu o 4 m ve směru síly. Jakou práci vykoná?",
+              "options": [
+                "120 J",
+                "7,5 J",
+                "34 J",
+                "240 J"
+              ],
+              "answer": 0,
+              "explanation": "W = F·s = 30·4 = 120 J."
+            },
+            {
+              "prompt": "Síla 50 N působí kolmo na posunutí 3 m. Jakou práci vykoná tato síla?",
+              "options": [
+                "150 J",
+                "50 J",
+                "15 J",
+                "0 J"
+              ],
+              "answer": 1,
+              "explanation": "W = Fs cos 90° = 0; síla nemá složku ve směru posunutí."
+            },
+            {
+              "prompt": "Kdy je práce konstantní síly kladná?",
+              "options": [
+                "Když síla působí proti posunutí.",
+                "Jen když síla působí kolmo k posunutí.",
+                "Když má síla složku ve směru posunutí.",
+                "Vždy, když těleso stojí."
+              ],
+              "answer": 2,
+              "explanation": "W = Fs cos α; pro ostrý úhel mezi silou a posunutím je práce kladná."
+            }
+          ]
         },
         {
           "title": "Kinetická a potenciální energie",
@@ -5842,7 +6717,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Jakou kinetickou energii má těleso o hmotnosti 2 kg při rychlosti 3 m/s?\nŘešení: E_k = ½mv² = 0,5·2·9 = 9 J.\nSprávný výsledek: 9 J.",
+          "questions": [
+            {
+              "prompt": "Jakou kinetickou energii má těleso o hmotnosti 2 kg při rychlosti 3 m/s?",
+              "options": [
+                "3 J",
+                "9 J",
+                "6 J",
+                "18 J"
+              ],
+              "answer": 3,
+              "explanation": "E_k = ½mv² = 0,5·2·9 = 9 J."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 5 kg je ve výšce 4 m. Jakou má gravitační potenciální energii vzhledem k zemi? Použij g = 10 m/s².",
+              "options": [
+                "200 J",
+                "20 J",
+                "50 J",
+                "400 J"
+              ],
+              "answer": 0,
+              "explanation": "E_p = mgh = 5·10·4 = 200 J."
+            },
+            {
+              "prompt": "Co se stane s kinetickou energií, když se rychlost tělesa zdvojnásobí?",
+              "options": [
+                "Zdvojnásobí se.",
+                "Zůstane stejná.",
+                "Zvětší se osmkrát.",
+                "Zvětší se čtyřikrát."
+              ],
+              "answer": 1,
+              "explanation": "E_k je úměrná druhé mocnině rychlosti: (2v)² = 4v²."
+            }
+          ]
         },
         {
           "title": "Zákon zachování energie",
@@ -5851,7 +6761,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Těleso padá z výšky 5 m. Jakou rychlostí by dopadlo bez odporu vzduchu? Použij g = 10 m/s².\nŘešení: mgh = ½mv², tedy v = √(2gh) = √100 = 10 m/s.\nSprávný výsledek: 10 m/s.",
+          "questions": [
+            {
+              "prompt": "Těleso padá z výšky 5 m. Jakou rychlostí by dopadlo bez odporu vzduchu? Použij g = 10 m/s².",
+              "options": [
+                "25 m/s",
+                "50 m/s",
+                "10 m/s",
+                "5 m/s"
+              ],
+              "answer": 2,
+              "explanation": "mgh = ½mv², tedy v = √(2gh) = √100 = 10 m/s."
+            },
+            {
+              "prompt": "Kyvadlo se pohybuje z krajní polohy do nejnižší polohy. Jak se mění jeho mechanická energie při zanedbání odporu?",
+              "options": [
+                "Mění se pouze potenciální energie.",
+                "Zůstává konstantní, přeměňuje se potenciální na kinetickou.",
+                "Neustále roste.",
+                "Neustále klesá na nulu."
+              ],
+              "answer": 3,
+              "explanation": "Při konzervativním pohybu se energie přeměňuje, ale jejich součet zůstává stejný."
+            },
+            {
+              "prompt": "Proč se skutečné kyvadlo postupně zastaví?",
+              "options": [
+                "Část mechanické energie se vlivem odporu mění na vnitřní energii okolí.",
+                "Energie zcela mizí.",
+                "Gravitace přestane působit.",
+                "Hmotnost kyvadla se zmenšuje."
+              ],
+              "answer": 0,
+              "explanation": "Mechanická energie se při odporových silách nepřestává zachovávat v celkovém smyslu; přeměňuje se na jiné formy."
+            }
+          ]
         },
         {
           "title": "Výkon a účinnost",
@@ -5860,7 +6805,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Motor vykoná práci 6 000 J za 20 s. Jaký má výkon?\nŘešení: P = W/t = 6 000/20 = 300 W.\nSprávný výsledek: 300 W.",
+          "questions": [
+            {
+              "prompt": "Motor vykoná práci 6 000 J za 20 s. Jaký má výkon?",
+              "options": [
+                "120 W",
+                "3 000 W",
+                "30 W",
+                "300 W"
+              ],
+              "answer": 1,
+              "explanation": "P = W/t = 6 000/20 = 300 W."
+            },
+            {
+              "prompt": "Stroj přijme 500 J energie a užitečně předá 400 J. Jaká je jeho účinnost?",
+              "options": [
+                "80 J",
+                "125 %",
+                "80 %",
+                "20 %"
+              ],
+              "answer": 2,
+              "explanation": "η = E_užitečná/E_dodaná = 400/500 = 0,8 = 80 %."
+            },
+            {
+              "prompt": "Co znamená výkon 1 000 W?",
+              "options": [
+                "Těleso má energii přesně 1 000 J.",
+                "Za sekundu se vykoná práce 1 000 J.",
+                "Za hodinu se vykoná 1 000 J.",
+                "Působí síla 1 000 N."
+              ],
+              "answer": 3,
+              "explanation": "1 W = 1 J/s."
+            }
+          ]
         },
         {
           "title": "Pružná potenciální energie",
@@ -5869,7 +6849,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Pružina o tuhosti 200 N/m je stlačena o 0,10 m. Jaká energie je v ní uložena?\nŘešení: E = ½kx² = 0,5·200·0,1² = 1 J.\nSprávný výsledek: 1 J.",
+          "questions": [
+            {
+              "prompt": "Pružina o tuhosti 200 N/m je stlačena o 0,10 m. Jaká energie je v ní uložena?",
+              "options": [
+                "1 J",
+                "2 J",
+                "10 J",
+                "20 J"
+              ],
+              "answer": 0,
+              "explanation": "E = ½kx² = 0,5·200·0,1² = 1 J."
+            },
+            {
+              "prompt": "Jakou sílu vyvíjí pružina s tuhostí 50 N/m při prodloužení 0,20 m?",
+              "options": [
+                "2,5 N",
+                "50 N",
+                "250 N",
+                "10 N"
+              ],
+              "answer": 1,
+              "explanation": "Podle Hookova zákona F = kx = 50·0,20 = 10 N."
+            },
+            {
+              "prompt": "Jak se změní pružná potenciální energie, když se deformace pružiny zdvojnásobí?",
+              "options": [
+                "Zůstane stejná.",
+                "Zvětší se osmkrát.",
+                "Zvětší se čtyřikrát.",
+                "Zdvojnásobí se."
+              ],
+              "answer": 2,
+              "explanation": "E = ½kx², proto při dvojnásobném x vzroste energie čtyřikrát."
+            }
+          ]
         },
         {
           "title": "Energetické přeměny",
@@ -5878,7 +6893,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Elektrický ohřívač přeměňuje elektrickou energii především na jakou formu?\nŘešení: Elektrický odpor způsobuje zahřívání topného tělesa a okolí.\nSprávný výsledek: Vnitřní energii (teplo)..",
+          "questions": [
+            {
+              "prompt": "Elektrický ohřívač přeměňuje elektrickou energii především na jakou formu?",
+              "options": [
+                "Pouze kinetickou energii.",
+                "Vnitřní energii (teplo).",
+                "Gravitační potenciální energii.",
+                "Jadernou energii."
+              ],
+              "answer": 3,
+              "explanation": "Elektrický odpor způsobuje zahřívání topného tělesa a okolí."
+            },
+            {
+              "prompt": "Žárovka přijme 100 J elektrické energie a vydá 10 J světelné energie. Kolik energie se přemění na jiné formy, zejména teplo?",
+              "options": [
+                "90 J",
+                "10 J",
+                "100 J",
+                "110 J"
+              ],
+              "answer": 0,
+              "explanation": "Z bilance energie: 100 − 10 = 90 J."
+            },
+            {
+              "prompt": "Které tvrzení o přeměnách energie je správné?",
+              "options": [
+                "Energie se při tření ztrácí beze zbytku.",
+                "Účinnost stroje může být větší než 100 %.",
+                "Energie vzniká z ničeho.",
+                "Celková energie izolované soustavy zůstává zachována."
+              ],
+              "answer": 1,
+              "explanation": "Energie se může přeměňovat mezi formami, ale v izolované soustavě se její celkové množství nemění."
+            }
+          ]
         }
       ]
     },
@@ -5893,7 +6943,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Jakou hybnost má míč o hmotnosti 0,5 kg při rychlosti 8 m/s?\nŘešení: p = mv = 0,5·8 = 4 kg·m/s.\nSprávný výsledek: 4 kg·m/s.",
+          "questions": [
+            {
+              "prompt": "Jakou hybnost má míč o hmotnosti 0,5 kg při rychlosti 8 m/s?",
+              "options": [
+                "0,0625 kg·m/s",
+                "4 kg·m/s",
+                "8,5 kg·m/s",
+                "16 kg·m/s"
+              ],
+              "answer": 3,
+              "explanation": "p = mv = 0,5·8 = 4 kg·m/s."
+            },
+            {
+              "prompt": "Jakou rychlost má těleso o hmotnosti 3 kg a hybnosti 15 kg·m/s?",
+              "options": [
+                "5 m/s",
+                "45 m/s",
+                "12 m/s",
+                "0,2 m/s"
+              ],
+              "answer": 0,
+              "explanation": "v = p/m = 15/3 = 5 m/s."
+            },
+            {
+              "prompt": "Je hybnost vektorová, nebo skalární veličina?",
+              "options": [
+                "Skalární, má jen velikost.",
+                "Je vždy kladná skalární veličina.",
+                "Nemá jednotku.",
+                "Vektorová, má směr rychlosti."
+              ],
+              "answer": 1,
+              "explanation": "Hybnost p = mv a její směr je shodný se směrem rychlosti tělesa."
+            }
+          ]
         },
         {
           "title": "Impuls síly",
@@ -5902,7 +6987,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Síla 10 N působí po dobu 0,4 s. Jaký impuls síly udělí?\nŘešení: I = FΔt = 10·0,4 = 4 N·s.\nSprávný výsledek: 4 N·s.",
+          "questions": [
+            {
+              "prompt": "Síla 10 N působí po dobu 0,4 s. Jaký impuls síly udělí?",
+              "options": [
+                "10,4 N·s",
+                "0,04 N·s",
+                "4 N·s",
+                "25 N·s"
+              ],
+              "answer": 2,
+              "explanation": "I = FΔt = 10·0,4 = 4 N·s."
+            },
+            {
+              "prompt": "Hybnost tělesa se změní z 3 na 11 kg·m/s. Jak velký impuls síly na něj působil?",
+              "options": [
+                "3,7 N·s",
+                "8 N·s",
+                "14 N·s",
+                "33 N·s"
+              ],
+              "answer": 3,
+              "explanation": "Impuls se rovná změně hybnosti: Δp = 11 − 3 = 8 kg·m/s = 8 N·s."
+            },
+            {
+              "prompt": "Jak lze při stejné změně hybnosti zmenšit průměrnou sílu při nárazu?",
+              "options": [
+                "Prodloužit dobu, za kterou se hybnost změní.",
+                "Zkrátit dobu nárazu.",
+                "Zvětšit rychlost změny hybnosti.",
+                "Zmenšit hmotnost bez změny Δp a Δt."
+              ],
+              "answer": 0,
+              "explanation": "F̄ = Δp/Δt; delší doba znamená menší průměrnou sílu."
+            }
+          ]
         },
         {
           "title": "Zákon zachování hybnosti",
@@ -5911,7 +7031,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Dvě tělesa v izolované soustavě mají před dějem celkovou hybnost 6 kg·m/s. Jaká je celková hybnost po jejich vzájemném působení?\nŘešení: Bez výsledného vnějšího impulsu se celková hybnost soustavy zachovává.\nSprávný výsledek: 6 kg·m/s.",
+          "questions": [
+            {
+              "prompt": "Dvě tělesa v izolované soustavě mají před dějem celkovou hybnost 6 kg·m/s. Jaká je celková hybnost po jejich vzájemném působení?",
+              "options": [
+                "0 kg·m/s",
+                "12 kg·m/s",
+                "Záleží jen na jejich hmotnostech.",
+                "6 kg·m/s"
+              ],
+              "answer": 1,
+              "explanation": "Bez výsledného vnějšího impulsu se celková hybnost soustavy zachovává."
+            },
+            {
+              "prompt": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg. Po spojení jedou společně. Jaká je jejich rychlost?",
+              "options": [
+                "3 m/s",
+                "6 m/s",
+                "2 m/s",
+                "1 m/s"
+              ],
+              "answer": 2,
+              "explanation": "Zachování hybnosti: 2·3 + 1·0 = (2+1)v, tedy v = 2 m/s."
+            },
+            {
+              "prompt": "Kdy platí zákon zachování celkové hybnosti soustavy?",
+              "options": [
+                "Jen když mají všechna tělesa stejnou hmotnost.",
+                "Když je výsledný vnější impuls na soustavu nulový.",
+                "Vždy, i při libovolném vnějším působení.",
+                "Jen při pružné srážce."
+              ],
+              "answer": 3,
+              "explanation": "Vnitřní síly se v součtu vyruší; rozhodující je působení vnějších sil."
+            }
+          ]
         },
         {
           "title": "Dokonale pružné srážky",
@@ -5920,7 +7075,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Co se při dokonale pružné srážce zachovává?\nŘešení: Dokonale pružná srážka zachovává hybnost a kinetickou energii soustavy.\nSprávný výsledek: Celková hybnost i celková kinetická energie..",
+          "questions": [
+            {
+              "prompt": "Co se při dokonale pružné srážce zachovává?",
+              "options": [
+                "Celková hybnost i celková kinetická energie.",
+                "Jen kinetická energie.",
+                "Jen hybnost, kinetická energie se vždy ztratí.",
+                "Ani hybnost, ani kinetická energie."
+              ],
+              "answer": 0,
+              "explanation": "Dokonale pružná srážka zachovává hybnost a kinetickou energii soustavy."
+            },
+            {
+              "prompt": "Dvě stejné kuličky: první jede 2 m/s, druhá stojí. Při čelní dokonale pružné srážce si v ideálním případě vymění rychlosti. Jakou rychlost má první kulička po srážce?",
+              "options": [
+                "1 m/s",
+                "2 m/s",
+                "−2 m/s",
+                "0 m/s"
+              ],
+              "answer": 1,
+              "explanation": "U stejných hmotností při jednorozměrné dokonale pružné srážce si tělesa vymění rychlosti."
+            },
+            {
+              "prompt": "Proč nelze u dokonale pružné srážky tvrdit, že se kinetická energie vždy zmenší?",
+              "options": [
+                "Protože tělesa po srážce vždy stojí.",
+                "Protože srážka nemá dobu trvání.",
+                "Protože se celková kinetická energie zachovává.",
+                "Protože hybnost není zachována."
+              ],
+              "answer": 2,
+              "explanation": "Při dokonale pružné srážce se energie nepřemění na trvalou deformaci či teplo v celkové bilanci."
+            }
+          ]
         },
         {
           "title": "Dokonale nepružné srážky",
@@ -5929,7 +7119,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Vozík 2 kg jede rychlostí 4 m/s a narazí do stojícího vozíku 2 kg. Po srážce se spojí. Jaká je společná rychlost?\nŘešení: 2·4 + 2·0 = 4v, tedy v = 2 m/s.\nSprávný výsledek: 2 m/s.",
+          "questions": [
+            {
+              "prompt": "Vozík 2 kg jede rychlostí 4 m/s a narazí do stojícího vozíku 2 kg. Po srážce se spojí. Jaká je společná rychlost?",
+              "options": [
+                "8 m/s",
+                "2 m/s",
+                "1 m/s",
+                "4 m/s"
+              ],
+              "answer": 3,
+              "explanation": "2·4 + 2·0 = 4v, tedy v = 2 m/s."
+            },
+            {
+              "prompt": "Která veličina se při dokonale nepružné srážce v izolované soustavě zachovává?",
+              "options": [
+                "Celková hybnost",
+                "Celková kinetická energie",
+                "Rychlost každého tělesa",
+                "Mechanická energie vždy beze změny"
+              ],
+              "answer": 0,
+              "explanation": "Hybnost se zachovává, ale část kinetické energie se přemění na vnitřní energii a deformaci."
+            },
+            {
+              "prompt": "Tělesa po dokonale nepružné srážce:",
+              "options": [
+                "odrazí se se stejnou rychlostí",
+                "zastaví se vždy",
+                "vymění si hmotnosti",
+                "pohybují se společně stejnou rychlostí"
+              ],
+              "answer": 1,
+              "explanation": "Dokonale nepružná srážka znamená, že se tělesa po nárazu spojí."
+            }
+          ]
         },
         {
           "title": "Pohyby soustav těles",
@@ -5938,7 +7163,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Vozík 2 kg jede rychlostí 3 m/s a narazí do stojícího vozíku 1 kg; po dokonale nepružné srážce jedou spolu. Ze zachování hybnosti: 2·3+1·0=(2+1)v, tedy v=2 m/s."
+          "examples": "Ukázková úloha: Dvě osoby na bruslích se od sebe odrazí. Jakým směrem se budou pohybovat jejich hybnosti?\nŘešení: Při zanedbání vnějších sil je součet hybností před i po odrazu stejný.\nSprávný výsledek: V opačných směrech, aby celková hybnost zůstala zachována..",
+          "questions": [
+            {
+              "prompt": "Dvě osoby na bruslích se od sebe odrazí. Jakým směrem se budou pohybovat jejich hybnosti?",
+              "options": [
+                "Obě vždy zůstanou stát.",
+                "Směr nezávisí na zákonu zachování hybnosti.",
+                "V opačných směrech, aby celková hybnost zůstala zachována.",
+                "Obě stejným směrem."
+              ],
+              "answer": 2,
+              "explanation": "Při zanedbání vnějších sil je součet hybností před i po odrazu stejný."
+            },
+            {
+              "prompt": "Dvě osoby se odrazí z klidu. Osoba A má 40 kg a jede rychlostí 2 m/s. Jakou rychlostí opačným směrem jede osoba B o hmotnosti 80 kg?",
+              "options": [
+                "0,5 m/s",
+                "1 m/s",
+                "2 m/s",
+                "4 m/s"
+              ],
+              "answer": 3,
+              "explanation": "0 = 40·2 − 80v, tedy v = 1 m/s."
+            },
+            {
+              "prompt": "Co popisuje pohyb těžiště soustavy těles?",
+              "options": [
+                "Pohyb, který určuje výsledná vnější síla působící na soustavu.",
+                "Pouze vnitřní síly mezi tělesy.",
+                "Jen nejrychlejší těleso soustavy.",
+                "Vždy zůstává v klidu."
+              ],
+              "answer": 0,
+              "explanation": "Těžiště se pohybuje, jako by v něm byla soustředěna celá hmotnost a působila výsledná vnější síla."
+            }
+          ]
         }
       ]
     },
@@ -5953,7 +7213,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: Kolo vykoná 5 otáček za 10 s. Jaká je jeho frekvence?\nŘešení: f = N/t = 5/10 = 0,5 Hz.\nSprávný výsledek: 0,5 Hz.",
+          "questions": [
+            {
+              "prompt": "Kolo vykoná 5 otáček za 10 s. Jaká je jeho frekvence?",
+              "options": [
+                "5 Hz",
+                "50 Hz",
+                "0,5 Hz",
+                "2 Hz"
+              ],
+              "answer": 2,
+              "explanation": "f = N/t = 5/10 = 0,5 Hz."
+            },
+            {
+              "prompt": "Jaká je perioda pohybu s frekvencí 4 Hz?",
+              "options": [
+                "0,04 s",
+                "0,25 s",
+                "4 s",
+                "2 s"
+              ],
+              "answer": 3,
+              "explanation": "T = 1/f = 1/4 = 0,25 s."
+            },
+            {
+              "prompt": "Jaká je úhlová rychlost při periodě 2 s?",
+              "options": [
+                "π rad/s",
+                "2π rad/s",
+                "π/2 rad/s",
+                "4π rad/s"
+              ],
+              "answer": 0,
+              "explanation": "ω = 2π/T = 2π/2 = π rad/s."
+            }
+          ]
         },
         {
           "title": "Dostředivé zrychlení a síla",
@@ -5962,7 +7257,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Cyklista ujede 150 m za 10 s rovnoměrně. Jeho rychlost je v=150/10=15 m/s. Pokud z klidu zrychluje 2 m/s² po dobu 4 s, dosáhne v=0+2·4=8 m/s a ujede s=½·2·4²=16 m."
+          "examples": "Ukázková úloha: Těleso se pohybuje po kružnici o poloměru 2 m rychlostí 4 m/s. Jaké má dostředivé zrychlení?\nŘešení: a_d = v²/r = 16/2 = 8 m/s².\nSprávný výsledek: 8 m/s².",
+          "questions": [
+            {
+              "prompt": "Těleso se pohybuje po kružnici o poloměru 2 m rychlostí 4 m/s. Jaké má dostředivé zrychlení?",
+              "options": [
+                "2 m/s²",
+                "4 m/s²",
+                "16 m/s²",
+                "8 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a_d = v²/r = 16/2 = 8 m/s²."
+            },
+            {
+              "prompt": "Jaká dostředivá síla působí na těleso 0,5 kg při dostředivém zrychlení 8 m/s²?",
+              "options": [
+                "0,25 N",
+                "16 N",
+                "4 N",
+                "8 N"
+              ],
+              "answer": 2,
+              "explanation": "F_d = ma = 0,5·8 = 4 N."
+            },
+            {
+              "prompt": "Jakým směrem míří dostředivé zrychlení při pohybu po kružnici?",
+              "options": [
+                "Vždy svisle dolů.",
+                "Do středu kružnice.",
+                "Ve směru okamžité rychlosti.",
+                "Od středu ven."
+              ],
+              "answer": 3,
+              "explanation": "Zrychlení mění směr rychlosti a míří radiálně dovnitř."
+            }
+          ]
         },
         {
           "title": "Newtonův gravitační zákon",
@@ -5971,7 +7301,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Na vozík o hmotnosti 4 kg působí výsledná vodorovná síla 12 N. Z druhého Newtonova zákona a=F/m=12/4=3 m/s². Pokud by působilo tření 2 N proti tahu 12 N, výsledná síla by byla 10 N a zrychlení 2,5 m/s²."
+          "examples": "Ukázková úloha: Jak se změní gravitační síla mezi dvěma tělesy, když se jejich vzdálenost zdvojnásobí?\nŘešení: F = Gm₁m₂/r²; při 2r je síla 1/4 původní hodnoty.\nSprávný výsledek: Zmenší se na čtvrtinu..",
+          "questions": [
+            {
+              "prompt": "Jak se změní gravitační síla mezi dvěma tělesy, když se jejich vzdálenost zdvojnásobí?",
+              "options": [
+                "Zmenší se na čtvrtinu.",
+                "Zmenší se na polovinu.",
+                "Zdvojnásobí se.",
+                "Zůstane stejná."
+              ],
+              "answer": 0,
+              "explanation": "F = Gm₁m₂/r²; při 2r je síla 1/4 původní hodnoty."
+            },
+            {
+              "prompt": "Jak se změní gravitační síla, když se jedna z hmotností zdvojnásobí a vzdálenost zůstane stejná?",
+              "options": [
+                "Zmenší se na polovinu.",
+                "Zvětší se čtyřikrát.",
+                "Zůstane stejná.",
+                "Zdvojnásobí se."
+              ],
+              "answer": 1,
+              "explanation": "Gravitační síla je přímo úměrná každé z hmotností."
+            },
+            {
+              "prompt": "Jaký charakter má gravitační síla mezi dvěma kladnými hmotnostmi?",
+              "options": [
+                "Je nulová ve vakuu.",
+                "Závisí na elektrickém náboji.",
+                "Je vždy přitažlivá.",
+                "Je vždy odpudivá."
+              ],
+              "answer": 2,
+              "explanation": "Newtonův gravitační zákon popisuje vzájemné přitahování hmotných těles."
+            }
+          ]
         },
         {
           "title": "Gravitační pole a potenciální energie",
@@ -5980,7 +7345,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Jaká je změna gravitační potenciální energie tělesa 2 kg při zvednutí o 3 m? Použij g = 10 m/s².\nŘešení: ΔE_p = mgh = 2·10·3 = 60 J.\nSprávný výsledek: 60 J.",
+          "questions": [
+            {
+              "prompt": "Jaká je změna gravitační potenciální energie tělesa 2 kg při zvednutí o 3 m? Použij g = 10 m/s².",
+              "options": [
+                "120 J",
+                "60 J",
+                "6 J",
+                "30 J"
+              ],
+              "answer": 3,
+              "explanation": "ΔE_p = mgh = 2·10·3 = 60 J."
+            },
+            {
+              "prompt": "Jaký je gravitační potenciál v daném bodě, pokud je potenciální energie tělesa 4 kg rovna −80 J?",
+              "options": [
+                "−20 J/kg",
+                "−320 J/kg",
+                "20 J/kg",
+                "−84 J/kg"
+              ],
+              "answer": 0,
+              "explanation": "φ = E_p/m = −80/4 = −20 J/kg."
+            },
+            {
+              "prompt": "Proč se gravitační potenciální energie často volí nulová v nekonečnu?",
+              "options": [
+                "Protože gravitační síla v nekonečnu je největší.",
+                "Protože energie nemůže být záporná.",
+                "Protože nulová energie znamená nulovou hmotnost.",
+                "Je to vhodná referenční volba pro gravitační pole izolované hmotnosti."
+              ],
+              "answer": 1,
+              "explanation": "Při této volbě je potenciální energie v konečné vzdálenosti záporná a roste k nule při vzdalování."
+            }
+          ]
         },
         {
           "title": "Keplerovy zákony",
@@ -5989,7 +7389,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Při rovnoměrném pohybu po kružnici se mění směr rychlosti, proto existuje dostředivé zrychlení a=v²/r=ω²r. Úhlová rychlost ω=2π/T, kde T je perioda. Gravitační síla mezi dvěma tělesy je F=Gm₁m₂/r². Družice zůstává na oběžné dráze díky tomu, že gravitační síla poskytuje potřebnou dostředivou sílu.",
-          "examples": "Těleso obíhá po kružnici o poloměru 2 m rychlostí 4 m/s. Dostředivé zrychlení je a=v²/r=16/2=8 m/s². Při hmotnosti 0,5 kg je dostředivá síla F=ma=4 N."
+          "examples": "Ukázková úloha: Co říká Keplerův první zákon?\nŘešení: První Keplerův zákon popisuje tvar planetárních drah.\nSprávný výsledek: Planety obíhají po elipsách a Slunce leží v jednom ohnisku..",
+          "questions": [
+            {
+              "prompt": "Co říká Keplerův první zákon?",
+              "options": [
+                "Planety se pohybují konstantní rychlostí.",
+                "Doba oběhu je stejná pro všechny planety.",
+                "Planety obíhají po elipsách a Slunce leží v jednom ohnisku.",
+                "Planety obíhají po přesných kružnicích."
+              ],
+              "answer": 2,
+              "explanation": "První Keplerův zákon popisuje tvar planetárních drah."
+            },
+            {
+              "prompt": "Doba oběhu planety se zvětší. Co podle třetího Keplerova zákona platí pro její velkou poloosu dráhy?",
+              "options": [
+                "Doba oběhu nezávisí na velikosti dráhy.",
+                "Poměr T²/a³ zůstává pro oběh kolem stejného tělesa konstantní.",
+                "T/a zůstává konstantní.",
+                "T²·a³ zůstává konstantní."
+              ],
+              "answer": 3,
+              "explanation": "Třetí zákon má tvar T² ∝ a³."
+            },
+            {
+              "prompt": "Co popisuje druhý Keplerův zákon?",
+              "options": [
+                "Průvodič planety opíše za stejné časové intervaly stejné plochy.",
+                "Planeta má konstantní rychlost po celé dráze.",
+                "Všechny planety mají stejnou periodu.",
+                "Dráha planety je vždy kružnice."
+              ],
+              "answer": 0,
+              "explanation": "Planeta se pohybuje rychleji blízko Slunce a pomaleji dál od něj."
+            }
+          ]
         },
         {
           "title": "Oběžné dráhy a družice",
@@ -5998,7 +7433,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Při rovnoměrném pohybu po kružnici se mění směr rychlosti, proto existuje dostředivé zrychlení a=v²/r=ω²r. Úhlová rychlost ω=2π/T, kde T je perioda. Gravitační síla mezi dvěma tělesy je F=Gm₁m₂/r². Družice zůstává na oběžné dráze díky tomu, že gravitační síla poskytuje potřebnou dostředivou sílu.",
-          "examples": "Těleso obíhá po kružnici o poloměru 2 m rychlostí 4 m/s. Dostředivé zrychlení je a=v²/r=16/2=8 m/s². Při hmotnosti 0,5 kg je dostředivá síla F=ma=4 N."
+          "examples": "Ukázková úloha: Družice obíhá Zemi po kružnici. Co zajišťuje její dostředivé zrychlení?\nŘešení: Gravitace směřuje ke středu oběžné dráhy a zajišťuje zakřivení pohybu.\nSprávný výsledek: Gravitační síla Země..",
+          "questions": [
+            {
+              "prompt": "Družice obíhá Zemi po kružnici. Co zajišťuje její dostředivé zrychlení?",
+              "options": [
+                "Síla motoru družice působící stále vpřed.",
+                "Odpor vzduchu.",
+                "Odstředivá síla jako samostatná reálná síla.",
+                "Gravitační síla Země."
+              ],
+              "answer": 1,
+              "explanation": "Gravitace směřuje ke středu oběžné dráhy a zajišťuje zakřivení pohybu."
+            },
+            {
+              "prompt": "Co se stane s oběžnou rychlostí družice na vyšší kruhové oběžné dráze kolem Země?",
+              "options": [
+                "Zůstane stejná pro každou výšku.",
+                "Je nulová.",
+                "Je menší.",
+                "Je větší."
+              ],
+              "answer": 2,
+              "explanation": "Pro kruhovou dráhu v = √(GM/r); s rostoucím poloměrem rychlost klesá."
+            },
+            {
+              "prompt": "Proč družice na oběžné dráze nepadá přímo na Zemi?",
+              "options": [
+                "Protože ji drží vzduch.",
+                "Má dostatečnou tečnou rychlost a při volném pádu stále míjí zakřivený povrch Země.",
+                "Protože na ni gravitace nepůsobí.",
+                "Protože ve vesmíru není hmotnost."
+              ],
+              "answer": 3,
+              "explanation": "Družice je v gravitačním volném pádu, ale její vodorovný pohyb způsobuje oběh."
+            }
+          ]
         }
       ]
     },
@@ -6013,7 +7483,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Periodický pohyb“ je součástí kapitoly Kmitání. Fyzikální popis začni určením soustavy, sledované veličiny a předpokladů modelu. Potom vyber zákon, který veličiny propojuje. Vždy zapisuj jednotky, převáděj je na soustavu SI a kontroluj, zda výsledek dává fyzikální smysl. Model může být zjednodušený – například zanedbává tření, odpor vzduchu nebo rozměry tělesa.",
-          "examples": "Ukázkový postup: Při řešení úlohy k tématu „Periodický pohyb“ nejprve napiš známé hodnoty včetně jednotek, vyznač hledanou veličinu a načrtni situaci. Vyber odpovídající fyzikální zákon, uprav vztah na hledanou veličinu a teprve potom dosazuj. Na konci uveď výsledek s jednotkou a krátce zhodnoť jeho velikost. Pokud se výsledek zdá nereálný, zkontroluj převody a předpoklady."
+          "examples": "Ukázková úloha: Kyvadlo vykoná 20 kmitů za 10 s. Jaká je frekvence?\nŘešení: f = N/t = 20/10 = 2 Hz.\nSprávný výsledek: 2 Hz.",
+          "questions": [
+            {
+              "prompt": "Kyvadlo vykoná 20 kmitů za 10 s. Jaká je frekvence?",
+              "options": [
+                "0,5 Hz",
+                "10 Hz",
+                "200 Hz",
+                "2 Hz"
+              ],
+              "answer": 1,
+              "explanation": "f = N/t = 20/10 = 2 Hz."
+            },
+            {
+              "prompt": "Perioda kmitání je 0,4 s. Kolik kmitů vykoná oscilátor za 2 s?",
+              "options": [
+                "2,4",
+                "8",
+                "5",
+                "0,2"
+              ],
+              "answer": 2,
+              "explanation": "N = t/T = 2/0,4 = 5 kmitů."
+            },
+            {
+              "prompt": "Co je perioda kmitání?",
+              "options": [
+                "Rychlost v rovnovážné poloze.",
+                "Doba jednoho úplného kmitu.",
+                "Počet kmitů za sekundu.",
+                "Maximální výchylka."
+              ],
+              "answer": 3,
+              "explanation": "Perioda T je čas, za který se pohyb zopakuje."
+            }
+          ]
         },
         {
           "title": "Harmonické kmitání",
@@ -6022,7 +7527,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Periodický pohyb se opakuje po době T, která se nazývá perioda. Frekvence f=1/T udává počet kmitů za sekundu. Harmonické kmitání lze popsat x=A cos(ωt+φ), kde A je amplituda a ω=2πf. U ideální pružiny platí T=2π√(m/k), u matematického kyvadla pro malé výchylky T≈2π√(l/g). Rezonance nastává, když budicí frekvence odpovídá vlastní frekvenci soustavy.",
-          "examples": "Oscilátor vykoná 20 kmitů za 10 s. Frekvence je f=20/10=2 Hz a perioda T=1/2=0,5 s. Dvojnásobná frekvence znamená poloviční periodu."
+          "examples": "Ukázková úloha: Při harmonickém kmitání je amplituda 5 cm. Jaká je maximální velikost výchylky od rovnovážné polohy?\nŘešení: Amplituda je největší absolutní výchylka.\nSprávný výsledek: 5 cm.",
+          "questions": [
+            {
+              "prompt": "Při harmonickém kmitání je amplituda 5 cm. Jaká je maximální velikost výchylky od rovnovážné polohy?",
+              "options": [
+                "5 cm",
+                "2,5 cm",
+                "10 cm",
+                "0 cm"
+              ],
+              "answer": 0,
+              "explanation": "Amplituda je největší absolutní výchylka."
+            },
+            {
+              "prompt": "Harmonický oscilátor má amplitudu 0,10 m a úhlovou frekvenci 4 rad/s. Jaká je maximální rychlost?",
+              "options": [
+                "0,04 m/s",
+                "4 m/s",
+                "40 m/s",
+                "0,4 m/s"
+              ],
+              "answer": 1,
+              "explanation": "v_max = ωA = 4·0,10 = 0,4 m/s."
+            },
+            {
+              "prompt": "Kde má harmonický oscilátor největší velikost rychlosti?",
+              "options": [
+                "Vždy stejně velkou.",
+                "V místě největší výchylky.",
+                "V rovnovážné poloze.",
+                "V krajní poloze."
+              ],
+              "answer": 2,
+              "explanation": "Při průchodu rovnovážnou polohou je výchylka nulová a kinetická energie maximální."
+            }
+          ]
         },
         {
           "title": "Pružinový oscilátor",
@@ -6031,7 +7571,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Periodický pohyb se opakuje po době T, která se nazývá perioda. Frekvence f=1/T udává počet kmitů za sekundu. Harmonické kmitání lze popsat x=A cos(ωt+φ), kde A je amplituda a ω=2πf. U ideální pružiny platí T=2π√(m/k), u matematického kyvadla pro malé výchylky T≈2π√(l/g). Rezonance nastává, když budicí frekvence odpovídá vlastní frekvenci soustavy.",
-          "examples": "Oscilátor vykoná 20 kmitů za 10 s. Frekvence je f=20/10=2 Hz a perioda T=1/2=0,5 s. Dvojnásobná frekvence znamená poloviční periodu."
+          "examples": "Ukázková úloha: Pružina má tuhost 100 N/m a připojené těleso hmotnost 1 kg. Jaká je perioda? Použij π ≈ 3,14.\nŘešení: T = 2π√(m/k) = 2π√(1/100) = 0,2π ≈ 0,628 s.\nSprávný výsledek: 0,628 s.",
+          "questions": [
+            {
+              "prompt": "Pružina má tuhost 100 N/m a připojené těleso hmotnost 1 kg. Jaká je perioda? Použij π ≈ 3,14.",
+              "options": [
+                "1,0 s",
+                "0,628 s",
+                "0,314 s",
+                "6,28 s"
+              ],
+              "answer": 3,
+              "explanation": "T = 2π√(m/k) = 2π√(1/100) = 0,2π ≈ 0,628 s."
+            },
+            {
+              "prompt": "Jak se změní perioda pružinového oscilátoru, když se hmotnost zvětší čtyřikrát?",
+              "options": [
+                "Zvětší se dvakrát.",
+                "Zvětší se čtyřikrát.",
+                "Zmenší se dvakrát.",
+                "Zůstane stejná."
+              ],
+              "answer": 0,
+              "explanation": "T = 2π√(m/k); odmocnina ze čtyř je dvě."
+            },
+            {
+              "prompt": "Jakou sílu vyvíjí pružina s k = 80 N/m při výchylce 0,05 m?",
+              "options": [
+                "1,6 N",
+                "16 N",
+                "0,625 N",
+                "4 N"
+              ],
+              "answer": 1,
+              "explanation": "Velikost vratné síly je F = kx = 80·0,05 = 4 N, směřuje proti výchylce."
+            }
+          ]
         },
         {
           "title": "Kyvadlo",
@@ -6040,7 +7615,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Periodický pohyb se opakuje po době T, která se nazývá perioda. Frekvence f=1/T udává počet kmitů za sekundu. Harmonické kmitání lze popsat x=A cos(ωt+φ), kde A je amplituda a ω=2πf. U ideální pružiny platí T=2π√(m/k), u matematického kyvadla pro malé výchylky T≈2π√(l/g). Rezonance nastává, když budicí frekvence odpovídá vlastní frekvenci soustavy.",
-          "examples": "Oscilátor vykoná 20 kmitů za 10 s. Frekvence je f=20/10=2 Hz a perioda T=1/2=0,5 s. Dvojnásobná frekvence znamená poloviční periodu."
+          "examples": "Ukázková úloha: Matematické kyvadlo má délku přibližně 1 m. Použij g = 10 m/s² a π ≈ 3,14. Jaká je jeho perioda?\nŘešení: T = 2π√(l/g) = 2π√0,1 ≈ 1,99 s.\nSprávný výsledek: 2,0 s.",
+          "questions": [
+            {
+              "prompt": "Matematické kyvadlo má délku přibližně 1 m. Použij g = 10 m/s² a π ≈ 3,14. Jaká je jeho perioda?",
+              "options": [
+                "1,0 s",
+                "6,28 s",
+                "2,0 s",
+                "0,63 s"
+              ],
+              "answer": 2,
+              "explanation": "T = 2π√(l/g) = 2π√0,1 ≈ 1,99 s."
+            },
+            {
+              "prompt": "Jak se změní perioda matematického kyvadla, když se délka zvětší čtyřikrát?",
+              "options": [
+                "Zůstane stejná.",
+                "Zvětší se dvakrát.",
+                "Zvětší se čtyřikrát.",
+                "Zmenší se na polovinu."
+              ],
+              "answer": 3,
+              "explanation": "T = 2π√(l/g), perioda je úměrná odmocnině délky."
+            },
+            {
+              "prompt": "Na čem při malých výchylkách nezávisí perioda ideálního matematického kyvadla?",
+              "options": [
+                "Na hmotnosti závaží.",
+                "Na délce závěsu.",
+                "Na tíhovém zrychlení.",
+                "Na místě měření."
+              ],
+              "answer": 0,
+              "explanation": "Ve vztahu T = 2π√(l/g) hmotnost nevystupuje."
+            }
+          ]
         },
         {
           "title": "Energie oscilátoru",
@@ -6049,7 +7659,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Pružinový oscilátor má tuhost 200 N/m a amplitudu 0,10 m. Jaká je celková mechanická energie?\nŘešení: E = ½kA² = 0,5·200·0,01 = 1 J.\nSprávný výsledek: 1 J.",
+          "questions": [
+            {
+              "prompt": "Pružinový oscilátor má tuhost 200 N/m a amplitudu 0,10 m. Jaká je celková mechanická energie?",
+              "options": [
+                "2 J",
+                "10 J",
+                "20 J",
+                "1 J"
+              ],
+              "answer": 1,
+              "explanation": "E = ½kA² = 0,5·200·0,01 = 1 J."
+            },
+            {
+              "prompt": "Kde má ideální pružinový oscilátor největší kinetickou energii?",
+              "options": [
+                "V každém bodě stejnou.",
+                "Mimo rozsah kmitání.",
+                "V rovnovážné poloze.",
+                "V krajní poloze."
+              ],
+              "answer": 2,
+              "explanation": "V rovnovážné poloze je rychlost největší a pružná potenciální energie nejmenší."
+            },
+            {
+              "prompt": "V ideálním netlumeném oscilátoru se celková mechanická energie:",
+              "options": [
+                "mění na teplo",
+                "nemění",
+                "každou periodu zdvojnásobí",
+                "každou periodu klesne na polovinu"
+              ],
+              "answer": 3,
+              "explanation": "Energie se průběžně přelévá mezi kinetickou a potenciální formou."
+            }
+          ]
         },
         {
           "title": "Rezonance a tlumení",
@@ -6058,7 +7703,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Periodický pohyb se opakuje po době T, která se nazývá perioda. Frekvence f=1/T udává počet kmitů za sekundu. Harmonické kmitání lze popsat x=A cos(ωt+φ), kde A je amplituda a ω=2πf. U ideální pružiny platí T=2π√(m/k), u matematického kyvadla pro malé výchylky T≈2π√(l/g). Rezonance nastává, když budicí frekvence odpovídá vlastní frekvenci soustavy.",
-          "examples": "Oscilátor vykoná 20 kmitů za 10 s. Frekvence je f=20/10=2 Hz a perioda T=1/2=0,5 s. Dvojnásobná frekvence znamená poloviční periodu."
+          "examples": "Ukázková úloha: Kdy nastává výrazná rezonance nuceného kmitání?\nŘešení: Při rezonanci může amplituda výrazně vzrůst; její velikost ovlivňuje tlumení.\nSprávný výsledek: Když se budicí frekvence blíží vlastní frekvenci soustavy..",
+          "questions": [
+            {
+              "prompt": "Kdy nastává výrazná rezonance nuceného kmitání?",
+              "options": [
+                "Když se budicí frekvence blíží vlastní frekvenci soustavy.",
+                "Když je budicí frekvence nulová.",
+                "Když se soustava vůbec nevychyluje.",
+                "Když je budicí frekvence vždy dvojnásobná."
+              ],
+              "answer": 0,
+              "explanation": "Při rezonanci může amplituda výrazně vzrůst; její velikost ovlivňuje tlumení."
+            },
+            {
+              "prompt": "Co způsobuje tlumení kmitání?",
+              "options": [
+                "Růst amplitudy bez omezení.",
+                "Zvětšování hmotnosti oscilátoru.",
+                "Zánik gravitačního pole.",
+                "Postupný úbytek mechanické energie vlivem odporových sil."
+              ],
+              "answer": 1,
+              "explanation": "Energie se přeměňuje například na vnitřní energii, a amplituda proto klesá."
+            },
+            {
+              "prompt": "Jak ovlivní větší tlumení rezonanční křivku?",
+              "options": [
+                "Nemá žádný vliv.",
+                "Změní každou frekvenci na nulu.",
+                "Sníží a rozšíří rezonanční maximum.",
+                "Zvýší maximum a zúží ho."
+              ],
+              "answer": 2,
+              "explanation": "Silnější tlumení omezuje amplitudu a činí rezonanci méně ostrou."
+            }
+          ]
         }
       ]
     },
@@ -6073,7 +7753,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Teplota souvisí s tepelným stavem látky, zatímco teplo je energie předávaná kvůli rozdílu teplot. Při ohřevu bez změny skupenství platí Q=mcΔT, kde c je měrná tepelná kapacita. Při skupenské přeměně se používá Q=mL. První termodynamický zákon vyjadřuje bilanci vnitřní energie: změna energie závisí na přijatém teple a práci vykonané na soustavě (znaménková konvence musí být uvedena).",
-          "examples": "Ohřev 0,5 kg vody o 10 °C vyžaduje Q=mcΔT=0,5·4180·10=20 900 J, tedy asi 20,9 kJ. Výsledek předpokládá, že se žádné teplo neztrácí do okolí."
+          "examples": "Ukázková úloha: Převeď 27 °C na kelviny.\nŘešení: T = t + 273,15 = 27 + 273,15 = 300,15 K.\nSprávný výsledek: 300,15 K.",
+          "questions": [
+            {
+              "prompt": "Převeď 27 °C na kelviny.",
+              "options": [
+                "300,15 K",
+                "246,15 K",
+                "27 K",
+                "310,15 K"
+              ],
+              "answer": 0,
+              "explanation": "T = t + 273,15 = 27 + 273,15 = 300,15 K."
+            },
+            {
+              "prompt": "Ocelová tyč délky 2 m se zahřeje o 50 °C. Součinitel délkové roztažnosti je 12·10⁻⁶ K⁻¹. O kolik se prodlouží?",
+              "options": [
+                "0,12 mm",
+                "12 mm",
+                "2,4 mm",
+                "1,2 mm"
+              ],
+              "answer": 1,
+              "explanation": "Δl = αlΔT = 12·10⁻⁶·2·50 = 0,0012 m = 1,2 mm."
+            },
+            {
+              "prompt": "Proč se mezi kolejnicemi nechávají dilatační mezery?",
+              "options": [
+                "Aby se při ochlazení zvětšila jejich hmotnost.",
+                "Aby se zmenšil součinitel tření.",
+                "Aby se při zahřátí mohly roztáhnout bez nebezpečného vzniku velkých tlakových sil.",
+                "Aby kolejnice lépe vedly elektrický proud."
+              ],
+              "answer": 2,
+              "explanation": "Při zvýšení teploty se délka materiálu zvětšuje."
+            }
+          ]
         },
         {
           "title": "Vnitřní energie a teplo",
@@ -6082,7 +7797,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Co se stane s vnitřní energií vody, když ji zahříváme a nedochází ke změně skupenství?\nŘešení: Dodané teplo zvyšuje vnitřní energii a teplotu vody.\nSprávný výsledek: Zpravidla se zvětšuje..",
+          "questions": [
+            {
+              "prompt": "Co se stane s vnitřní energií vody, když ji zahříváme a nedochází ke změně skupenství?",
+              "options": [
+                "Mění se pouze hmotnost vody.",
+                "Zpravidla se zvětšuje.",
+                "Vždy se zmenšuje.",
+                "Zůstává vždy stejná."
+              ],
+              "answer": 3,
+              "explanation": "Dodané teplo zvyšuje vnitřní energii a teplotu vody."
+            },
+            {
+              "prompt": "Těleso přijme 2 000 J tepla a nekoná práci. Jak se změní jeho vnitřní energie?",
+              "options": [
+                "Zvýší se o 2 000 J",
+                "Sníží se o 2 000 J",
+                "Zvýší se o 1 000 J",
+                "Zůstane stejná"
+              ],
+              "answer": 0,
+              "explanation": "Při nulové práci platí ΔU = Q."
+            },
+            {
+              "prompt": "Jaký je rozdíl mezi teplem a teplotou?",
+              "options": [
+                "Jsou to dvě označení stejné veličiny.",
+                "Teplo se měří v kelvinech a teplota v joulech.",
+                "Teplota závisí pouze na hmotnosti tělesa.",
+                "Teplo je energie předávaná kvůli rozdílu teplot; teplota charakterizuje tepelný stav."
+              ],
+              "answer": 1,
+              "explanation": "Teplo je způsob přenosu energie, zatímco teplota je stavová veličina."
+            }
+          ]
         },
         {
           "title": "Měrná tepelná kapacita",
@@ -6091,7 +7841,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Teplota souvisí s tepelným stavem látky, zatímco teplo je energie předávaná kvůli rozdílu teplot. Při ohřevu bez změny skupenství platí Q=mcΔT, kde c je měrná tepelná kapacita. Při skupenské přeměně se používá Q=mL. První termodynamický zákon vyjadřuje bilanci vnitřní energie: změna energie závisí na přijatém teple a práci vykonané na soustavě (znaménková konvence musí být uvedena).",
-          "examples": "Ohřev 0,5 kg vody o 10 °C vyžaduje Q=mcΔT=0,5·4180·10=20 900 J, tedy asi 20,9 kJ. Výsledek předpokládá, že se žádné teplo neztrácí do okolí."
+          "examples": "Ukázková úloha: Kolik tepla je třeba dodat 2 kg vody, aby se ohřála o 5 °C? c = 4 200 J/(kg·K).\nŘešení: Q = mcΔT = 2·4 200·5 = 42 000 J.\nSprávný výsledek: 42 000 J.",
+          "questions": [
+            {
+              "prompt": "Kolik tepla je třeba dodat 2 kg vody, aby se ohřála o 5 °C? c = 4 200 J/(kg·K).",
+              "options": [
+                "21 000 J",
+                "84 000 J",
+                "42 000 J",
+                "4 200 J"
+              ],
+              "answer": 2,
+              "explanation": "Q = mcΔT = 2·4 200·5 = 42 000 J."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 0,5 kg přijme 1 000 J a ohřeje se o 10 °C. Jaká je jeho měrná tepelná kapacita?",
+              "options": [
+                "5 000 J/(kg·K)",
+                "200 J/(kg·K)",
+                "20 J/(kg·K)",
+                "500 J/(kg·K)"
+              ],
+              "answer": 3,
+              "explanation": "c = Q/(mΔT) = 1 000/(0,5·10) = 200 J/(kg·K)."
+            },
+            {
+              "prompt": "Které těleso potřebuje při stejné hmotnosti a stejném ohřátí více tepla?",
+              "options": [
+                "Těleso s větší měrnou tepelnou kapacitou.",
+                "Těleso s menší měrnou tepelnou kapacitou.",
+                "Vždy těleso s vyšší počáteční teplotou.",
+                "Obě vždy potřebují stejně."
+              ],
+              "answer": 0,
+              "explanation": "Z Q = mcΔT plyne přímá úměrnost dodaného tepla k c."
+            }
+          ]
         },
         {
           "title": "Skupenské přeměny",
@@ -6100,7 +7885,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Teplota souvisí s tepelným stavem látky, zatímco teplo je energie předávaná kvůli rozdílu teplot. Při ohřevu bez změny skupenství platí Q=mcΔT, kde c je měrná tepelná kapacita. Při skupenské přeměně se používá Q=mL. První termodynamický zákon vyjadřuje bilanci vnitřní energie: změna energie závisí na přijatém teple a práci vykonané na soustavě (znaménková konvence musí být uvedena).",
-          "examples": "Ohřev 0,5 kg vody o 10 °C vyžaduje Q=mcΔT=0,5·4180·10=20 900 J, tedy asi 20,9 kJ. Výsledek předpokládá, že se žádné teplo neztrácí do okolí."
+          "examples": "Ukázková úloha: Kolik tepla je třeba k roztavení 0,2 kg ledu při 0 °C? Měrné skupenské teplo tání je 334 kJ/kg.\nŘešení: Q = mL = 0,2·334 = 66,8 kJ.\nSprávný výsledek: 66,8 kJ.",
+          "questions": [
+            {
+              "prompt": "Kolik tepla je třeba k roztavení 0,2 kg ledu při 0 °C? Měrné skupenské teplo tání je 334 kJ/kg.",
+              "options": [
+                "33,4 kJ",
+                "167 kJ",
+                "668 kJ",
+                "66,8 kJ"
+              ],
+              "answer": 1,
+              "explanation": "Q = mL = 0,2·334 = 66,8 kJ."
+            },
+            {
+              "prompt": "Během varu čisté vody při stálém tlaku zůstává její teplota přibližně stejná. Kam jde dodávané teplo?",
+              "options": [
+                "Na snížení hmotnosti molekul.",
+                "Teplo se nijak nevyužívá.",
+                "Na změnu skupenství – zvětšuje se vnitřní energie související s uspořádáním částic.",
+                "Na zvyšování teploty vody bez omezení."
+              ],
+              "answer": 2,
+              "explanation": "Dodané teplo slouží k přeměně kapaliny na plyn, nikoli ke zvyšování teploty během samotného varu."
+            },
+            {
+              "prompt": "Jaký děj je opačný k vypařování?",
+              "options": [
+                "Tuhnutí",
+                "Kondenzace",
+                "Tání",
+                "Sublimace"
+              ],
+              "answer": 3,
+              "explanation": "Při kondenzaci přechází plyn do kapaliny."
+            }
+          ]
         },
         {
           "title": "První termodynamický zákon",
@@ -6109,7 +7929,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Teplota souvisí s tepelným stavem látky, zatímco teplo je energie předávaná kvůli rozdílu teplot. Při ohřevu bez změny skupenství platí Q=mcΔT, kde c je měrná tepelná kapacita. Při skupenské přeměně se používá Q=mL. První termodynamický zákon vyjadřuje bilanci vnitřní energie: změna energie závisí na přijatém teple a práci vykonané na soustavě (znaménková konvence musí být uvedena).",
-          "examples": "Ohřev 0,5 kg vody o 10 °C vyžaduje Q=mcΔT=0,5·4180·10=20 900 J, tedy asi 20,9 kJ. Výsledek předpokládá, že se žádné teplo neztrácí do okolí."
+          "examples": "Ukázková úloha: Plyn přijme teplo 500 J a vykoná práci 200 J. O kolik se změní jeho vnitřní energie?\nŘešení: Při znaménkové konvenci ΔU = Q − W: 500 − 200 = 300 J.\nSprávný výsledek: Zvýší se o 300 J.",
+          "questions": [
+            {
+              "prompt": "Plyn přijme teplo 500 J a vykoná práci 200 J. O kolik se změní jeho vnitřní energie?",
+              "options": [
+                "Zvýší se o 300 J",
+                "Zvýší se o 700 J",
+                "Sníží se o 300 J",
+                "Zůstane stejná"
+              ],
+              "answer": 0,
+              "explanation": "Při znaménkové konvenci ΔU = Q − W: 500 − 200 = 300 J."
+            },
+            {
+              "prompt": "Plyn odevzdá okolí 100 J tepla a okolí na něm vykoná práci 40 J. Jaká je změna vnitřní energie?",
+              "options": [
+                "−140 J",
+                "+60 J",
+                "+140 J",
+                "−60 J"
+              ],
+              "answer": 1,
+              "explanation": "Q = −100 J; práce vykonaná plynem W = −40 J, tedy ΔU = Q − W = −100 − (−40) = −60 J."
+            },
+            {
+              "prompt": "Co vyjadřuje první termodynamický zákon?",
+              "options": [
+                "Že teplo samovolně přechází z chladnějšího tělesa na teplejší.",
+                "Že teplota plynu je vždy konstantní.",
+                "Zákon zachování energie pro termodynamické děje.",
+                "Zákon zachování hybnosti."
+              ],
+              "answer": 2,
+              "explanation": "Změna vnitřní energie souvisí s přijatým teplem a vykonanou prací."
+            }
+          ]
         },
         {
           "title": "Tepelné stroje a účinnost",
@@ -6118,7 +7973,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Zvedneme-li těleso o hmotnosti 2 kg do výšky 1,5 m, přírůstek potenciální energie je ΔEp=mgh≈2·9,81·1,5=29,4 J. Pokud to trvá 3 s, průměrný výkon je asi 29,4/3=9,8 W."
+          "examples": "Ukázková úloha: Tepelný stroj přijme 1 000 J tepla a vykoná práci 300 J. Jaká je účinnost?\nŘešení: η = W/Q₁ = 300/1 000 = 0,30 = 30 %.\nSprávný výsledek: 30 %.",
+          "questions": [
+            {
+              "prompt": "Tepelný stroj přijme 1 000 J tepla a vykoná práci 300 J. Jaká je účinnost?",
+              "options": [
+                "300 %",
+                "30 %",
+                "3 %",
+                "70 %"
+              ],
+              "answer": 3,
+              "explanation": "η = W/Q₁ = 300/1 000 = 0,30 = 30 %."
+            },
+            {
+              "prompt": "Tepelný stroj přijme 800 J a odevzdá chladnějšímu zásobníku 500 J. Jakou práci vykoná za cyklus?",
+              "options": [
+                "300 J",
+                "500 J",
+                "800 J",
+                "1 300 J"
+              ],
+              "answer": 0,
+              "explanation": "Z bilance energie W = Q₁ − Q₂ = 800 − 500 = 300 J."
+            },
+            {
+              "prompt": "Proč nemůže tepelný stroj pracující v cyklu přeměnit veškeré přijaté teplo na práci?",
+              "options": [
+                "Protože energie není zachována.",
+                "Protože práce se měří v joulech.",
+                "Protože teplo nemůže být předáváno.",
+                "Musí část tepla předat chladnějšímu zásobníku."
+              ],
+              "answer": 1,
+              "explanation": "Druhý termodynamický zákon vylučuje stoprocentní účinnost cyklického tepelného stroje."
+            }
+          ]
         }
       ]
     },
@@ -6133,7 +8023,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Fyzikální veličina je měřitelná vlastnost, například délka, čas nebo hmotnost. V soustavě SI jsou základními jednotkami mimo jiné metr (m), kilogram (kg), sekunda (s), ampér (A) a kelvin (K). Odvozené jednotky vznikají kombinací základních, například rychlost m/s a síla newton N=kg·m/s². Při převodech násobíme mocninami deseti a sledujeme rozměr výsledku.",
-          "examples": "Převeď 72 km/h na m/s. Protože 1 km=1000 m a 1 h=3600 s, dostaneme 72·1000/3600=20 m/s. Kontrola: rychlost v metrech za sekundu má rozměr délka/čas."
+          "examples": "Ukázková úloha: Která trojice veličin popisuje stav ideálního plynu pro dané množství látky?\nŘešení: Stavová rovnice ideálního plynu propojuje p, V, T a množství látky n.\nSprávný výsledek: tlak, objem a termodynamická teplota.",
+          "questions": [
+            {
+              "prompt": "Která trojice veličin popisuje stav ideálního plynu pro dané množství látky?",
+              "options": [
+                "teplota, výkon a energie",
+                "tlak, objem a termodynamická teplota",
+                "hmotnost, barva a rychlost",
+                "síla, dráha a čas"
+              ],
+              "answer": 3,
+              "explanation": "Stavová rovnice ideálního plynu propojuje p, V, T a množství látky n."
+            },
+            {
+              "prompt": "Převeď 20 °C na termodynamickou teplotu.",
+              "options": [
+                "293,15 K",
+                "253,15 K",
+                "20 K",
+                "303,15 K"
+              ],
+              "answer": 0,
+              "explanation": "T = 20 + 273,15 = 293,15 K."
+            },
+            {
+              "prompt": "V jaké jednotce SI se měří tlak?",
+              "options": [
+                "joule (J)",
+                "kelvin (K)",
+                "mol (mol)",
+                "pascal (Pa)"
+              ],
+              "answer": 1,
+              "explanation": "1 Pa = 1 N/m²."
+            }
+          ]
         },
         {
           "title": "Boyleův zákon",
@@ -6142,7 +8067,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Stav ideálního plynu popisují tlak p, objem V, látkové množství n a termodynamická teplota T. Stavová rovnice je pV=nRT. Teplotu dosazujeme v kelvinech. Při stálé teplotě platí Boyleův zákon pV=konst.; při stálém tlaku je V/T=konst. a při stálém objemu p/T=konst. Ideální plyn je model, který zanedbává vlastní objem částic a jejich vzájemné síly mimo srážky.",
-          "examples": "Plyn má objem 2,0 l při tlaku 100 kPa. Při stejné teplotě jej stlačíme na 1,0 l. Z Boyleova zákona p₁V₁=p₂V₂ vychází p₂=100·2/1=200 kPa."
+          "examples": "Ukázková úloha: Plyn má při stálé teplotě tlak 100 kPa a objem 4 l. Jaký bude tlak při stlačení na 2 l?\nŘešení: p₁V₁ = p₂V₂, tedy p₂ = 100·4/2 = 200 kPa.\nSprávný výsledek: 200 kPa.",
+          "questions": [
+            {
+              "prompt": "Plyn má při stálé teplotě tlak 100 kPa a objem 4 l. Jaký bude tlak při stlačení na 2 l?",
+              "options": [
+                "100 kPa",
+                "400 kPa",
+                "200 kPa",
+                "50 kPa"
+              ],
+              "answer": 2,
+              "explanation": "p₁V₁ = p₂V₂, tedy p₂ = 100·4/2 = 200 kPa."
+            },
+            {
+              "prompt": "Při stálé teplotě se objem plynu zvětší třikrát. Jak se změní tlak?",
+              "options": [
+                "Klesne na devítinu.",
+                "Klesne na třetinu.",
+                "Zvětší se třikrát.",
+                "Zůstane stejný."
+              ],
+              "answer": 3,
+              "explanation": "Podle Boyleova zákona je tlak nepřímo úměrný objemu."
+            },
+            {
+              "prompt": "Jaká veličina musí zůstat konstantní, aby bylo možné použít Boyleův zákon v jednoduchém tvaru?",
+              "options": [
+                "Teplota a množství plynu",
+                "Tlak a objem",
+                "Pouze objem",
+                "Pouze tlak a hmotnost nádoby"
+              ],
+              "answer": 0,
+              "explanation": "Zákon pV = konst. platí pro dané množství plynu při stálé teplotě."
+            }
+          ]
         },
         {
           "title": "Charlesův a Gay-Lussacův zákon",
@@ -6151,7 +8111,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Stav ideálního plynu popisují tlak p, objem V, látkové množství n a termodynamická teplota T. Stavová rovnice je pV=nRT. Teplotu dosazujeme v kelvinech. Při stálé teplotě platí Boyleův zákon pV=konst.; při stálém tlaku je V/T=konst. a při stálém objemu p/T=konst. Ideální plyn je model, který zanedbává vlastní objem částic a jejich vzájemné síly mimo srážky.",
-          "examples": "Plyn má objem 2,0 l při tlaku 100 kPa. Při stejné teplotě jej stlačíme na 1,0 l. Z Boyleova zákona p₁V₁=p₂V₂ vychází p₂=100·2/1=200 kPa."
+          "examples": "Ukázková úloha: Plyn má při stálém tlaku objem 2 l a teplotu 300 K. Jaký objem bude mít při 450 K?\nŘešení: Při stálém tlaku V/T = konst.; V₂ = 2·450/300 = 3 l.\nSprávný výsledek: 3 l.",
+          "questions": [
+            {
+              "prompt": "Plyn má při stálém tlaku objem 2 l a teplotu 300 K. Jaký objem bude mít při 450 K?",
+              "options": [
+                "1,5 l",
+                "2 l",
+                "4,5 l",
+                "3 l"
+              ],
+              "answer": 1,
+              "explanation": "Při stálém tlaku V/T = konst.; V₂ = 2·450/300 = 3 l."
+            },
+            {
+              "prompt": "Plyn v pevné nádobě má tlak 100 kPa při 300 K. Jaký bude tlak při 600 K?",
+              "options": [
+                "100 kPa",
+                "400 kPa",
+                "200 kPa",
+                "50 kPa"
+              ],
+              "answer": 2,
+              "explanation": "Při stálém objemu p/T = konst.; p₂ = 100·600/300 = 200 kPa."
+            },
+            {
+              "prompt": "Proč se při plynových zákonech musí teplota dosazovat v kelvinech?",
+              "options": [
+                "Protože teplota v kelvinech může být záporná.",
+                "Protože vztahy vycházejí z termodynamické teploty měřené od absolutní nuly.",
+                "Protože kelvin je jednotka tlaku.",
+                "Protože stupně Celsia nelze převádět."
+              ],
+              "answer": 3,
+              "explanation": "Poměry p/T a V/T mají fyzikální smysl jen při použití absolutní teplotní stupnice."
+            }
+          ]
         },
         {
           "title": "Stavová rovnice ideálního plynu",
@@ -6160,7 +8155,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Stav ideálního plynu popisují tlak p, objem V, látkové množství n a termodynamická teplota T. Stavová rovnice je pV=nRT. Teplotu dosazujeme v kelvinech. Při stálé teplotě platí Boyleův zákon pV=konst.; při stálém tlaku je V/T=konst. a při stálém objemu p/T=konst. Ideální plyn je model, který zanedbává vlastní objem částic a jejich vzájemné síly mimo srážky.",
-          "examples": "Plyn má objem 2,0 l při tlaku 100 kPa. Při stejné teplotě jej stlačíme na 1,0 l. Z Boyleova zákona p₁V₁=p₂V₂ vychází p₂=100·2/1=200 kPa."
+          "examples": "Ukázková úloha: Kolik molů ideálního plynu je v objemu 0,024 m³ při tlaku 100 000 Pa a teplotě 300 K? Použij R = 8,31 J/(mol·K).\nŘešení: n = pV/(RT) = 100 000·0,024/(8,31·300) ≈ 0,962 mol.\nSprávný výsledek: 0,96 mol.",
+          "questions": [
+            {
+              "prompt": "Kolik molů ideálního plynu je v objemu 0,024 m³ při tlaku 100 000 Pa a teplotě 300 K? Použij R = 8,31 J/(mol·K).",
+              "options": [
+                "0,96 mol",
+                "0,096 mol",
+                "9,6 mol",
+                "96 mol"
+              ],
+              "answer": 0,
+              "explanation": "n = pV/(RT) = 100 000·0,024/(8,31·300) ≈ 0,962 mol."
+            },
+            {
+              "prompt": "Jaký objem zaujímá 1 mol ideálního plynu při 300 K a tlaku 100 kPa? Použij R = 8,31 J/(mol·K).",
+              "options": [
+                "0,00249 m³",
+                "0,249 m³",
+                "2,49 m³",
+                "0,0249 m³"
+              ],
+              "answer": 1,
+              "explanation": "V = nRT/p = 1·8,31·300/100 000 ≈ 0,0249 m³."
+            },
+            {
+              "prompt": "Který zápis je stavovou rovnicí ideálního plynu?",
+              "options": [
+                "pV = n/R T",
+                "p/T = nRV",
+                "pV = nRT",
+                "p + V = nRT"
+              ],
+              "answer": 2,
+              "explanation": "Rovnice propojuje tlak, objem, látkové množství a termodynamickou teplotu."
+            }
+          ]
         },
         {
           "title": "Kinetická teorie plynů",
@@ -6169,7 +8199,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Stav ideálního plynu popisují tlak p, objem V, látkové množství n a termodynamická teplota T. Stavová rovnice je pV=nRT. Teplotu dosazujeme v kelvinech. Při stálé teplotě platí Boyleův zákon pV=konst.; při stálém tlaku je V/T=konst. a při stálém objemu p/T=konst. Ideální plyn je model, který zanedbává vlastní objem částic a jejich vzájemné síly mimo srážky.",
-          "examples": "Plyn má objem 2,0 l při tlaku 100 kPa. Při stejné teplotě jej stlačíme na 1,0 l. Z Boyleova zákona p₁V₁=p₂V₂ vychází p₂=100·2/1=200 kPa."
+          "examples": "Ukázková úloha: Co podle kinetické teorie souvisí s termodynamickou teplotou ideálního plynu?\nŘešení: Vyšší teplota znamená větší střední translační kinetickou energii částic.\nSprávný výsledek: Střední kinetická energie neuspořádaného posuvného pohybu částic..",
+          "questions": [
+            {
+              "prompt": "Co podle kinetické teorie souvisí s termodynamickou teplotou ideálního plynu?",
+              "options": [
+                "Objem molekul se musí zvětšit.",
+                "Střední kinetická energie neuspořádaného posuvného pohybu částic.",
+                "Hmotnost jednotlivých molekul se zvětšuje.",
+                "Molekuly přestávají narážet do stěn."
+              ],
+              "answer": 3,
+              "explanation": "Vyšší teplota znamená větší střední translační kinetickou energii částic."
+            },
+            {
+              "prompt": "Jak se změní střední kinetická energie částic ideálního plynu, když se absolutní teplota zdvojnásobí?",
+              "options": [
+                "Zdvojnásobí se.",
+                "Zvětší se čtyřikrát.",
+                "Zmenší se na polovinu.",
+                "Zůstane stejná."
+              ],
+              "answer": 0,
+              "explanation": "Střední translační kinetická energie je přímo úměrná termodynamické teplotě."
+            },
+            {
+              "prompt": "Čím vzniká tlak ideálního plynu na stěny nádoby?",
+              "options": [
+                "Přitažlivostí mezi stěnami nádoby.",
+                "Tíhou samotné nádoby.",
+                "Tím, že částice stojí na místě.",
+                "Nárazy částic plynu do stěn."
+              ],
+              "answer": 1,
+              "explanation": "Mnoho nárazů částic předává stěně hybnost a vytváří makroskopický tlak."
+            }
+          ]
         },
         {
           "title": "Termodynamické děje",
@@ -6178,7 +8243,42 @@
           "lastStudied": null,
           "history": [],
           "theory": "Teplota souvisí s tepelným stavem látky, zatímco teplo je energie předávaná kvůli rozdílu teplot. Při ohřevu bez změny skupenství platí Q=mcΔT, kde c je měrná tepelná kapacita. Při skupenské přeměně se používá Q=mL. První termodynamický zákon vyjadřuje bilanci vnitřní energie: změna energie závisí na přijatém teple a práci vykonané na soustavě (znaménková konvence musí být uvedena).",
-          "examples": "Ohřev 0,5 kg vody o 10 °C vyžaduje Q=mcΔT=0,5·4180·10=20 900 J, tedy asi 20,9 kJ. Výsledek předpokládá, že se žádné teplo neztrácí do okolí."
+          "examples": "Ukázková úloha: Jak se nazývá děj, při kterém je teplota ideálního plynu konstantní?\nŘešení: Předpona izo- znamená stejný; při izotermickém ději je T konstantní.\nSprávný výsledek: Izotermický děj.",
+          "questions": [
+            {
+              "prompt": "Jak se nazývá děj, při kterém je teplota ideálního plynu konstantní?",
+              "options": [
+                "Izobarický děj",
+                "Adiabatický děj",
+                "Izotermický děj",
+                "Izochorický děj"
+              ],
+              "answer": 2,
+              "explanation": "Předpona izo- znamená stejný; při izotermickém ději je T konstantní."
+            },
+            {
+              "prompt": "Plyn se zahřívá v pevné uzavřené nádobě. Jaký děj přibližně probíhá?",
+              "options": [
+                "Volná expanze",
+                "Izochorický",
+                "Izobarický",
+                "Izotermický"
+              ],
+              "answer": 3,
+              "explanation": "Objem nádoby se nemění, proto je děj izochorický."
+            },
+            {
+              "prompt": "Co platí pro ideální adiabatický děj?",
+              "options": [
+                "Plyn si nevyměňuje teplo s okolím (Q = 0).",
+                "Teplota je vždy konstantní.",
+                "Objem je vždy konstantní.",
+                "Tlak je vždy konstantní."
+              ],
+              "answer": 0,
+              "explanation": "Adiabatický děj je tepelně izolovaný; vnitřní energie se mění prací."
+            }
+          ]
         }
       ]
     },

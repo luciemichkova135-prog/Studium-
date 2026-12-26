@@ -14,6 +14,11 @@ OBSAH
 - Správa úložiště v Nastavení, selektivní mazání dat a offline cache.
 - Nově: kartičky pro aktivní vybavování, vyhledávání témat a poznámek, oblíbená témata, týdenní časový cíl, vzorcovník, orientační mapa předpokladů, SAT Math cíl/poslední cvičné skóre a EJU vlastní připravenost v matematice/fyzice/chemii, export jednoho předmětu a import vlastních úloh v JSON.
 
+AKTUALIZACE OBSAHU F1–F10
+- První polovina fyziky: 10 kapitol, 60 podtémat a 180 autorských testových otázek.
+- Každé podtéma má tři otázky se čtyřmi možnostmi a vysvětlením správné odpovědi; první otázka je použita také jako ukázkový řešený příklad.
+- Souhrnný test kapitoly vybírá otázky z jejích šesti podtémat.
+
 NOVÉ STUDIJNÍ NÁSTROJE
 - Kartičky se tvoří z dostupných výkladů a odborného slovníčku. Jde o automaticky sestavené podněty k vybavování, nikoli o ručně ověřené flashcards.
 - Mapa předpokladů vychází z pořadí témat v osnově; není odborně validovaným grafem znalostních závislostí.
