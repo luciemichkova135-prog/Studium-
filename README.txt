@@ -53,3 +53,9 @@ AKTUALIZACE MATEMATIKY M11–M20
 - Souhrnný test kapitoly vybírá až 18 autorských otázek napříč jejími podtématy.
 - Tato aktualizace navazuje na M1–M10 v předchozí verzi ZIP.
 - Obsah M11–M20 je na úrovni rozšířené středoškolské matematiky a úvodních vysokoškolských témat; před použitím v oficiální přípravě je vhodná odborná kontrola.
+
+
+Aktualizace: Fyzika F11–F21 – doplněno 68 podtémat, výklady, ukázkové příklady a 204 testových otázek s vysvětlením.
+
+
+Aktualizace: chemie CH1–CH10 (60 podtémat, 180 otázek, výklady a ukázkové příklady).
