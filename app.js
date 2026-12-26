@@ -1,0 +1,62 @@
+const SUBJECTS=["Matematika","Fyzika","Chemie"];
+const COLORS={Matematika:"#2863d8",Fyzika:"#159bb0",Chemie:"#7950c8"};
+const ICONS={Matematika:"▦",Fyzika:"⚛",Chemie:"⚗"};
+const semesterPlan=[
+["1. ročník · 1. pololetí","M1–M2","F1–F2","CH1–CH3"],
+["1. ročník · 2. pololetí","M3, M4, M6","F3–F6","CH4–CH6"],
+["2. ročník · 1. pololetí","M5, M7–M8","F7–F10","CH7–CH9"],
+["2. ročník · 2. pololetí","M9–M11","F11–F14","CH10–CH12"],
+["3. ročník · 1. pololetí","M12–M15","F15–F17","CH13–CH15"],
+["3. ročník · 2. pololetí","M16–M18 + začátek M19","F18–F20","CH16–CH18"],
+["4. ročník · 1. pololetí","Dokončení M19–M20","F21 + opakování","CH19 + opakování"],
+["4. ročník · 2. pololetí","Opakování a zkoušky","Opakování a zkoušky","Opakování a zkoušky"]
+];
+const descriptions=["Téma zatím neznáš.","Víš, o co jde, ale potřebuješ vysvětlení.","Vyřešíš jednoduchý příklad podle vzoru.","Samostatně vyřešíš běžnou úlohu.","Vyřešíš i složitější, dosud neviděnou úlohu.","Zvládneš náročnou úlohu v angličtině nebo japonštině bez nápovědy a v časovém limitu."];
+let curriculum, currentSubject="Matematika", currentChapter=null, currentTopic=null, activeTab="note", studyLog=[];
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const clone=x=>JSON.parse(JSON.stringify(x));
+function load(){try{const raw=localStorage.getItem("mojeStudiumData");if(raw){const saved=JSON.parse(raw);curriculum=saved.curriculum||null;studyLog=saved.studyLog||[];}}catch(e){}}
+function save(){localStorage.setItem("mojeStudiumData",JSON.stringify({curriculum,studyLog}));}
+async function init(){const r=await fetch("curriculum.json");const fresh=await r.json();load();if(!curriculum)curriculum=fresh;else curriculum=mergeCurriculum(fresh,curriculum);save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});}
+function mergeCurriculum(fresh,saved){for(const s of SUBJECTS){const old=saved[s]||[];fresh[s].forEach(ch=>{const oc=old.find(x=>x.id===ch.id);if(oc)ch.topics.forEach(t=>{const ot=oc.topics?.find(x=>x.title===t.title);if(ot)Object.assign(t,ot);});});}return fresh;}
+function allTopics(){return SUBJECTS.flatMap(s=>curriculum[s].flatMap(c=>c.topics.map(t=>({...t,subject:s,chapter:c.id,chapterTitle:c.title}))));}
+function pct(items){return items.length?Math.round(items.reduce((a,t)=>a+t.mastery,0)/(items.length*5)*100):0;}
+function mastered(items){return items.filter(t=>t.mastery>=3).length;}
+function showView(id){$$(".view").forEach(v=>v.classList.toggle("active",v.id===id));$$(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.view===id));window.scrollTo({top:0,behavior:"smooth"});}
+function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200);}
+function renderHome(){const cards=$("#subjectCards");cards.innerHTML=SUBJECTS.map((s,i)=>{const items=curriculum[s].flatMap(c=>c.topics);const p=pct(items);return `<button class="subject-card ${["math","physics","chem"][i]}" data-subject="${s}"><span class="subject-icon">${ICONS[s]}</span><b>${s}</b><small>${p}% zvládnutí · ${mastered(items)}/${items.length} témat</small><div class="mini-track"><span style="width:${p}%"></span></div></button>`}).join("");$$("[data-subject]").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
+const items=allTopics(),p=pct(items);$("#totalCounts").textContent=`Celkem témat: ${items.length} · Zvládnuto: ${mastered(items)} · K procvičení: ${items.length-mastered(items)}`;$("#overallBar").style.width=p+"%";$("#overallPct").textContent=p+"%";$("#overallRing").style.setProperty("--progress",p+"%");
+const candidate=items.filter(t=>t.mastery<3).sort((a,b)=>a.mastery-b.mastery)[0];$("#nextStep").innerHTML=candidate?`<button class="topic-row" id="suggested"><span class="topic-check">${candidate.mastery>=3?"✓":""}</span><span><b>${candidate.chapter} · ${candidate.title}</b><br><small class="muted">${candidate.subject} · úroveň ${candidate.mastery}/5</small></span><span>›</span></button>`:`<p class="muted">Zatím máš všechna témata alespoň na úrovni 3. Skvělá práce!</p>`;if(candidate)$("#suggested").onclick=()=>openTopic(candidate.subject,candidate.chapter,candidate.title);
+}
+function openSubject(s){currentSubject=s;$("#subjectTitle").textContent=s;const items=curriculum[s].flatMap(c=>c.topics);$("#subjectSummary").textContent=`${pct(items)} % pokroku · ${mastered(items)} z ${items.length} témat zvládnuto`;renderChapters();showView("subjectView");}
+function renderChapters(){const host=$("#chapterList");host.innerHTML=curriculum[currentSubject].map((c,i)=>{const p=pct(c.topics);return `<article class="chapter"><button class="chapter-head" data-chapter="${c.id}"><span class="chapter-id">${c.id}</span><span class="chapter-title">${c.title}</span><span class="chapter-progress">${p}%</span><span class="chevron">⌄</span></button><div class="topic-list" id="list-${c.id}" style="display:none">${c.topics.map(t=>`<button class="topic-row" data-topic="${encodeURIComponent(t.title)}"><span class="topic-check ${t.mastery>=3?"done":""}">${t.mastery>=3?"✓":""}</span><span>${t.title}</span><span class="topic-level">${t.mastery}/5</span></button>`).join("")}</div></article>`}).join("");
+$$(".chapter-head").forEach(b=>b.onclick=()=>{const el=$("#list-"+b.dataset.chapter);el.style.display=el.style.display==="none"?"grid":"none";b.querySelector(".chevron").textContent=el.style.display==="none"?"⌄":"⌃";});
+$$("[data-topic]").forEach(b=>b.onclick=()=>openTopic(currentSubject,b.closest(".chapter").querySelector(".chapter-id").textContent,decodeURIComponent(b.dataset.topic)));
+}
+function getTopic(s,cid,title){const c=curriculum[s].find(x=>x.id===cid);return c?.topics.find(t=>t.title===title);}
+function openTopic(s,cid,title){currentSubject=s;currentChapter=cid;currentTopic=getTopic(s,cid,title);if(!currentTopic)return;$("#topicCrumb").textContent=`${s.toUpperCase()}  /  ${cid}`;$("#topicTitle").textContent=title;$("#masterySlider").value=currentTopic.mastery;updateMasteryUI();activeTab="note";$$("[data-tab]").forEach(b=>b.classList.toggle("selected",b.dataset.tab===activeTab));renderTab();showView("topicView");}
+function updateMasteryUI(){const n=Number(currentTopic.mastery);$("#masteryLabel").textContent=`Úroveň ${n} / 5`;$("#masteryNumber").textContent=n;$("#masteryDescription").textContent=descriptions[n];}
+function renderTab(){const host=$("#tabContent");if(activeTab==="note"){host.innerHTML=`<h2>Moje poznámka</h2><p class="muted small">Zapiš si vlastní vysvětlení, vzorce, otázky nebo připomínky. Ukládá se automaticky.</p><textarea id="noteArea" class="note-area" placeholder="Sem napiš svoji poznámku…"></textarea><p class="save-hint" id="saveHint">Poznámka se ukládá automaticky.</p>`;$("#noteArea").value=currentTopic.note||"";$("#noteArea").addEventListener("input",e=>{currentTopic.note=e.target.value;save();$("#saveHint").textContent="✓ Uloženo v tomto zařízení";});}
+else if(activeTab==="overview"){host.innerHTML=`<h2>Co se naučit</h2><p class="muted">Toto podtéma patří do kapitoly <b>${currentChapter}</b>. Postupně si doplň vlastní teorii, vzorce a příklady do poznámek.</p><div class="status-line" style="margin-top:14px">Úroveň znalostí: ${currentTopic.mastery}/5 · ${descriptions[currentTopic.mastery]}</div><p class="muted small" style="margin-top:12px">Označení a přesný soulad s oficiálními osnovami EJU/MEXT je potřeba ověřit podle konkrétní univerzity a aktuálních požadavků.</p>`;}
+else{host.innerHTML=`<h2>Procvičování</h2><p class="muted">Zatím zde není vložená sada úloh. Do další verze můžeme přidávat vlastní příklady, vysvětlené postupy a testy pro toto téma.</p><button class="secondary" id="practiceNote">Přidat poznámku k procvičování</button>`;$("#practiceNote").onclick=()=>{activeTab="note";$$("[data-tab]").forEach(b=>b.classList.toggle("selected",b.dataset.tab==="note"));renderTab();};}}
+function recordStudy(){const now=new Date();currentTopic.lastStudied=now.toISOString();currentTopic.history=currentTopic.history||[];currentTopic.history.push({date:now.toISOString(),mastery:currentTopic.mastery});studyLog.push({date:now.toISOString(),subject:currentSubject,chapter:currentChapter,topic:currentTopic.title});save();toast("Studium zaznamenáno");}
+function renderStats(){const items=allTopics(),p=pct(items);$("#statsRing").style.setProperty("--progress",p+"%");$("#statsPct").textContent=p+"%";$("#statsDone").textContent=`${mastered(items)} z ${items.length} témat zvládnuto`;$("#subjectStats").innerHTML=SUBJECTS.map(s=>{const a=curriculum[s].flatMap(c=>c.topics),v=pct(a);return `<div class="stat-line"><span>${ICONS[s]} ${s}</span><div class="stat-track"><span style="width:${v}%;background:${COLORS[s]}"></span></div><b>${v}%</b></div>`}).join("");
+$("#levelStats").innerHTML=[0,1,2,3,4,5].map(n=>{const count=items.filter(t=>t.mastery===n).length;return `<div class="level-row"><b>${n} / 5</b><div class="stat-track"><span style="width:${items.length?count/items.length*100:0}%"></span></div><span>${count}</span></div>`}).join("");
+const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const key=d.toDateString();days.push({label:["Ne","Po","Út","St","Čt","Pá","So"][d.getDay()],count:studyLog.filter(x=>new Date(x.date).toDateString()===key).length});}const max=Math.max(1,...days.map(x=>x.count));$("#weekChart").innerHTML=days.map(d=>`<div class="day-col"><div class="day-bar" style="height:${Math.max(3,d.count/max*82)}px"></div><small>${d.label}</small></div>`).join("");
+const weak=items.filter(t=>t.mastery<3).sort((a,b)=>a.mastery-b.mastery).slice(0,5);$("#weakTopics").innerHTML=weak.length?weak.map(t=>`<div class="weak-item"><span>${t.chapter} · ${t.title}<br><small class="muted">${t.subject}</small></span><b>${t.mastery}/5</b></div>`).join(""):`<p class="muted">Zatím žádná témata k doporučenému zlepšení.</p>`;}
+function renderPlan(){$("#semesterList").innerHTML=semesterPlan.map((s,i)=>`<details class="semester" ${i===0?"open":""}><summary>${s[0]}</summary><div class="semester-content"><b>Matematika:</b> ${s[1]}<br><b>Fyzika:</b> ${s[2]}<br><b>Chemie:</b> ${s[3]}</div></details>`).join("");}
+function applyTheme(t){document.body.classList.remove("dark","soft");if(t==="dark")document.body.classList.add("dark");if(t==="soft")document.body.classList.add("soft");localStorage.setItem("mojeStudiumTheme",t);$$(".theme-choice").forEach(b=>b.classList.toggle("active",b.dataset.theme===t));}
+$$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="statsView")renderStats();if(id==="homeView")renderHome();showView(id);});
+$$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
+$("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
+$$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab]").forEach(x=>x.classList.toggle("selected",x===b));renderTab();});
+$("#masterySlider").oninput=e=>{currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();};
+$("#studyDone").onclick=()=>{recordStudy();renderHome();};
+$("#brandHome").onclick=()=>{renderHome();showView("homeView");};
+$$(".theme-choice").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));
+$("#exportData").onclick=()=>{const blob=new Blob([JSON.stringify({curriculum,studyLog,exportedAt:new Date().toISOString()},null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="moje-studium-zaloha.json";a.click();URL.revokeObjectURL(a.href);toast("Záloha připravena");};
+$("#importData").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!d.curriculum)throw Error();curriculum=d.curriculum;studyLog=d.studyLog||[];save();renderHome();renderStats();toast("Záloha obnovena");}catch(err){toast("Soubor se nepodařilo načíst");}e.target.value="";};
+$("#resetData").onclick=()=>{if(confirm("Opravdu chceš smazat všechny své poznámky, úrovně a historii v tomto zařízení?")){localStorage.removeItem("mojeStudiumData");location.reload();}};
+window.addEventListener("online",()=>{$("#offlineBadge").textContent="● Online";});window.addEventListener("offline",()=>{$("#offlineBadge").textContent="● Offline";});
+init().catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});

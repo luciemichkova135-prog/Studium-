@@ -1,0 +1,2909 @@
+{
+  "Matematika": [
+    {
+      "id": "M1",
+      "title": "Čísla a algebraické výrazy",
+      "topics": [
+        {
+          "title": "Přirozená, celá a racionální čísla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Reálná čísla a intervaly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Absolutní hodnota",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Mocniny a odmocniny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Algebraické výrazy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rozklad výrazů a úpravy zlomků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "Množiny a matematická logika",
+      "topics": [
+        {
+          "title": "Množiny a jejich operace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Intervaly a množinové zápisy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výroky a logické spojky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Implikace a ekvivalence",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kvantifikátory",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Důkazy a matematická argumentace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Kvadratické funkce, rovnice a nerovnice",
+      "topics": [
+        {
+          "title": "Kvadratická funkce a její graf",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kvadratická rovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Diskriminant",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rozklad kvadratického trojčlenu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kvadratické nerovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vrchol, minimum a maximum paraboly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Trigonometrie a měření geometrických útvarů",
+      "topics": [
+        {
+          "title": "Sinus, kosinus a tangens v pravoúhlém trojúhelníku",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Goniometrické funkce a jednotková kružnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Sinová a kosinová věta",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Obsah a obvod rovinných útvarů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Objem a povrch těles",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Trigonometrické rovnice – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "Kombinatorika a pravděpodobnost",
+      "topics": [
+        {
+          "title": "Faktoriál",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Variace a permutace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kombinace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Binomická věta",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Klasická pravděpodobnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nezávislé jevy a podmíněná pravděpodobnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "Vlastnosti celých čísel",
+      "topics": [
+        {
+          "title": "Dělitelnost a prvočísla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Největší společný dělitel a nejmenší společný násobek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zbytky po dělení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Diofantické rovnice – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Číselné soustavy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Důkazy dělitelnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "title": "Geometrie v rovině a prostoru",
+      "topics": [
+        {
+          "title": "Shodnost a podobnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Trojúhelníky a čtyřúhelníky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kružnice a kruh",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Geometrická zobrazení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tělesa a jejich řezy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Geometrické konstrukce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "title": "Pokročilá algebra a rovnice vyšších stupňů",
+      "topics": [
+        {
+          "title": "Polynomy a jejich kořeny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vietovy vztahy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rovnice vyšších stupňů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Racionální lomené výrazy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rovnice s parametrem",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nerovnosti a odhady",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "title": "Analytická geometrie",
+      "topics": [
+        {
+          "title": "Souřadnice v rovině",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vzdálenost bodů a střed úsečky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Přímka – rovnice a směrnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vzájemná poloha přímek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vzdálenost bodu od přímky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Analytická geometrie v prostoru – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Exponenciální a logaritmické funkce",
+      "topics": [
+        {
+          "title": "Exponenciální funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Exponenciální rovnice a nerovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Logaritmus a jeho vlastnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Logaritmická funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Logaritmické rovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aplikace exponenciálního růstu a poklesu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "Pokročilé goniometrické funkce",
+      "topics": [
+        {
+          "title": "Grafy goniometrických funkcí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Perioda, amplituda a fáze",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Goniometrické identity",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Součtové vzorce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Goniometrické rovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Inverzní goniometrické funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Posloupnosti a matematická indukce",
+      "topics": [
+        {
+          "title": "Aritmetická posloupnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Geometrická posloupnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Součet konečné řady",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nekonečná geometrická řada",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rekurentní posloupnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Matematická indukce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "Statistika a rozdělení pravděpodobnosti",
+      "topics": [
+        {
+          "title": "Statistický soubor a četnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Průměr, medián a modus",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rozptyl a směrodatná odchylka",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kombinování statistických dat",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Binomické rozdělení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Normální rozdělení – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "Vektory",
+      "topics": [
+        {
+          "title": "Vektor a jeho souřadnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Sčítání a násobení vektoru číslem",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Skalární součin",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Úhel vektorů a kolmost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vektorová rovnice přímky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vektory v prostoru",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "Komplexní čísla a komplexní rovina",
+      "topics": [
+        {
+          "title": "Algebraický tvar komplexního čísla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Sčítání, odčítání, násobení a dělení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Komplexně sdružené číslo a modul",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Komplexní rovina",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Goniometrický tvar",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Moivreova věta a odmocniny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "Kuželosečky a další křivky",
+      "topics": [
+        {
+          "title": "Kružnice v analytickém tvaru",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elipsa",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Hyperbola",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Parabola",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tečna ke kuželosečce – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Polární souřadnice – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "Pokročilé funkce",
+      "topics": [
+        {
+          "title": "Definiční obor a obor hodnot",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Složené a inverzní funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Transformace grafů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Po částech zadané funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Parametrické funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Asymptoty a chování funkcí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "Limity a nekonečné řady",
+      "topics": [
+        {
+          "title": "Limita posloupnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Limita funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Jednostranné limity",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Spojitost funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nevlastní limity a asymptoty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nekonečné řady – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "Diferenciální počet – derivace",
+      "topics": [
+        {
+          "title": "Derivace jako okamžitá rychlost změny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Derivace základních funkcí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pravidla derivování",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Derivace složené funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Monotónnost a extrémy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Průběh funkce a optimalizace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "Integrální počet",
+      "topics": [
+        {
+          "title": "Primitivní funkce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Neurčitý integrál",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Určitý integrál",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Newtonova–Leibnizova formule",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Obsah plochy pod grafem",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aplikace integrálu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    }
+  ],
+  "Fyzika": [
+    {
+      "id": "F1",
+      "title": "Fyzikální veličiny a jednotky",
+      "topics": [
+        {
+          "title": "Fyzikální veličiny a jednotky SI",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Převody jednotek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Skalární a vektorové veličiny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Měření a nejistoty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Významné číslice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rozměrová analýza",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "Kinematika",
+      "topics": [
+        {
+          "title": "Poloha, trajektorie a posunutí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rychlost a průměrná rychlost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zrychlení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rovnoměrný přímočarý pohyb",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rovnoměrně zrychlený pohyb",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Grafy pohybu a volný pád",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "Dynamika",
+      "topics": [
+        {
+          "title": "Newtonovy pohybové zákony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Síla a skládání sil",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tíhová síla a normálová síla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tření a odpor prostředí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pohyb po nakloněné rovině",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dynamika soustav těles",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "Statika a mechanika tekutin",
+      "topics": [
+        {
+          "title": "Moment síly a rovnováha",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Těžiště a stabilita",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tlak v kapalinách",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pascalův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Archimédův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Proudění tekutin – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "title": "Práce, výkon a energie",
+      "topics": [
+        {
+          "title": "Mechanická práce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kinetická a potenciální energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zákon zachování energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výkon a účinnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pružná potenciální energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Energetické přeměny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "title": "Hybnost a srážky",
+      "topics": [
+        {
+          "title": "Hybnost tělesa",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Impuls síly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zákon zachování hybnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dokonale pružné srážky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dokonale nepružné srážky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pohyby soustav těles",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F7",
+      "title": "Pohyb po kružnici a gravitace",
+      "topics": [
+        {
+          "title": "Úhlová rychlost a perioda",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dostředivé zrychlení a síla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Newtonův gravitační zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Gravitační pole a potenciální energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Keplerovy zákony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Oběžné dráhy a družice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F8",
+      "title": "Kmitání",
+      "topics": [
+        {
+          "title": "Periodický pohyb",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Harmonické kmitání",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pružinový oscilátor",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kyvadlo",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Energie oscilátoru",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rezonance a tlumení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F9",
+      "title": "Termika a termodynamika",
+      "topics": [
+        {
+          "title": "Teplota a teplotní roztažnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vnitřní energie a teplo",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Měrná tepelná kapacita",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Skupenské přeměny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "První termodynamický zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tepelné stroje a účinnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "title": "Ideální plyn",
+      "topics": [
+        {
+          "title": "Stavové veličiny plynu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Boyleův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Charlesův a Gay-Lussacův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Stavová rovnice ideálního plynu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kinetická teorie plynů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Termodynamické děje",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "title": "Mechanické vlnění a zvuk",
+      "topics": [
+        {
+          "title": "Vznik a šíření vlnění",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlnová délka, frekvence a rychlost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Příčné a podélné vlnění",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Interference a stojaté vlnění",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zvuk a intenzita",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dopplerův jev",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "title": "Optika",
+      "topics": [
+        {
+          "title": "Přímočaré šíření světla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Odraz a lom světla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Čočky a zobrazovací rovnice",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Optické přístroje",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlnová optika a interference",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Difrakce a polarizace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "title": "Elektrostatika",
+      "topics": [
+        {
+          "title": "Elektrický náboj",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Coulombův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrické pole a intenzita",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrický potenciál a napětí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vodiče a izolanty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrická energie v poli",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "title": "Kondenzátory",
+      "topics": [
+        {
+          "title": "Kapacita kondenzátoru",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Deskový kondenzátor",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zapojení kondenzátorů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Energie kondenzátoru",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dielektrikum",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nabíjení a vybíjení – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "title": "Stejnosměrné elektrické obvody",
+      "topics": [
+        {
+          "title": "Elektrický proud",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrické napětí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrický odpor",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Ohmův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Sériové a paralelní zapojení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kirchhoffovy zákony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrický výkon a energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Měření v obvodech",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "title": "Polovodiče",
+      "topics": [
+        {
+          "title": "Vodiče, izolanty a polovodiče",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlastní a příměsová vodivost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Přechod PN",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dioda a její charakteristika",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Tranzistor – princip",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Základy digitálních součástek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "title": "Magnetismus",
+      "topics": [
+        {
+          "title": "Magnetické pole",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Magnetická indukce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Síla na vodič s proudem",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Lorentzova síla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Magnetické pole vodiče a cívky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Magnetické vlastnosti látek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "title": "Elektromagnetická indukce",
+      "topics": [
+        {
+          "title": "Magnetický indukční tok",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Faradayův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Lenzův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Indukované napětí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Indukčnost cívky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Generátor a transformátor – princip",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "title": "Střídavý proud a elektromagnetické vlnění",
+      "topics": [
+        {
+          "title": "Střídavé napětí a proud",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Efektivní hodnoty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "RLC obvody – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Impedance a fázový posun",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektromagnetické vlnění",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Spektrum a přenos signálu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "title": "Kvantová a atomová fyzika",
+      "topics": [
+        {
+          "title": "Modely atomu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Fotoelektrický jev",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kvantování energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlnově-částicový dualismus",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Spektra atomů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Základy kvantového popisu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "F21",
+      "title": "Jaderná fyzika",
+      "topics": [
+        {
+          "title": "Struktura atomového jádra",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Radioaktivita a poločas rozpadu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Jaderné reakce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Štěpení a slučování",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vazebná energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Využití a bezpečnost jaderné energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    }
+  ],
+  "Chemie": [
+    {
+      "id": "CH1",
+      "title": "Základní chemické pojmy",
+      "topics": [
+        {
+          "title": "Látky, směsi a jejich dělení",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Chemické a fyzikální změny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Základní chemické zákony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Látkové množství a mol",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Relativní atomová a molekulová hmotnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Značení a bezpečnost v laboratoři",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH2",
+      "title": "Stavba atomu",
+      "topics": [
+        {
+          "title": "Protony, neutrony a elektrony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Protonové a nukleonové číslo",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Izotopy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektronové obaly a orbitaly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektronová konfigurace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Periodická soustava prvků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH3",
+      "title": "Chemické vazby",
+      "topics": [
+        {
+          "title": "Iontová vazba",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kovalentní vazba",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Polární a nepolární vazba",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kovová vazba",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektronegativita",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Mezimolekulové síly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH4",
+      "title": "Chemické názvosloví a vzorce",
+      "topics": [
+        {
+          "title": "Oxidační čísla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Názvosloví oxidů a sulfidů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Názvosloví kyselin a solí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Hydroxidy a hydrogensoli",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Molekulové a iontové vzorce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zápis a vyčíslování reakcí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH5",
+      "title": "Chemické výpočty a stechiometrie",
+      "topics": [
+        {
+          "title": "Molární hmotnost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výpočty z chemických rovnic",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Hmotnostní zlomek a procenta",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Látková koncentrace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Limitující reaktant",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výtěžek reakce a čistota",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH6",
+      "title": "Kyseliny, zásady a pH",
+      "topics": [
+        {
+          "title": "Kyseliny a zásady",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Brønstedova teorie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Autoprotolýza vody",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výpočet pH a pOH",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Neutralizace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Pufry a indikátory – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH7",
+      "title": "Oxidace a redukce",
+      "topics": [
+        {
+          "title": "Oxidace a redukce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Oxidační čísla v reakcích",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Oxidační a redukční činidla",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vyčíslování redoxních rovnic",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Disproporcionace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Redoxní řady kovů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH8",
+      "title": "Plyny a jejich vlastnosti",
+      "topics": [
+        {
+          "title": "Základní vlastnosti plynů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Stavová rovnice ideálního plynu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Molární objem",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Parciální tlaky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Difuze a kinetická teorie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Reálné plyny – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH9",
+      "title": "Roztoky a rozpustnost",
+      "topics": [
+        {
+          "title": "Druhy roztoků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Rozpustnost a její závislost na teplotě",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Koncentrace roztoků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Ředění a mísení roztoků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Koligativní vlastnosti – úvod",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Srážecí reakce a součin rozpustnosti",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH10",
+      "title": "Krystalové struktury",
+      "topics": [
+        {
+          "title": "Krystalické a amorfní látky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Typy krystalových mřížek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Iontové krystaly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Kovové a atomové krystaly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Koordinační číslo a elementární buňka",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlastnosti pevných látek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH11",
+      "title": "Termochemie",
+      "topics": [
+        {
+          "title": "Exotermické a endotermické reakce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Reakční enthalpie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Hessův zákon",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Standardní slučovací enthalpie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vazebná energie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Termochemické výpočty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH12",
+      "title": "Elektrochemie",
+      "topics": [
+        {
+          "title": "Elektrolyt a iontová vodivost",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Galvanický článek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrodový potenciál",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrochemická řada",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elektrolýza",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Baterie a koroze",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH13",
+      "title": "Chemická kinetika a rovnováha",
+      "topics": [
+        {
+          "title": "Rychlost chemické reakce",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vliv koncentrace a teploty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Katalyzátory",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Chemická rovnováha",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Zákon působení hmot a rovnovážná konstanta",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Le Chatelierův princip",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH14",
+      "title": "Anorganická chemie – jednotlivé prvky",
+      "topics": [
+        {
+          "title": "Vodík a kyslík",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Halogeny a vzácné plyny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Alkalické kovy a kovy alkalických zemin",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Bor, uhlík, křemík a jejich sloučeniny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Dusík, fosfor a jejich sloučeniny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Síra a její sloučeniny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Přechodné kovy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH15",
+      "title": "Průmyslová chemie a materiály",
+      "topics": [
+        {
+          "title": "Výroba kyselin a zásad",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Výroba amoniaku",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Hutnictví a výroba kovů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Sklo, keramika a cement",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Katalýza v průmyslu",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Chemie životního prostředí",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH16",
+      "title": "Organická chemie – uhlovodíky",
+      "topics": [
+        {
+          "title": "Vazby a struktura organických látek",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Alkany a cykloalkany",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Alkeny a alkyny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aromatické uhlovodíky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Izomerie",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Základní reakce uhlovodíků",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH17",
+      "title": "Organická chemie – deriváty uhlovodíků",
+      "topics": [
+        {
+          "title": "Halogenderiváty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Alkoholy a fenoly",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Ethery",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aldehydy a ketony",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Karboxylové kyseliny a estery",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aminy a amidy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH18",
+      "title": "Biochemie a chemie každodenního života",
+      "topics": [
+        {
+          "title": "Sacharidy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Lipidy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Aminokyseliny a bílkoviny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Nukleové kyseliny",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Enzymy a metabolismus – základy",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Chemie léčiv, potravin a kosmetiky",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    },
+    {
+      "id": "CH19",
+      "title": "Polymery a plasty",
+      "topics": [
+        {
+          "title": "Monomery a polymery",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Polymerace a polykondenzace",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Termoplasty a reaktoplasty",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Elastomery",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Vlastnosti a použití plastů",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        },
+        {
+          "title": "Recyklace a environmentální dopady",
+          "mastery": 0,
+          "note": "",
+          "lastStudied": null,
+          "history": []
+        }
+      ]
+    }
+  ]
+}

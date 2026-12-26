@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2459c7"><meta name="description" content="Osobní offline studijní přehled matematiky, fyziky a chemie.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Moje studium</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button class="brand" id="brandHome"><span class="brandmark">✦</span><span><b>Moje studium</b><small>Uč se chytře. Dosáhni svých cílů.</small></span></button><span class="offline" id="offlineBadge">● Offline připraveno</span></header>
+<main id="app">
+<section id="homeView" class="view active">
+  <div class="welcome"><div><p class="eyebrow">TVŮJ STUDIJNÍ PROSTOR</p><h1>Vítej zpět!</h1><p class="muted">Každý zvládnutý krok se počítá.</p></div><div class="hero-icon">🎓</div></div>
+  <div id="subjectCards" class="subject-grid"></div>
+  <div class="panel overview"><div><p class="eyebrow">RYCHLÝ PŘEHLED</p><h2>Celkový pokrok</h2><p id="totalCounts" class="muted"></p><div class="progress-track"><span id="overallBar"></span></div></div><div class="ring" id="overallRing"><span id="overallPct">0%</span></div></div>
+  <div class="panel"><div class="section-head"><div><p class="eyebrow">DALŠÍ KROK</p><h2>Co studovat dál?</h2></div><span class="spark">✦</span></div><div id="nextStep"></div></div>
+  <div class="panel goal"><p class="eyebrow">TVŮJ CÍL</p><h2>Připravit se na EJU, MEXT a technické studium</h2><p class="muted">Postupuj vlastním tempem a průběžně si ověřuj znalosti.</p></div>
+</section>
+<section id="subjectView" class="view">
+  <button class="back" data-back="home">← Domů</button><div class="page-heading"><p class="eyebrow">PŘEDMĚT</p><h1 id="subjectTitle">Matematika</h1><p id="subjectSummary" class="muted"></p></div>
+  <div id="chapterList" class="chapter-list"></div>
+</section>
+<section id="topicView" class="view">
+  <button class="back" id="topicBack">← Zpět na kapitolu</button><div class="page-heading"><p class="eyebrow" id="topicCrumb"></p><h1 id="topicTitle"></h1><p class="muted">Zaznamenej si, jak dobře tématu rozumíš.</p></div>
+  <div class="panel mastery-panel"><div class="section-head"><div><p class="eyebrow">ÚROVEŇ ZNALOSTÍ</p><h2 id="masteryLabel">0 / 5</h2></div><div class="mastery-number" id="masteryNumber">0</div></div><input id="masterySlider" type="range" min="0" max="5" step="1" value="0"><div class="scale-labels"><span>Neznám</span><span>Umím samostatně</span></div><p id="masteryDescription" class="muted small"></p></div>
+  <div class="tabs" id="topicTabs"><button class="selected" data-tab="note">Moje poznámky</button><button data-tab="overview">Přehled</button><button data-tab="practice">Procvičování</button></div>
+  <div class="panel tab-content" id="tabContent"></div>
+  <div class="action-row"><button class="primary" id="studyDone">✓ Zaznamenat studium</button><button class="secondary" id="topicBack2">Zpět</button></div>
+</section>
+<section id="statsView" class="view">
+  <div class="page-heading"><p class="eyebrow">TVŮJ POKROK</p><h1>Statistiky</h1><p class="muted">Přehled toho, co už máš za sebou.</p></div>
+  <div class="panel stats-hero"><div class="ring large" id="statsRing"><span id="statsPct">0%</span></div><div><h2 id="statsDone">0 z 60 kapitol?</h2><p class="muted">Témata na úrovni 3 a výše se počítají jako zvládnutá.</p></div></div>
+  <div class="panel"><h2>Pokrok podle předmětů</h2><div id="subjectStats"></div></div>
+  <div class="panel"><h2>Rozložení úrovní</h2><div id="levelStats" class="level-bars"></div></div>
+  <div class="panel"><h2>Pokrok v čase</h2><p class="muted small">Počet zaznamenaných studijních aktivit za posledních 7 dní.</p><div id="weekChart" class="week-chart"></div></div>
+  <div class="panel"><h2>Největší prostor pro zlepšení</h2><div id="weakTopics"></div></div>
+</section>
+<section id="planView" class="view">
+  <div class="page-heading"><p class="eyebrow">DLOUHODOBÝ PLÁN</p><h1>Plán studia</h1><p class="muted">Orientační rozvržení učiva do osmi pololetí. Pořadí si můžeš upravit vlastním tempem.</p></div>
+  <div id="semesterList" class="semester-list"></div>
+</section>
+<section id="settingsView" class="view">
+  <div class="page-heading"><p class="eyebrow">PŘIZPŮSOBENÍ</p><h1>Nastavení</h1><p class="muted">Aplikace ukládá data v tomto zařízení.</p></div>
+  <div class="panel"><h2>Vzhled aplikace</h2><div class="theme-options"><button data-theme="light" class="theme-choice active">☀️ Světlý</button><button data-theme="dark" class="theme-choice">🌙 Tmavý</button><button data-theme="soft" class="theme-choice">💜 Pastelový</button></div></div>
+  <div class="panel"><h2>Data a záloha</h2><p class="muted small">Poznámky, úrovně i historie zůstávají v tomto prohlížeči. Pravidelně si můžeš stáhnout zálohu.</p><div class="action-row"><button class="primary" id="exportData">↓ Zálohovat data</button><label class="secondary file-label">↑ Obnovit data<input type="file" id="importData" accept="application/json"></label></div><button class="text-button danger" id="resetData">Obnovit aplikaci do výchozího stavu</button></div>
+  <div class="panel"><h2>O aplikaci</h2><p class="muted small">Moje studium · osobní studijní přehled. Verze 1.0. Data se neodesílají na žádný server.</p><p class="muted small">Obsah je pracovní studijní osnova, nikoliv oficiální seznam požadavků EJU nebo MEXT. Konkrétní přijímací požadavky si ověř u příslušné univerzity a organizace.</p><div class="status-line">✓ Offline režim je připraven po prvním načtení aplikace.</div></div>
+</section>
+</main>
+<nav class="bottom-nav"><button class="nav-item active" data-view="homeView">⌂<span>Domů</span></button><button class="nav-item" data-view="statsView">▥<span>Statistiky</span></button><button class="nav-item" data-view="planView">▦<span>Plán</span></button><button class="nav-item" data-view="settingsView">⚙<span>Nastavení</span></button></nav>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
