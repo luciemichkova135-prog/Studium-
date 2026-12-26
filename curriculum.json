@@ -11,7 +11,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Přirozená čísla ℕ používáme k počítání (1, 2, 3, …; někdy se do ℕ zahrnuje i 0). Celá čísla ℤ navíc obsahují nulu a záporná čísla. Racionální čísla ℚ lze zapsat jako zlomek a/b, kde a, b jsou celá čísla a b ≠ 0. Každé konečné desetinné číslo i periodické desetinné číslo je racionální. Čísla jako √2 nebo π racionální nejsou. Množiny jsou vnořené: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.",
-          "examples": "Příklad: −3 ∈ ℤ i ℚ, protože −3 = −3/1. Číslo 0,125 = 125/1000 = 1/8 je racionální. Číslo √2 není racionální. Zkus rozhodnout, do kterých množin patří 7/4."
+          "examples": "Příklad: −3 ∈ ℤ i ℚ, protože −3 = −3/1. Číslo 0,125 = 125/1000 = 1/8 je racionální. Číslo √2 není racionální. Zkus rozhodnout, do kterých množin patří 7/4.",
+          "questions": [
+            {
+              "prompt": "Vypočítej: −8 + 3 · 4.",
+              "options": [
+                "4",
+                "−20",
+                "20",
+                "−5"
+              ],
+              "answer": 0,
+              "explanation": "Nejdříve násobíme: 3 · 4 = 12. Potom −8 + 12 = 4.",
+              "topic": "Přirozená, celá a racionální čísla"
+            },
+            {
+              "prompt": "Které z čísel je celé, ale není přirozené (uvažuj N = {1, 2, 3, …})?",
+              "options": [
+                "0",
+                "−5",
+                "3/4",
+                "√2"
+              ],
+              "answer": 1,
+              "explanation": "−5 je celé záporné číslo. Nula v tomto zadání není přirozená; 3/4 je racionální necelé a √2 iracionální.",
+              "topic": "Přirozená, celá a racionální čísla"
+            },
+            {
+              "prompt": "Zkrať zlomek 42/56 na základní tvar.",
+              "options": [
+                "3/4",
+                "4/3",
+                "6/7",
+                "7/8"
+              ],
+              "answer": 0,
+              "explanation": "Čitatele i jmenovatele vydělíme největším společným dělitelem 14: 42/56 = 3/4.",
+              "topic": "Přirozená, celá a racionální čísla"
+            }
+          ]
         },
         {
           "title": "Reálná čísla a intervaly",
@@ -20,7 +58,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Reálná čísla ℝ tvoří všechna čísla na číselné ose – racionální i iracionální. Interval popisuje souvislou část číselné osy. Kulatá závorka znamená, že krajní bod do intervalu nepatří; hranatá, že patří. Například (2; 5] obsahuje čísla x, pro která platí 2 < x ≤ 5. Nekonečno se vždy zapisuje s kulatou závorkou.",
-          "examples": "Příklad: Nerovnost −1 ≤ x < 3 zapíšeme jako interval [−1; 3). Číslo −1 do něj patří, číslo 3 nikoli. Průnik [0; 4] a (2; 6) je (2; 4]."
+          "examples": "Příklad: Nerovnost −1 ≤ x < 3 zapíšeme jako interval [−1; 3). Číslo −1 do něj patří, číslo 3 nikoli. Průnik [0; 4] a (2; 6) je (2; 4].",
+          "questions": [
+            {
+              "prompt": "Které číslo patří do intervalu (−2; 3]?",
+              "options": [
+                "−2",
+                "3",
+                "3,1",
+                "−2,5"
+              ],
+              "answer": 1,
+              "explanation": "Levá závorka je kulatá, takže −2 nepatří. Pravá hranatá zahrnuje 3. Číslo 3 tedy do intervalu patří.",
+              "topic": "Reálná čísla a intervaly"
+            },
+            {
+              "prompt": "Zapiš nerovnost 1 < x ≤ 6 pomocí intervalu.",
+              "options": [
+                "[1; 6]",
+                "(1; 6]",
+                "[1; 6)",
+                "(1; 6)"
+              ],
+              "answer": 1,
+              "explanation": "Jednička je vyloučena (kulatá závorka), šestka zahrnuta (hranatá): (1; 6].",
+              "topic": "Reálná čísla a intervaly"
+            },
+            {
+              "prompt": "Urči průnik intervalů [−1; 4) a (2; 7].",
+              "options": [
+                "[−1; 7]",
+                "(2; 4)",
+                "[2; 4)",
+                "(2; 4]"
+              ],
+              "answer": 1,
+              "explanation": "Společná část začíná za 2 a končí před 4. Ani 2, ani 4 do průniku nepatří: (2; 4).",
+              "topic": "Reálná čísla a intervaly"
+            }
+          ]
         },
         {
           "title": "Absolutní hodnota",
@@ -29,7 +105,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Absolutní hodnota |x| je vzdálenost čísla x od nuly na číselné ose, proto nikdy není záporná. Platí |x| = x pro x ≥ 0 a |x| = −x pro x < 0. Rovnice |x| = a pro a > 0 má dvě řešení x = a a x = −a. Výraz |x − a| vyjadřuje vzdálenost x od bodu a.",
-          "examples": "Příklad: |−7| = 7. Rovnice |x − 2| = 5 znamená, že x je od dvojky vzdáleno 5: x − 2 = 5 nebo x − 2 = −5. Řešení jsou x = 7 a x = −3."
+          "examples": "Příklad: |−7| = 7. Rovnice |x − 2| = 5 znamená, že x je od dvojky vzdáleno 5: x − 2 = 5 nebo x − 2 = −5. Řešení jsou x = 7 a x = −3.",
+          "questions": [
+            {
+              "prompt": "Vypočítej |−12| − |5|.",
+              "options": [
+                "−7",
+                "7",
+                "17",
+                "−17"
+              ],
+              "answer": 1,
+              "explanation": "Absolutní hodnota je vzdálenost od nuly: |−12| = 12 a |5| = 5. Rozdíl je 12 − 5 = 7.",
+              "topic": "Absolutní hodnota"
+            },
+            {
+              "prompt": "Vyřeš rovnici |x| = 6.",
+              "options": [
+                "x = 6",
+                "x = −6",
+                "x = ±6",
+                "nemá řešení"
+              ],
+              "answer": 2,
+              "explanation": "Čísla 6 i −6 mají od nuly vzdálenost 6, proto x = 6 nebo x = −6.",
+              "topic": "Absolutní hodnota"
+            },
+            {
+              "prompt": "Vyřeš |x − 3| = 2.",
+              "options": [
+                "x = 1 nebo 5",
+                "x = −1 nebo 5",
+                "x = 1 nebo −5",
+                "x = 2 nebo 3"
+              ],
+              "answer": 0,
+              "explanation": "x − 3 = 2 nebo x − 3 = −2. Odtud x = 5 nebo x = 1.",
+              "topic": "Absolutní hodnota"
+            }
+          ]
         },
         {
           "title": "Mocniny a odmocniny",
@@ -38,7 +152,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Mocnina aⁿ znamená součin n stejných činitelů a. Pro nenulové a platí a⁰ = 1 a a⁻ⁿ = 1/aⁿ. Při násobení mocnin se stejným základem exponenty sčítáme, při dělení odčítáme. Odmocnina √a je nezáporné číslo, jehož druhá mocnina je a (pro reálná čísla vyžadujeme a ≥ 0). Pozor: √(a²) = |a|, ne vždy a.",
-          "examples": "Příklad: 2³ · 2⁴ = 2⁷ = 128. Dále 3⁻² = 1/9 a √49 = 7. Výraz √(−9) nemá v oboru reálných čísel hodnotu."
+          "examples": "Příklad: 2³ · 2⁴ = 2⁷ = 128. Dále 3⁻² = 1/9 a √49 = 7. Výraz √(−9) nemá v oboru reálných čísel hodnotu.",
+          "questions": [
+            {
+              "prompt": "Vypočítej 2³ · 2⁴.",
+              "options": [
+                "2¹² = 4096",
+                "2⁷ = 128",
+                "2¹ = 2",
+                "2⁶ = 64"
+              ],
+              "answer": 1,
+              "explanation": "Při násobení mocnin se stejným základem sčítáme exponenty: 2³ · 2⁴ = 2⁷ = 128.",
+              "topic": "Mocniny a odmocniny"
+            },
+            {
+              "prompt": "Jaká je hodnota 5⁻²?",
+              "options": [
+                "−25",
+                "−1/25",
+                "1/25",
+                "25"
+              ],
+              "answer": 2,
+              "explanation": "Záporný exponent znamená převrácenou hodnotu: 5⁻² = 1/5² = 1/25.",
+              "topic": "Mocniny a odmocniny"
+            },
+            {
+              "prompt": "Vypočítej √(81) + √(16).",
+              "options": [
+                "7",
+                "13",
+                "97",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "√81 = 9 a √16 = 4. Součet je 13.",
+              "topic": "Mocniny a odmocniny"
+            }
+          ]
         },
         {
           "title": "Algebraické výrazy",
@@ -47,7 +199,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Algebraický výraz kombinuje čísla, proměnné a početní operace. Členy jsou oddělené znaménky + a −. Sčítat lze pouze podobné členy se stejnou proměnnou ve stejných mocninách. Při dosazování nahrazujeme proměnné danými čísly; záporné číslo je vhodné psát do závorky.",
-          "examples": "Příklad: 3x + 2x − 4 = 5x − 4. Pro x = −2 má výraz hodnotu 5·(−2) − 4 = −14."
+          "examples": "Příklad: 3x + 2x − 4 = 5x − 4. Pro x = −2 má výraz hodnotu 5·(−2) − 4 = −14.",
+          "questions": [
+            {
+              "prompt": "Zjednoduš 4a − 7 + 3a + 2.",
+              "options": [
+                "7a − 5",
+                "7a + 5",
+                "a − 5",
+                "7a − 9"
+              ],
+              "answer": 0,
+              "explanation": "Sečteme podobné členy: 4a + 3a = 7a a −7 + 2 = −5. Výsledek je 7a − 5.",
+              "topic": "Algebraické výrazy"
+            },
+            {
+              "prompt": "Vypočítej 2x² − 3x pro x = −2.",
+              "options": [
+                "14",
+                "2",
+                "−14",
+                "−2"
+              ],
+              "answer": 0,
+              "explanation": "Dosadíme: 2·(−2)² − 3·(−2) = 2·4 + 6 = 14.",
+              "topic": "Algebraické výrazy"
+            },
+            {
+              "prompt": "Obdélník má strany x + 2 a x. Který výraz vyjadřuje jeho obvod?",
+              "options": [
+                "2x + 2",
+                "2x² + 2x",
+                "4x + 4",
+                "x² + 2"
+              ],
+              "answer": 2,
+              "explanation": "Obvod je 2(a + b) = 2((x + 2) + x) = 2(2x + 2) = 4x + 4.",
+              "topic": "Algebraické výrazy"
+            }
+          ]
         },
         {
           "title": "Rozklad výrazů a úpravy zlomků",
@@ -56,7 +246,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Výraz rozkládáme na součin pomocí vytýkání, vzorců nebo rozkladu kvadratického trojčlenu. Základní vzorce jsou a² − b² = (a − b)(a + b) a (a ± b)² = a² ± 2ab + b². U algebraických zlomků smíme krátit pouze společné činitele, nikoli jednotlivé členy součtu. Vždy je třeba uvést podmínky, kdy jmenovatel není nula.",
-          "examples": "Příklad: (x² − 9)/(x − 3) = ((x − 3)(x + 3))/(x − 3) = x + 3, ale pouze pro x ≠ 3. Výraz x² + 5x rozložíme vytknutím na x(x + 5)."
+          "examples": "Příklad: (x² − 9)/(x − 3) = ((x − 3)(x + 3))/(x − 3) = x + 3, ale pouze pro x ≠ 3. Výraz x² + 5x rozložíme vytknutím na x(x + 5).",
+          "questions": [
+            {
+              "prompt": "Rozlož x² − 25 na součin.",
+              "options": [
+                "(x − 5)²",
+                "(x − 5)(x + 5)",
+                "x(x − 25)",
+                "(x + 5)²"
+              ],
+              "answer": 1,
+              "explanation": "Jde o rozdíl čtverců: a² − b² = (a − b)(a + b), tedy x² − 25 = (x − 5)(x + 5).",
+              "topic": "Rozklad výrazů a úpravy zlomků"
+            },
+            {
+              "prompt": "Zkrať (x² − 4)/(x − 2). Uveď podmínku.",
+              "options": [
+                "x + 2, x ≠ 2",
+                "x − 2, x ≠ 2",
+                "x + 2 pro všechna x",
+                "x − 2, x ≠ −2"
+              ],
+              "answer": 0,
+              "explanation": "Čitatel rozložíme: (x − 2)(x + 2). Po krácení dostaneme x + 2, ale původní jmenovatel nesmí být nula, tedy x ≠ 2.",
+              "topic": "Rozklad výrazů a úpravy zlomků"
+            },
+            {
+              "prompt": "Který zápis je správným rozkladem 3x² + 6x?",
+              "options": [
+                "3(x² + 2)",
+                "3x(x + 2)",
+                "x(3x + 6x)",
+                "3(x + 2)"
+              ],
+              "answer": 1,
+              "explanation": "Vytkneme největší společný činitel 3x: 3x² + 6x = 3x(x + 2).",
+              "topic": "Rozklad výrazů a úpravy zlomků"
+            }
+          ]
         }
       ]
     },
@@ -71,7 +299,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "A = {1, 2, 3}, B = {3, 4}. Urči A ∩ B.",
+              "options": [
+                "{1, 2, 3, 4}",
+                "{3}",
+                "{1, 2, 4}",
+                "∅"
+              ],
+              "answer": 1,
+              "explanation": "Průnik obsahuje prvky společné oběma množinám. Společným prvkem je pouze 3.",
+              "topic": "Množiny a jejich operace"
+            },
+            {
+              "prompt": "Pro stejné množiny A a B urči A ∪ B.",
+              "options": [
+                "{3}",
+                "{1, 2, 3, 4}",
+                "{1, 2}",
+                "{4}"
+              ],
+              "answer": 1,
+              "explanation": "Sjednocení obsahuje všechny prvky, které jsou alespoň v jedné z množin: {1, 2, 3, 4}.",
+              "topic": "Množiny a jejich operace"
+            },
+            {
+              "prompt": "Kolik prvků má množina {a, b, a, c}?",
+              "options": [
+                "4",
+                "2",
+                "3",
+                "1"
+              ],
+              "answer": 2,
+              "explanation": "V množině se každý prvek počítá pouze jednou. Prvky jsou a, b, c, tedy tři.",
+              "topic": "Množiny a jejich operace"
+            }
+          ]
         },
         {
           "title": "Intervaly a množinové zápisy",
@@ -80,7 +346,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Zapiš všechna celá čísla x splňující −2 ≤ x < 2.",
+              "options": [
+                "{−2, −1, 0, 1}",
+                "{−1, 0, 1, 2}",
+                "{−2, −1, 0, 1, 2}",
+                "{−1, 0, 1}"
+              ],
+              "answer": 0,
+              "explanation": "−2 je zahrnuto, 2 nikoli. Celá čísla v intervalu jsou −2, −1, 0 a 1.",
+              "topic": "Intervaly a množinové zápisy"
+            },
+            {
+              "prompt": "Které číslo patří do (0; 1)?",
+              "options": [
+                "0",
+                "1",
+                "0,6",
+                "−0,1"
+              ],
+              "answer": 2,
+              "explanation": "Interval (0; 1) nezahrnuje krajní body. Číslo 0,6 leží mezi nimi.",
+              "topic": "Intervaly a množinové zápisy"
+            },
+            {
+              "prompt": "Jaký je průnik [1; 5] a [4; 8]?",
+              "options": [
+                "[1; 8]",
+                "[4; 5]",
+                "(4; 5)",
+                "[1; 4]"
+              ],
+              "answer": 1,
+              "explanation": "Společná část obou intervalů sahá od 4 do 5 a oba krajní body jsou zahrnuté.",
+              "topic": "Intervaly a množinové zápisy"
+            }
+          ]
         },
         {
           "title": "Výroky a logické spojky",
@@ -89,7 +393,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Výrok „12 je dělitelné 3“ je:",
+              "options": [
+                "pravdivý",
+                "nepravdivý",
+                "otázka",
+                "nemá pravdivostní hodnotu"
+              ],
+              "answer": 0,
+              "explanation": "12 : 3 = 4 beze zbytku, výrok je pravdivý.",
+              "topic": "Výroky a logické spojky"
+            },
+            {
+              "prompt": "Je negací výroku „x > 5“ výrok „x ≤ 5“?",
+              "options": [
+                "ano",
+                "ne, negace je x < 5",
+                "ne, negace je x ≥ 5",
+                "ne, negace je x = 5"
+              ],
+              "answer": 0,
+              "explanation": "Negace musí zahrnout všechny případy, kdy původní výrok neplatí. Když není x > 5, platí x ≤ 5.",
+              "topic": "Výroky a logické spojky"
+            },
+            {
+              "prompt": "Výrok A je pravdivý a B nepravdivý. Jakou hodnotu má A ∧ B?",
+              "options": [
+                "pravdivý",
+                "nepravdivý",
+                "nelze určit",
+                "záleží na A"
+              ],
+              "answer": 1,
+              "explanation": "Spojení „A a zároveň B“ je pravdivé jen tehdy, když jsou pravdivé oba výroky. B je nepravdivý.",
+              "topic": "Výroky a logické spojky"
+            }
+          ]
         },
         {
           "title": "Implikace a ekvivalence",
@@ -98,7 +440,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Implikace „jestliže n je násobkem 4, pak n je sudé“ je:",
+              "options": [
+                "pravdivá",
+                "nepravdivá",
+                "pravdivá jen pro n = 4",
+                "nelze rozhodnout"
+              ],
+              "answer": 0,
+              "explanation": "Každý násobek 4 lze zapsat jako 4k = 2·(2k), a je tedy sudý.",
+              "topic": "Implikace a ekvivalence"
+            },
+            {
+              "prompt": "Které tvrzení je ekvivalentní výroku „n je dělitelné 6“?",
+              "options": [
+                "n je dělitelné 2 a 3",
+                "n je sudé",
+                "n je dělitelné 3",
+                "n je větší než 6"
+              ],
+              "answer": 0,
+              "explanation": "Číslo je dělitelné 6 právě tehdy, když je dělitelné 2 i 3.",
+              "topic": "Implikace a ekvivalence"
+            },
+            {
+              "prompt": "Je obrácená implikace „je-li číslo dělitelné 4, je sudé“ vždy pravdivá?",
+              "options": [
+                "ano",
+                "ne, například 6 je sudé, ale není dělitelné 4",
+                "ne, protože 4 je liché",
+                "jen pro prvočísla"
+              ],
+              "answer": 1,
+              "explanation": "Obrácená implikace tvrdí, že každé sudé číslo je dělitelné 4. Protipříkladem je 6.",
+              "topic": "Implikace a ekvivalence"
+            }
+          ]
         },
         {
           "title": "Kvantifikátory",
@@ -107,7 +487,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Co znamená tvrzení „pro každé reálné x platí x² ≥ 0“?",
+              "options": [
+                "existuje alespoň jedno x",
+                "platí pro všechna reálná x",
+                "platí jen pro kladná x",
+                "platí jen pro celá x"
+              ],
+              "answer": 1,
+              "explanation": "Kvantifikátor „pro každé“ znamená, že tvrzení musí platit pro každý prvek daného oboru.",
+              "topic": "Kvantifikátory"
+            },
+            {
+              "prompt": "Které tvrzení vyjadřuje „existuje celé číslo x takové, že x² = 9“?",
+              "options": [
+                "∀x ∈ Z: x² = 9",
+                "∃x ∈ Z: x² = 9",
+                "∀x ∈ Z: x² ≠ 9",
+                "∃x ∈ Z: x = 0"
+              ],
+              "answer": 1,
+              "explanation": "Symbol ∃ znamená „existuje“. Například x = 3 nebo x = −3 splňuje x² = 9.",
+              "topic": "Kvantifikátory"
+            },
+            {
+              "prompt": "Negace tvrzení „všechna prvočísla jsou lichá“ je:",
+              "options": [
+                "žádné prvočíslo není liché",
+                "existuje prvočíslo, které není liché",
+                "všechna prvočísla jsou sudá",
+                "existuje liché prvočíslo"
+              ],
+              "answer": 1,
+              "explanation": "Negace „pro všechna“ je „existuje alespoň jedno, pro které neplatí“. Příkladem je prvočíslo 2.",
+              "topic": "Kvantifikátory"
+            }
+          ]
         },
         {
           "title": "Důkazy a matematická argumentace",
@@ -116,7 +534,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Jak nejlépe dokážeš, že tvrzení „součet dvou sudých čísel je sudý“ platí?",
+              "options": [
+                "ověřením pro 2 + 4",
+                "zápisem 2a + 2b = 2(a + b)",
+                "nakreslením jednoho příkladu",
+                "ověřením pro 8 + 10"
+              ],
+              "answer": 1,
+              "explanation": "Sudá čísla lze zapsat 2a a 2b. Jejich součet 2a + 2b = 2(a + b) je dělitelný 2, tedy sudý.",
+              "topic": "Důkazy a matematická argumentace"
+            },
+            {
+              "prompt": "Jaký je nejrychlejší způsob vyvrácení tvrzení „každé prvočíslo je liché“?",
+              "options": [
+                "dokázat to pro 3",
+                "uvést protipříklad 2",
+                "sečíst 2 a 3",
+                "ověřit čísla do 10"
+              ],
+              "answer": 1,
+              "explanation": "Stačí jediný protipříklad. Číslo 2 je prvočíslo a je sudé, takže tvrzení neplatí.",
+              "topic": "Důkazy a matematická argumentace"
+            },
+            {
+              "prompt": "Co musí platit u důkazu matematickou indukcí?",
+              "options": [
+                "jen ověřit několik prvních případů",
+                "ověřit základní případ a indukční krok",
+                "nakreslit graf",
+                "najít jeden protipříklad"
+              ],
+              "answer": 1,
+              "explanation": "Indukční důkaz má dvě části: základní případ a důkaz, že platnost pro n implikuje platnost pro n + 1.",
+              "topic": "Důkazy a matematická argumentace"
+            }
+          ]
         }
       ]
     },
@@ -131,7 +587,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická funkce má tvar f(x)=ax²+bx+c, kde a≠0. Její graf je parabola. Znaménko a určuje orientaci: pro a>0 je otevřená nahoru a má minimum, pro a<0 dolů a má maximum. Souřadnice vrcholu lze určit xᵥ=−b/(2a), yᵥ=f(xᵥ). Kořeny jsou průsečíky s osou x. Při změně koeficientů se mění poloha a šířka paraboly.",
-          "examples": "Uvažuj f(x)=x²−4x+3. Vrchol má xᵥ=−(−4)/(2·1)=2 a yᵥ=f(2)=−1, tedy V=(2;−1). Kořeny: x²−4x+3=(x−1)(x−3), takže x=1 a x=3. Ověření: f(1)=f(3)=0."
+          "examples": "Uvažuj f(x)=x²−4x+3. Vrchol má xᵥ=−(−4)/(2·1)=2 a yᵥ=f(2)=−1, tedy V=(2;−1). Kořeny: x²−4x+3=(x−1)(x−3), takže x=1 a x=3. Ověření: f(1)=f(3)=0.",
+          "questions": [
+            {
+              "prompt": "Parabola y = x² − 4 má vrchol:",
+              "options": [
+                "(0; −4)",
+                "(−4; 0)",
+                "(0; 4)",
+                "(2; 0)"
+              ],
+              "answer": 0,
+              "explanation": "Funkce y = x² − 4 je posunutá o 4 dolů. Vrchol základní paraboly (0; 0) se změní na (0; −4).",
+              "topic": "Kvadratická funkce a její graf"
+            },
+            {
+              "prompt": "Jakým směrem je otevřená parabola y = −2x² + 1?",
+              "options": [
+                "nahoru",
+                "dolů",
+                "doprava",
+                "doleva"
+              ],
+              "answer": 1,
+              "explanation": "Koeficient u x² je záporný (−2), proto je parabola otevřená dolů.",
+              "topic": "Kvadratická funkce a její graf"
+            },
+            {
+              "prompt": "Kde protíná graf y = x² − 9 osu x?",
+              "options": [
+                "v bodech x = −3 a x = 3",
+                "jen v x = 9",
+                "v x = 0 a x = 9",
+                "neprotíná ji"
+              ],
+              "answer": 0,
+              "explanation": "Na ose x je y = 0. Řešíme x² − 9 = 0, tedy (x − 3)(x + 3) = 0; kořeny jsou ±3.",
+              "topic": "Kvadratická funkce a její graf"
+            }
+          ]
         },
         {
           "title": "Kvadratická rovnice",
@@ -140,7 +634,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická rovnice má tvar ax²+bx+c=0, a≠0. Diskriminant D=b²−4ac rozhoduje o počtu reálných kořenů: D>0 dva, D=0 jeden dvojnásobný, D<0 žádný. Kořeny pro D≥0 vypočítáme x₁,₂=(−b±√D)/(2a). Nerovnice se řeší pomocí kořenů a znaménka paraboly; znaménko výrazu se může změnit jen v kořenech.",
-          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3)."
+          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3).",
+          "questions": [
+            {
+              "prompt": "Vyřeš x² − 5x + 6 = 0.",
+              "options": [
+                "x = 2 nebo 3",
+                "x = −2 nebo −3",
+                "x = 1 nebo 6",
+                "x = 0 nebo 5"
+              ],
+              "answer": 0,
+              "explanation": "Rozložíme: (x − 2)(x − 3) = 0. Proto x = 2 nebo x = 3.",
+              "topic": "Kvadratická rovnice"
+            },
+            {
+              "prompt": "Kolik reálných řešení má x² + 4 = 0?",
+              "options": [
+                "dvě",
+                "jedno",
+                "žádné",
+                "nekonečně mnoho"
+              ],
+              "answer": 2,
+              "explanation": "Rovnice by vyžadovala x² = −4. Druhá mocnina reálného čísla ale nemůže být záporná.",
+              "topic": "Kvadratická rovnice"
+            },
+            {
+              "prompt": "Vyřeš 2x² = 18.",
+              "options": [
+                "x = 9",
+                "x = ±3",
+                "x = 3",
+                "x = ±9"
+              ],
+              "answer": 1,
+              "explanation": "Vydělíme 2: x² = 9. Proto x = 3 nebo x = −3.",
+              "topic": "Kvadratická rovnice"
+            }
+          ]
         },
         {
           "title": "Diskriminant",
@@ -149,7 +681,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická rovnice má tvar ax²+bx+c=0, a≠0. Diskriminant D=b²−4ac rozhoduje o počtu reálných kořenů: D>0 dva, D=0 jeden dvojnásobný, D<0 žádný. Kořeny pro D≥0 vypočítáme x₁,₂=(−b±√D)/(2a). Nerovnice se řeší pomocí kořenů a znaménka paraboly; znaménko výrazu se může změnit jen v kořenech.",
-          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3)."
+          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3).",
+          "questions": [
+            {
+              "prompt": "Urči diskriminant rovnice x² − 6x + 5 = 0.",
+              "options": [
+                "16",
+                "36",
+                "−16",
+                "56"
+              ],
+              "answer": 0,
+              "explanation": "D = b² − 4ac = (−6)² − 4·1·5 = 36 − 20 = 16.",
+              "topic": "Diskriminant"
+            },
+            {
+              "prompt": "Co znamená diskriminant D = 0 u kvadratické rovnice?",
+              "options": [
+                "dva různé reálné kořeny",
+                "jeden dvojnásobný reálný kořen",
+                "žádný reálný kořen",
+                "nekonečně mnoho kořenů"
+              ],
+              "answer": 1,
+              "explanation": "Při D = 0 je odmocnina diskriminantu nulová a oba kořeny splývají v jeden dvojnásobný.",
+              "topic": "Diskriminant"
+            },
+            {
+              "prompt": "Kolik reálných kořenů má 2x² + x + 3 = 0?",
+              "options": [
+                "dva",
+                "jeden",
+                "žádný",
+                "nelze určit"
+              ],
+              "answer": 2,
+              "explanation": "D = 1² − 4·2·3 = 1 − 24 = −23. Záporný diskriminant znamená žádné reálné kořeny.",
+              "topic": "Diskriminant"
+            }
+          ]
         },
         {
           "title": "Rozklad kvadratického trojčlenu",
@@ -158,7 +728,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická rovnice má tvar ax²+bx+c=0, a≠0. Diskriminant D=b²−4ac rozhoduje o počtu reálných kořenů: D>0 dva, D=0 jeden dvojnásobný, D<0 žádný. Kořeny pro D≥0 vypočítáme x₁,₂=(−b±√D)/(2a). Nerovnice se řeší pomocí kořenů a znaménka paraboly; znaménko výrazu se může změnit jen v kořenech.",
-          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3)."
+          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3).",
+          "questions": [
+            {
+              "prompt": "Rozlož x² + 7x + 12.",
+              "options": [
+                "(x + 3)(x + 4)",
+                "(x + 2)(x + 6)",
+                "(x − 3)(x − 4)",
+                "(x + 1)(x + 12)"
+              ],
+              "answer": 0,
+              "explanation": "Hledáme dvě čísla se součtem 7 a součinem 12: 3 a 4. Proto (x + 3)(x + 4).",
+              "topic": "Rozklad kvadratického trojčlenu"
+            },
+            {
+              "prompt": "Který rozklad odpovídá 2x² − 8?",
+              "options": [
+                "2(x − 4)(x + 4)",
+                "2(x − 2)(x + 2)",
+                "(2x − 8)(x + 1)",
+                "2(x − 8)(x + 1)"
+              ],
+              "answer": 1,
+              "explanation": "Vytkneme 2: 2(x² − 4). Rozdíl čtverců: 2(x − 2)(x + 2).",
+              "topic": "Rozklad kvadratického trojčlenu"
+            },
+            {
+              "prompt": "Rozlož x² − 10x + 25.",
+              "options": [
+                "(x − 5)²",
+                "(x + 5)²",
+                "(x − 25)(x + 1)",
+                "(x − 10)(x + 25)"
+              ],
+              "answer": 0,
+              "explanation": "Jde o úplný čtverec: x² − 2·5·x + 5² = (x − 5)².",
+              "topic": "Rozklad kvadratického trojčlenu"
+            }
+          ]
         },
         {
           "title": "Kvadratické nerovnice",
@@ -167,7 +775,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická rovnice má tvar ax²+bx+c=0, a≠0. Diskriminant D=b²−4ac rozhoduje o počtu reálných kořenů: D>0 dva, D=0 jeden dvojnásobný, D<0 žádný. Kořeny pro D≥0 vypočítáme x₁,₂=(−b±√D)/(2a). Nerovnice se řeší pomocí kořenů a znaménka paraboly; znaménko výrazu se může změnit jen v kořenech.",
-          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3)."
+          "examples": "Vyřeš x²−5x+6=0. D=25−24=1, proto x=(5±1)/2. Kořeny jsou 2 a 3. Pro nerovnici x²−5x+6<0 je výraz záporný mezi kořeny, tedy x∈(2;3).",
+          "questions": [
+            {
+              "prompt": "Vyřeš nerovnici x² − 4 < 0.",
+              "options": [
+                "x < −2 nebo x > 2",
+                "−2 < x < 2",
+                "x ≤ −2 nebo x ≥ 2",
+                "všechna reálná x"
+              ],
+              "answer": 1,
+              "explanation": "Kořeny jsou −2 a 2. Parabola je otevřená nahoru, záporná je mezi kořeny: −2 < x < 2.",
+              "topic": "Kvadratické nerovnice"
+            },
+            {
+              "prompt": "Vyřeš x² − 3x + 2 ≥ 0.",
+              "options": [
+                "1 < x < 2",
+                "x ≤ 1 nebo x ≥ 2",
+                "x ≥ 1 a x ≤ 2",
+                "všechna x"
+              ],
+              "answer": 1,
+              "explanation": "Rozklad je (x − 1)(x − 2). Parabola je otevřená nahoru, proto je nezáporná vně kořenů včetně kořenů.",
+              "topic": "Kvadratické nerovnice"
+            },
+            {
+              "prompt": "Je x = 0 řešením nerovnice x² + 1 > 0?",
+              "options": [
+                "ano",
+                "ne",
+                "jen při x > 0",
+                "nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "Dosadíme x = 0: 0² + 1 = 1 a 1 > 0, takže ano.",
+              "topic": "Kvadratické nerovnice"
+            }
+          ]
         },
         {
           "title": "Vrchol, minimum a maximum paraboly",
@@ -176,7 +822,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kvadratická funkce má tvar f(x)=ax²+bx+c, kde a≠0. Její graf je parabola. Znaménko a určuje orientaci: pro a>0 je otevřená nahoru a má minimum, pro a<0 dolů a má maximum. Souřadnice vrcholu lze určit xᵥ=−b/(2a), yᵥ=f(xᵥ). Kořeny jsou průsečíky s osou x. Při změně koeficientů se mění poloha a šířka paraboly.",
-          "examples": "Uvažuj f(x)=x²−4x+3. Vrchol má xᵥ=−(−4)/(2·1)=2 a yᵥ=f(2)=−1, tedy V=(2;−1). Kořeny: x²−4x+3=(x−1)(x−3), takže x=1 a x=3. Ověření: f(1)=f(3)=0."
+          "examples": "Uvažuj f(x)=x²−4x+3. Vrchol má xᵥ=−(−4)/(2·1)=2 a yᵥ=f(2)=−1, tedy V=(2;−1). Kořeny: x²−4x+3=(x−1)(x−3), takže x=1 a x=3. Ověření: f(1)=f(3)=0.",
+          "questions": [
+            {
+              "prompt": "Urči vrchol paraboly y = (x − 2)² + 3.",
+              "options": [
+                "(2; 3)",
+                "(−2; 3)",
+                "(2; −3)",
+                "(3; 2)"
+              ],
+              "answer": 0,
+              "explanation": "Vrcholový tvar y = (x − p)² + q má vrchol (p; q). Zde (2; 3).",
+              "topic": "Vrchol, minimum a maximum paraboly"
+            },
+            {
+              "prompt": "Jaká je nejmenší hodnota funkce y = (x + 1)² − 4?",
+              "options": [
+                "−4",
+                "−1",
+                "0",
+                "4"
+              ],
+              "answer": 0,
+              "explanation": "Čtverec je vždy nezáporný a nejmenší je 0. Minimum funkce je tedy −4.",
+              "topic": "Vrchol, minimum a maximum paraboly"
+            },
+            {
+              "prompt": "V jakém bodě má y = x² − 4x + 7 minimum?",
+              "options": [
+                "(2; 3)",
+                "(−2; 3)",
+                "(4; 7)",
+                "(2; 7)"
+              ],
+              "answer": 0,
+              "explanation": "Souřadnice vrcholu: x = −b/(2a) = 4/2 = 2. y = 4 − 8 + 7 = 3. Vrchol je (2; 3).",
+              "topic": "Vrchol, minimum a maximum paraboly"
+            }
+          ]
         }
       ]
     },
@@ -191,7 +875,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu.",
+          "questions": [
+            {
+              "prompt": "Pravoúhlý trojúhelník má přeponu 10 cm a odvěsnu proti úhlu α dlouhou 6 cm. Kolik je sin α?",
+              "options": [
+                "0,6",
+                "0,8",
+                "1,6",
+                "0,4"
+              ],
+              "answer": 0,
+              "explanation": "sin α = protilehlá odvěsna / přepona = 6/10 = 0,6.",
+              "topic": "Sinus, kosinus a tangens v pravoúhlém trojúhelníku"
+            },
+            {
+              "prompt": "Který poměr vyjadřuje cos α v pravoúhlém trojúhelníku?",
+              "options": [
+                "protilehlá odvěsna / přepona",
+                "přilehlá odvěsna / přepona",
+                "přepona / odvěsna",
+                "protilehlá / přilehlá"
+              ],
+              "answer": 1,
+              "explanation": "Kosinus úhlu je poměr přilehlé odvěsny k přeponě.",
+              "topic": "Sinus, kosinus a tangens v pravoúhlém trojúhelníku"
+            },
+            {
+              "prompt": "Žebřík dlouhý 5 m se opírá o zeď; jeho pata je 3 m od zdi. Jak vysoko dosahuje?",
+              "options": [
+                "3 m",
+                "4 m",
+                "5 m",
+                "8 m"
+              ],
+              "answer": 1,
+              "explanation": "Přepona je 5 m, jedna odvěsna 3 m. Druhá je √(5² − 3²) = √16 = 4 m.",
+              "topic": "Sinus, kosinus a tangens v pravoúhlém trojúhelníku"
+            }
+          ]
         },
         {
           "title": "Goniometrické funkce a jednotková kružnice",
@@ -200,7 +922,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu.",
+          "questions": [
+            {
+              "prompt": "Na jednotkové kružnici má bod pro úhel 0° souřadnice:",
+              "options": [
+                "(0; 1)",
+                "(1; 0)",
+                "(−1; 0)",
+                "(0; −1)"
+              ],
+              "answer": 1,
+              "explanation": "Úhel 0° leží na kladné poloose x, proto jsou souřadnice (1; 0).",
+              "topic": "Goniometrické funkce a jednotková kružnice"
+            },
+            {
+              "prompt": "Kolik je sin 30°?",
+              "options": [
+                "1",
+                "√3/2",
+                "1/2",
+                "0"
+              ],
+              "answer": 2,
+              "explanation": "Základní hodnota sin 30° je 1/2.",
+              "topic": "Goniometrické funkce a jednotková kružnice"
+            },
+            {
+              "prompt": "Ve kterém kvadrantu jsou sinus i kosinus záporné?",
+              "options": [
+                "I.",
+                "II.",
+                "III.",
+                "IV."
+              ],
+              "answer": 2,
+              "explanation": "Ve III. kvadrantu jsou x i y souřadnice záporné, tedy cos i sin jsou záporné.",
+              "topic": "Goniometrické funkce a jednotková kružnice"
+            }
+          ]
         },
         {
           "title": "Sinová a kosinová věta",
@@ -209,7 +969,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu.",
+          "questions": [
+            {
+              "prompt": "V trojúhelníku je a = 5, b = 7 a úhel γ = 60°. Urči c podle kosinové věty.",
+              "options": [
+                "√39",
+                "√74",
+                "12",
+                "√14"
+              ],
+              "answer": 0,
+              "explanation": "c² = a² + b² − 2ab cos γ = 25 + 49 − 70·0,5 = 39, tedy c = √39.",
+              "topic": "Sinová a kosinová věta"
+            },
+            {
+              "prompt": "V trojúhelníku platí a/sin α = b/sin β. Která věta se používá?",
+              "options": [
+                "Pythagorova",
+                "sinová",
+                "kosinová",
+                "Thaletova"
+              ],
+              "answer": 1,
+              "explanation": "Rovnost stran dělených siny protilehlých úhlů je sinová věta.",
+              "topic": "Sinová a kosinová věta"
+            },
+            {
+              "prompt": "Strana a = 8 leží proti úhlu 30°. Jak dlouhá je strana b proti úhlu 90°?",
+              "options": [
+                "4",
+                "8",
+                "16",
+                "12"
+              ],
+              "answer": 2,
+              "explanation": "Ze sinové věty b/sin 90° = 8/sin 30°. Proto b = 8/(1/2) = 16.",
+              "topic": "Sinová a kosinová věta"
+            }
+          ]
         },
         {
           "title": "Obsah a obvod rovinných útvarů",
@@ -218,7 +1016,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Obsah a obvod rovinných útvarů“ patří do oblasti Trigonometrie a měření geometrických útvarů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Obsah a obvod rovinných útvarů“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Obsah a obvod rovinných útvarů“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Obsah trojúhelníku se základnou 8 cm a výškou 5 cm je:",
+              "options": [
+                "40 cm²",
+                "20 cm²",
+                "13 cm²",
+                "26 cm²"
+              ],
+              "answer": 1,
+              "explanation": "S = (a·v)/2 = (8·5)/2 = 20 cm².",
+              "topic": "Obsah a obvod rovinných útvarů"
+            },
+            {
+              "prompt": "Obdélník má strany 4 cm a 7 cm. Jaký je jeho obvod?",
+              "options": [
+                "11 cm",
+                "22 cm",
+                "28 cm",
+                "14 cm"
+              ],
+              "answer": 1,
+              "explanation": "Obvod je 2(a + b) = 2(4 + 7) = 22 cm.",
+              "topic": "Obsah a obvod rovinných útvarů"
+            },
+            {
+              "prompt": "Kruh má poloměr 3 cm. Jaký je jeho obsah?",
+              "options": [
+                "6π cm²",
+                "9π cm²",
+                "3π cm²",
+                "12π cm²"
+              ],
+              "answer": 1,
+              "explanation": "Obsah kruhu S = πr² = π·3² = 9π cm².",
+              "topic": "Obsah a obvod rovinných útvarů"
+            }
+          ]
         },
         {
           "title": "Objem a povrch těles",
@@ -227,7 +1063,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm².",
+          "questions": [
+            {
+              "prompt": "Válec má poloměr 2 cm a výšku 5 cm. Jaký je objem?",
+              "options": [
+                "10π cm³",
+                "20π cm³",
+                "25π cm³",
+                "40π cm³"
+              ],
+              "answer": 1,
+              "explanation": "Objem válce V = πr²v = π·2²·5 = 20π cm³.",
+              "topic": "Objem a povrch těles"
+            },
+            {
+              "prompt": "Krychle má hranu 3 cm. Jaký je její povrch?",
+              "options": [
+                "9 cm²",
+                "27 cm²",
+                "54 cm²",
+                "81 cm²"
+              ],
+              "answer": 2,
+              "explanation": "Krychle má šest stěn o obsahu 3² = 9 cm². Povrch je 6·9 = 54 cm².",
+              "topic": "Objem a povrch těles"
+            },
+            {
+              "prompt": "Kvádr má rozměry 2 cm, 3 cm a 4 cm. Jaký je objem?",
+              "options": [
+                "9 cm³",
+                "24 cm³",
+                "18 cm³",
+                "12 cm³"
+              ],
+              "answer": 1,
+              "explanation": "Objem kvádru je součin rozměrů: 2·3·4 = 24 cm³.",
+              "topic": "Objem a povrch těles"
+            }
+          ]
         },
         {
           "title": "Trigonometrické rovnice – základy",
@@ -236,7 +1110,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu.",
+          "questions": [
+            {
+              "prompt": "Vyřeš sin x = 0 v intervalu ⟨0°; 360°).",
+              "options": [
+                "0° a 180°",
+                "90° a 270°",
+                "0° a 360°",
+                "jen 180°"
+              ],
+              "answer": 0,
+              "explanation": "Sinus je nulový na vodorovné ose jednotkové kružnice: x = 0° a 180°. 360° do intervalu nepatří.",
+              "topic": "Trigonometrické rovnice – základy"
+            },
+            {
+              "prompt": "Vyřeš cos x = 1 v intervalu ⟨0°; 360°).",
+              "options": [
+                "0°",
+                "180°",
+                "90°",
+                "270°"
+              ],
+              "answer": 0,
+              "explanation": "Kosinus je 1 v bodě (1; 0), tedy pro x = 0°. Hodnota 360° je z intervalu vyloučena.",
+              "topic": "Trigonometrické rovnice – základy"
+            },
+            {
+              "prompt": "Které řešení splňuje tan x = 1 v intervalu ⟨0°; 180°⟩?",
+              "options": [
+                "30°",
+                "45°",
+                "90°",
+                "135°"
+              ],
+              "answer": 1,
+              "explanation": "tan 45° = 1. V tomto intervalu je to jediné řešení; v 90° tangens není definován.",
+              "topic": "Trigonometrické rovnice – základy"
+            }
+          ]
         }
       ]
     },
@@ -251,7 +1163,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kombinatorika počítá možnosti bez jejich vypisování. Faktoriál n! je součin 1·2·…·n a 0!=1. U permutací záleží na pořadí všech prvků, u variací na pořadí vybraných prvků a u kombinací na pořadí nezáleží. Rozhodující otázka zní: vybíráme všechny, nebo jen část a záleží na pořadí?",
-          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20."
+          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20.",
+          "questions": [
+            {
+              "prompt": "Vypočítej 5!.",
+              "options": [
+                "20",
+                "60",
+                "120",
+                "25"
+              ],
+              "answer": 2,
+              "explanation": "5! = 5·4·3·2·1 = 120.",
+              "topic": "Faktoriál"
+            },
+            {
+              "prompt": "Kolik je 0!?",
+              "options": [
+                "0",
+                "1",
+                "není definováno",
+                "10"
+              ],
+              "answer": 1,
+              "explanation": "Z definice faktoriálu platí 0! = 1.",
+              "topic": "Faktoriál"
+            },
+            {
+              "prompt": "Zjednoduš 6!/4!.",
+              "options": [
+                "2",
+                "12",
+                "30",
+                "720"
+              ],
+              "answer": 2,
+              "explanation": "6!/4! = (6·5·4!)/4! = 6·5 = 30.",
+              "topic": "Faktoriál"
+            }
+          ]
         },
         {
           "title": "Variace a permutace",
@@ -260,7 +1210,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kombinatorika počítá možnosti bez jejich vypisování. Faktoriál n! je součin 1·2·…·n a 0!=1. U permutací záleží na pořadí všech prvků, u variací na pořadí vybraných prvků a u kombinací na pořadí nezáleží. Rozhodující otázka zní: vybíráme všechny, nebo jen část a záleží na pořadí?",
-          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20."
+          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20.",
+          "questions": [
+            {
+              "prompt": "Kolika způsoby lze seřadit 4 různé knihy do řady?",
+              "options": [
+                "4",
+                "12",
+                "16",
+                "24"
+              ],
+              "answer": 3,
+              "explanation": "Počet permutací čtyř různých předmětů je 4! = 24.",
+              "topic": "Variace a permutace"
+            },
+            {
+              "prompt": "Kolik dvouciferných čísel lze vytvořit z číslic 1, 2, 3 bez opakování?",
+              "options": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ],
+              "answer": 1,
+              "explanation": "Na první místo jsou 3 možnosti a na druhé 2: 3·2 = 6.",
+              "topic": "Variace a permutace"
+            },
+            {
+              "prompt": "Kolik různých trojic po sobě jdoucích vítězů (1., 2., 3. místo) lze vybrat z 5 běžců?",
+              "options": [
+                "10",
+                "15",
+                "60",
+                "125"
+              ],
+              "answer": 2,
+              "explanation": "Pořadí je důležité: 5·4·3 = 60 variací bez opakování.",
+              "topic": "Variace a permutace"
+            }
+          ]
         },
         {
           "title": "Kombinace",
@@ -269,7 +1257,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kombinatorika počítá možnosti bez jejich vypisování. Faktoriál n! je součin 1·2·…·n a 0!=1. U permutací záleží na pořadí všech prvků, u variací na pořadí vybraných prvků a u kombinací na pořadí nezáleží. Rozhodující otázka zní: vybíráme všechny, nebo jen část a záleží na pořadí?",
-          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20."
+          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20.",
+          "questions": [
+            {
+              "prompt": "Kolika způsoby lze vybrat 2 žáky z 5, pokud na pořadí nezáleží?",
+              "options": [
+                "10",
+                "20",
+                "25",
+                "5"
+              ],
+              "answer": 0,
+              "explanation": "Jde o kombinace: C(5,2) = 5·4/(2·1) = 10.",
+              "topic": "Kombinace"
+            },
+            {
+              "prompt": "Je při výběru tříčlenné komise z osmi lidí důležité pořadí?",
+              "options": [
+                "ano, vždy",
+                "ne, jde o kombinaci",
+                "jen u dvou lidí",
+                "nelze určit"
+              ],
+              "answer": 1,
+              "explanation": "Komise je stejná bez ohledu na pořadí jmen, proto používáme kombinace.",
+              "topic": "Kombinace"
+            },
+            {
+              "prompt": "Vypočítej C(6,1).",
+              "options": [
+                "1",
+                "6",
+                "12",
+                "36"
+              ],
+              "answer": 1,
+              "explanation": "Vybrat jednoho ze šesti lze šesti způsoby: C(6,1) = 6.",
+              "topic": "Kombinace"
+            }
+          ]
         },
         {
           "title": "Binomická věta",
@@ -278,7 +1304,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Kombinatorika počítá možnosti bez jejich vypisování. Faktoriál n! je součin 1·2·…·n a 0!=1. U permutací záleží na pořadí všech prvků, u variací na pořadí vybraných prvků a u kombinací na pořadí nezáleží. Rozhodující otázka zní: vybíráme všechny, nebo jen část a záleží na pořadí?",
-          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20."
+          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20.",
+          "questions": [
+            {
+              "prompt": "Jaký je koeficient u x²y ve výrazu (x + y)³?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "Rozvoj je x³ + 3x²y + 3xy² + y³. Hledaný koeficient je 3.",
+              "topic": "Binomická věta"
+            },
+            {
+              "prompt": "Který člen obsahuje rozvoj (a + b)²?",
+              "options": [
+                "a² + 2ab + b²",
+                "a² + b²",
+                "a² − 2ab + b²",
+                "2a + 2b"
+              ],
+              "answer": 0,
+              "explanation": "Podle binomické věty (a + b)² = a² + 2ab + b².",
+              "topic": "Binomická věta"
+            },
+            {
+              "prompt": "Jaký je poslední člen rozvoje (x + 2)⁴?",
+              "options": [
+                "x⁴",
+                "8x",
+                "16",
+                "4x²"
+              ],
+              "answer": 2,
+              "explanation": "Poslední člen vznikne volbou 2 ve všech čtyřech činitelích: 2⁴ = 16.",
+              "topic": "Binomická věta"
+            }
+          ]
         },
         {
           "title": "Klasická pravděpodobnost",
@@ -287,7 +1351,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Pravděpodobnost je číslo od 0 do 1. Při stejně možných výsledcích platí P(A)=počet příznivých výsledků / počet všech výsledků. Pro nezávislé jevy A a B platí P(A∩B)=P(A)P(B). Podmíněná pravděpodobnost P(A|B) popisuje šanci A za předpokladu, že B nastal, a počítá se P(A∩B)/P(B), pokud P(B)>0.",
-          "examples": "Při hodu férovou kostkou je pravděpodobnost sudého čísla 3/6=1/2. Při dvou nezávislých hodech je pravděpodobnost dvou šestek (1/6)·(1/6)=1/36."
+          "examples": "Při hodu férovou kostkou je pravděpodobnost sudého čísla 3/6=1/2. Při dvou nezávislých hodech je pravděpodobnost dvou šestek (1/6)·(1/6)=1/36.",
+          "questions": [
+            {
+              "prompt": "V sáčku jsou 3 červené a 2 modré kuličky. Jaká je pravděpodobnost vytažení modré?",
+              "options": [
+                "2/5",
+                "3/5",
+                "1/2",
+                "2/3"
+              ],
+              "answer": 0,
+              "explanation": "Příznivé jsou 2 modré z celkových 5 kuliček, tedy 2/5.",
+              "topic": "Klasická pravděpodobnost"
+            },
+            {
+              "prompt": "Při hodu kostkou je pravděpodobnost čísla většího než 4:",
+              "options": [
+                "1/6",
+                "1/3",
+                "1/2",
+                "2/3"
+              ],
+              "answer": 1,
+              "explanation": "Příznivé výsledky jsou 5 a 6, tedy 2 ze 6. Pravděpodobnost je 2/6 = 1/3.",
+              "topic": "Klasická pravděpodobnost"
+            },
+            {
+              "prompt": "Jaká je pravděpodobnost jistého jevu?",
+              "options": [
+                "0",
+                "1/2",
+                "1",
+                "záleží na počtu pokusů"
+              ],
+              "answer": 2,
+              "explanation": "Jistý jev nastane vždy, jeho pravděpodobnost je 1 (100 %).",
+              "topic": "Klasická pravděpodobnost"
+            }
+          ]
         },
         {
           "title": "Nezávislé jevy a podmíněná pravděpodobnost",
@@ -296,7 +1398,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Pravděpodobnost je číslo od 0 do 1. Při stejně možných výsledcích platí P(A)=počet příznivých výsledků / počet všech výsledků. Pro nezávislé jevy A a B platí P(A∩B)=P(A)P(B). Podmíněná pravděpodobnost P(A|B) popisuje šanci A za předpokladu, že B nastal, a počítá se P(A∩B)/P(B), pokud P(B)>0.",
-          "examples": "Při hodu férovou kostkou je pravděpodobnost sudého čísla 3/6=1/2. Při dvou nezávislých hodech je pravděpodobnost dvou šestek (1/6)·(1/6)=1/36."
+          "examples": "Při hodu férovou kostkou je pravděpodobnost sudého čísla 3/6=1/2. Při dvou nezávislých hodech je pravděpodobnost dvou šestek (1/6)·(1/6)=1/36.",
+          "questions": [
+            {
+              "prompt": "Dvakrát hodíme mincí. Jaká je pravděpodobnost, že v obou hodech padne panna?",
+              "options": [
+                "1/2",
+                "1/4",
+                "3/4",
+                "1/8"
+              ],
+              "answer": 1,
+              "explanation": "Hody jsou nezávislé. Pravděpodobnost je 1/2 · 1/2 = 1/4.",
+              "topic": "Nezávislé jevy a podmíněná pravděpodobnost"
+            },
+            {
+              "prompt": "Jestliže P(A) = 0,4 a P(B) = 0,5 a jevy jsou nezávislé, kolik je P(A ∩ B)?",
+              "options": [
+                "0,9",
+                "0,2",
+                "0,1",
+                "0,45"
+              ],
+              "answer": 1,
+              "explanation": "U nezávislých jevů násobíme: 0,4·0,5 = 0,2.",
+              "topic": "Nezávislé jevy a podmíněná pravděpodobnost"
+            },
+            {
+              "prompt": "V krabici jsou 2 bílé a 3 černé kuličky. Bez vracení vytáhneme dvě. Jaká je pravděpodobnost, že obě budou bílé?",
+              "options": [
+                "1/5",
+                "1/10",
+                "2/5",
+                "4/25"
+              ],
+              "answer": 1,
+              "explanation": "První bílá: 2/5. Poté zbývá 1 bílá ze 4: 1/4. Součin 2/5·1/4 = 1/10.",
+              "topic": "Nezávislé jevy a podmíněná pravděpodobnost"
+            }
+          ]
         }
       ]
     },
@@ -311,7 +1451,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Dělitelnost a prvočísla“ patří do oblasti Vlastnosti celých čísel. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Dělitelnost a prvočísla“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Dělitelnost a prvočísla“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Které číslo je prvočíslo?",
+              "options": [
+                "1",
+                "21",
+                "29",
+                "39"
+              ],
+              "answer": 2,
+              "explanation": "29 má pouze dva kladné dělitele: 1 a 29. Číslo 1 není prvočíslo.",
+              "topic": "Dělitelnost a prvočísla"
+            },
+            {
+              "prompt": "Je 91 prvočíslo?",
+              "options": [
+                "ano",
+                "ne, 91 = 7·13",
+                "ne, 91 = 9·10 + 1",
+                "nelze určit"
+              ],
+              "answer": 1,
+              "explanation": "91 = 7·13, má tedy kromě 1 a sebe další dělitele.",
+              "topic": "Dělitelnost a prvočísla"
+            },
+            {
+              "prompt": "Které číslo je dělitelné 3?",
+              "options": [
+                "124",
+                "235",
+                "417",
+                "502"
+              ],
+              "answer": 2,
+              "explanation": "Součet číslic 417 je 4 + 1 + 7 = 12, což je dělitelné 3.",
+              "topic": "Dělitelnost a prvočísla"
+            }
+          ]
         },
         {
           "title": "Největší společný dělitel a nejmenší společný násobek",
@@ -320,7 +1498,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Největší společný dělitel a nejmenší společný násobek“ patří do oblasti Vlastnosti celých čísel. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Největší společný dělitel a nejmenší společný násobek“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Největší společný dělitel a nejmenší společný násobek“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Urči NSD(18, 30).",
+              "options": [
+                "3",
+                "6",
+                "9",
+                "90"
+              ],
+              "answer": 1,
+              "explanation": "Dělitelé společné obou čísel mají největší hodnotu 6.",
+              "topic": "Největší společný dělitel a nejmenší společný násobek"
+            },
+            {
+              "prompt": "Urči nejmenší společný násobek čísel 6 a 8.",
+              "options": [
+                "12",
+                "24",
+                "48",
+                "56"
+              ],
+              "answer": 1,
+              "explanation": "Násobky 6: 6, 12, 18, 24…; násobky 8: 8, 16, 24… První společný je 24.",
+              "topic": "Největší společný dělitel a nejmenší společný násobek"
+            },
+            {
+              "prompt": "Dvě světla blikají po 12 s a 18 s. Za kolik sekund bliknou současně, pokud právě blikla obě?",
+              "options": [
+                "6",
+                "30",
+                "36",
+                "216"
+              ],
+              "answer": 2,
+              "explanation": "Hledáme NSN(12,18) = 36 s. Po 36 sekundách se jejich periody znovu sejdou.",
+              "topic": "Největší společný dělitel a nejmenší společný násobek"
+            }
+          ]
         },
         {
           "title": "Zbytky po dělení",
@@ -329,7 +1545,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Zbytky po dělení“ patří do oblasti Vlastnosti celých čísel. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Zbytky po dělení“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Zbytky po dělení“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Jaký zbytek dostaneš po dělení 29 číslem 6?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "29 = 6·4 + 5. Zbytek je 5.",
+              "topic": "Zbytky po dělení"
+            },
+            {
+              "prompt": "Který zbytek může vzniknout při dělení číslem 5?",
+              "options": [
+                "5",
+                "6",
+                "−1",
+                "4"
+              ],
+              "answer": 3,
+              "explanation": "Při dělení přirozeným číslem 5 je zbytek jeden z čísel 0, 1, 2, 3, 4.",
+              "topic": "Zbytky po dělení"
+            },
+            {
+              "prompt": "Jaký zbytek má 7² po dělení 5?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 0,
+              "explanation": "7² = 49 a 49 = 5·9 + 4. Zbytek je 4.",
+              "topic": "Zbytky po dělení"
+            }
+          ]
         },
         {
           "title": "Diofantické rovnice – základy",
@@ -338,7 +1592,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Diofantické rovnice – základy“ patří do oblasti Vlastnosti celých čísel. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Diofantické rovnice – základy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Diofantické rovnice – základy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Která dvojice je řešením rovnice 2x + 3y = 12 v celých nezáporných číslech?",
+              "options": [
+                "x = 3, y = 2",
+                "x = 2, y = 3",
+                "x = 1, y = 4",
+                "x = 0, y = 3"
+              ],
+              "answer": 0,
+              "explanation": "Dosadíme x = 3, y = 2: 2·3 + 3·2 = 6 + 6 = 12.",
+              "topic": "Diofantické rovnice – základy"
+            },
+            {
+              "prompt": "Má rovnice 4x + 6y = 5 celočíselné řešení?",
+              "options": [
+                "ano",
+                "ne, levá strana je vždy sudá",
+                "ano, x = 1, y = 1",
+                "ne, protože x a y musí být kladná"
+              ],
+              "answer": 1,
+              "explanation": "Levá strana 4x + 6y je pro celá x, y vždy sudá. Nemůže se rovnat lichému číslu 5.",
+              "topic": "Diofantické rovnice – základy"
+            },
+            {
+              "prompt": "Najdi nezáporná celá řešení x + y = 5.",
+              "options": [
+                "jen (2,3)",
+                "(0,5), (1,4), …, (5,0)",
+                "žádná",
+                "jen (5,5)"
+              ],
+              "answer": 1,
+              "explanation": "x může být 0 až 5 a y = 5 − x. Vznikne šest dvojic od (0,5) do (5,0).",
+              "topic": "Diofantické rovnice – základy"
+            }
+          ]
         },
         {
           "title": "Číselné soustavy",
@@ -347,7 +1639,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Číselné soustavy“ patří do oblasti Vlastnosti celých čísel. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Číselné soustavy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Číselné soustavy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Zapiš číslo 13 ve dvojkové soustavě.",
+              "options": [
+                "1011",
+                "1101",
+                "1110",
+                "1001"
+              ],
+              "answer": 1,
+              "explanation": "13 = 8 + 4 + 1, tedy v bitech 8, 4, 2, 1 je 1 1 0 1: 1101₂.",
+              "topic": "Číselné soustavy"
+            },
+            {
+              "prompt": "Převeď 1010₂ do desítkové soustavy.",
+              "options": [
+                "8",
+                "10",
+                "12",
+                "5"
+              ],
+              "answer": 1,
+              "explanation": "1010₂ = 1·8 + 0·4 + 1·2 + 0·1 = 10.",
+              "topic": "Číselné soustavy"
+            },
+            {
+              "prompt": "Kolik je 111₂ + 1₂?",
+              "options": [
+                "1000₂",
+                "1111₂",
+                "101₂",
+                "110₂"
+              ],
+              "answer": 0,
+              "explanation": "111₂ je 7. Po přičtení 1 dostaneme 8, což je 1000₂.",
+              "topic": "Číselné soustavy"
+            }
+          ]
         },
         {
           "title": "Důkazy dělitelnosti",
@@ -356,7 +1686,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Množina je soubor jednoznačně určených prvků. Sjednocení A∪B obsahuje prvky alespoň jedné množiny, průnik A∩B prvky obou a doplněk prvky mimo A vzhledem k univerzu. Výrok je tvrzení, které je pravdivé nebo nepravdivé. Implikace „jestliže P, pak Q“ je nepravdivá pouze tehdy, když P platí a Q neplatí; ekvivalence znamená platnost obou směrů.",
-          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4."
+          "examples": "Nechť A={1,2,3}, B={3,4}. Potom A∩B={3} a A∪B={1,2,3,4}. Výrok „jestliže je číslo dělitelné 4, pak je sudé“ je pravdivý; obrácený směr neplatí, protože 6 je sudé, ale není dělitelné 4.",
+          "questions": [
+            {
+              "prompt": "Proč je součet dvou po sobě jdoucích celých čísel vždy lichý?",
+              "options": [
+                "protože obě jsou sudá",
+                "protože jedno je sudé a druhé liché",
+                "protože součet je vždy násobkem 4",
+                "nelze to dokázat"
+              ],
+              "answer": 1,
+              "explanation": "Dvě po sobě jdoucí celá čísla mají opačnou paritu: jedno sudé, druhé liché. Jejich součet je lichý.",
+              "topic": "Důkazy dělitelnosti"
+            },
+            {
+              "prompt": "Který zápis dokazuje, že součin dvou po sobě jdoucích čísel je sudý?",
+              "options": [
+                "n(n + 1), jeden z činitelů je sudý",
+                "n + (n + 1) = 2n",
+                "n² + 1",
+                "2n + 1"
+              ],
+              "answer": 0,
+              "explanation": "Z čísel n a n + 1 je jedno vždy sudé, takže jejich součin je dělitelný 2.",
+              "topic": "Důkazy dělitelnosti"
+            },
+            {
+              "prompt": "Jak lze dokázat, že n² − n je sudé pro každé celé n?",
+              "options": [
+                "n² − n = n(n − 1), součin sousedních čísel",
+                "n² − n je vždy prvočíslo",
+                "stačí zkusit n = 1",
+                "protože n² je vždy sudé"
+              ],
+              "answer": 0,
+              "explanation": "n² − n = n(n − 1). Z čísel n a n − 1 je jedno sudé, proto je součin sudý.",
+              "topic": "Důkazy dělitelnosti"
+            }
+          ]
         }
       ]
     },
@@ -371,7 +1739,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Shodnost a podobnost“ patří do oblasti Geometrie v rovině a prostoru. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Shodnost a podobnost“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Shodnost a podobnost“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Dva trojúhelníky mají shodné všechny tři odpovídající strany. Jsou:",
+              "options": [
+                "podobné, ale ne shodné",
+                "shodné",
+                "vždy pravoúhlé",
+                "rovnostranné"
+              ],
+              "answer": 1,
+              "explanation": "Shodnost podle věty sss: pokud se shodují všechny tři odpovídající strany, trojúhelníky jsou shodné.",
+              "topic": "Shodnost a podobnost"
+            },
+            {
+              "prompt": "Dva podobné trojúhelníky mají odpovídající strany v poměru 2 : 3. Menší strana 4 cm odpovídá větší straně:",
+              "options": [
+                "5 cm",
+                "6 cm",
+                "7 cm",
+                "8 cm"
+              ],
+              "answer": 1,
+              "explanation": "Měřítko z menšího na větší je 3/2. Proto 4·3/2 = 6 cm.",
+              "topic": "Shodnost a podobnost"
+            },
+            {
+              "prompt": "Trojúhelníky jsou podobné, pokud mají:",
+              "options": [
+                "všechny strany stejné",
+                "odpovídající úhly shodné a strany ve stejném poměru",
+                "stejný obvod",
+                "stejný obsah"
+              ],
+              "answer": 1,
+              "explanation": "Podobnost zachovává tvar: odpovídající úhly jsou shodné a odpovídající strany ve stejném poměru.",
+              "topic": "Shodnost a podobnost"
+            }
+          ]
         },
         {
           "title": "Trojúhelníky a čtyřúhelníky",
@@ -380,7 +1786,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm².",
+          "questions": [
+            {
+              "prompt": "Součet vnitřních úhlů každého trojúhelníku je:",
+              "options": [
+                "90°",
+                "180°",
+                "270°",
+                "360°"
+              ],
+              "answer": 1,
+              "explanation": "Součet vnitřních úhlů v eukleidovském trojúhelníku je 180°.",
+              "topic": "Trojúhelníky a čtyřúhelníky"
+            },
+            {
+              "prompt": "Rovnoběžník má jednu stranu 7 cm a sousední 4 cm. Jaký je obvod?",
+              "options": [
+                "11 cm",
+                "22 cm",
+                "28 cm",
+                "14 cm"
+              ],
+              "answer": 1,
+              "explanation": "Protilehlé strany jsou stejně dlouhé. Obvod je 2(7 + 4) = 22 cm.",
+              "topic": "Trojúhelníky a čtyřúhelníky"
+            },
+            {
+              "prompt": "V pravoúhlém trojúhelníku mají odvěsny 6 cm a 8 cm. Jak dlouhá je přepona?",
+              "options": [
+                "10 cm",
+                "12 cm",
+                "14 cm",
+                "7 cm"
+              ],
+              "answer": 0,
+              "explanation": "Pythagorova věta: c = √(6² + 8²) = √100 = 10 cm.",
+              "topic": "Trojúhelníky a čtyřúhelníky"
+            }
+          ]
         },
         {
           "title": "Kružnice a kruh",
@@ -389,7 +1833,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm².",
+          "questions": [
+            {
+              "prompt": "Kruh má průměr 10 cm. Jaký je jeho obvod?",
+              "options": [
+                "5π cm",
+                "10π cm",
+                "20π cm",
+                "100π cm"
+              ],
+              "answer": 1,
+              "explanation": "Obvod kruhu je o = πd = 10π cm.",
+              "topic": "Kružnice a kruh"
+            },
+            {
+              "prompt": "Jaký je obsah mezikruží s vnějším poloměrem 5 cm a vnitřním 3 cm?",
+              "options": [
+                "16π cm²",
+                "8π cm²",
+                "25π cm²",
+                "34π cm²"
+              ],
+              "answer": 0,
+              "explanation": "S = πR² − πr² = π(25 − 9) = 16π cm².",
+              "topic": "Kružnice a kruh"
+            },
+            {
+              "prompt": "Středový úhel 90° vymezuje jakou část kruhu?",
+              "options": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "1/8"
+              ],
+              "answer": 2,
+              "explanation": "90° je čtvrtina plného úhlu 360°, tedy čtvrtina kruhu.",
+              "topic": "Kružnice a kruh"
+            }
+          ]
         },
         {
           "title": "Geometrická zobrazení",
@@ -398,7 +1880,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162.",
+          "questions": [
+            {
+              "prompt": "Jaký je obraz bodu A(2; −3) při osové souměrnosti podle osy x?",
+              "options": [
+                "(−2; −3)",
+                "(2; 3)",
+                "(−2; 3)",
+                "(3; 2)"
+              ],
+              "answer": 1,
+              "explanation": "Při souměrnosti podle osy x zůstává x stejné a znaménko y se změní: (2; 3).",
+              "topic": "Geometrická zobrazení"
+            },
+            {
+              "prompt": "Otočení kolem pevného bodu zachovává:",
+              "options": [
+                "jen obvod",
+                "vzdálenosti a úhly",
+                "pouze obsah",
+                "souřadnici x"
+              ],
+              "answer": 1,
+              "explanation": "Otočení je shodné zobrazení, zachovává vzdálenosti, velikosti úhlů i tvar.",
+              "topic": "Geometrická zobrazení"
+            },
+            {
+              "prompt": "Posunutí o vektor (3; −2) převede bod (1; 4) na:",
+              "options": [
+                "(4; 2)",
+                "(−2; 6)",
+                "(3; 4)",
+                "(4; 6)"
+              ],
+              "answer": 0,
+              "explanation": "Sečteme souřadnice bodu a vektoru: (1 + 3; 4 − 2) = (4; 2).",
+              "topic": "Geometrická zobrazení"
+            }
+          ]
         },
         {
           "title": "Tělesa a jejich řezy",
@@ -407,7 +1927,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm².",
+          "questions": [
+            {
+              "prompt": "Kolik stěn má krychle?",
+              "options": [
+                "4",
+                "6",
+                "8",
+                "12"
+              ],
+              "answer": 1,
+              "explanation": "Krychle má šest čtvercových stěn.",
+              "topic": "Tělesa a jejich řezy"
+            },
+            {
+              "prompt": "Řez krychle rovinou rovnoběžnou se stěnou je:",
+              "options": [
+                "trojúhelník",
+                "čtverec",
+                "kruh",
+                "vždy šestiúhelník"
+              ],
+              "answer": 1,
+              "explanation": "Rovina rovnoběžná se stěnou vytvoří řez shodný se stěnou, tedy čtverec.",
+              "topic": "Tělesa a jejich řezy"
+            },
+            {
+              "prompt": "Kolik vrcholů má pravidelný čtyřboký jehlan?",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Čtyřboký jehlan má čtyři vrcholy podstavy a jeden vrchol hlavní, celkem 5.",
+              "topic": "Tělesa a jejich řezy"
+            }
+          ]
         },
         {
           "title": "Geometrické konstrukce",
@@ -416,7 +1974,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162.",
+          "questions": [
+            {
+              "prompt": "Co je při konstrukci osy úsečky důležité?",
+              "options": [
+                "osa prochází jedním krajním bodem",
+                "každý její bod má stejnou vzdálenost od krajních bodů úsečky",
+                "je rovnoběžná s úsečkou",
+                "má délku úsečky"
+              ],
+              "answer": 1,
+              "explanation": "Osa úsečky je přímka kolmá na úsečku v jejím středu. Její body jsou stejně vzdálené od obou krajních bodů.",
+              "topic": "Geometrické konstrukce"
+            },
+            {
+              "prompt": "Kolik průsečíků mohou mít dvě různé kružnice?",
+              "options": [
+                "nejvýše dva",
+                "vždy jeden",
+                "vždy dva",
+                "nekonečně mnoho"
+              ],
+              "answer": 0,
+              "explanation": "Dvě různé kružnice mohou mít 0, 1 nebo 2 společné body.",
+              "topic": "Geometrické konstrukce"
+            },
+            {
+              "prompt": "Konstrukce trojúhelníku podle věty sss vyžaduje:",
+              "options": [
+                "tři délky stran splňující trojúhelníkovou nerovnost",
+                "dva úhly a jednu stranu",
+                "jen jednu stranu",
+                "tři úhly"
+              ],
+              "answer": 0,
+              "explanation": "Známe-li délky všech tří stran, lze trojúhelník sestrojit, pokud součet každých dvou stran převyšuje třetí.",
+              "topic": "Geometrické konstrukce"
+            }
+          ]
         }
       ]
     },
@@ -431,7 +2027,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Polynomy a jejich kořeny“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Polynomy a jejich kořeny“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Polynomy a jejich kořeny“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Jaký je stupeň polynomu 4x³ − 2x + 7?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 2,
+              "explanation": "Nejvyšší mocnina proměnné s nenulovým koeficientem je x³, stupeň je 3.",
+              "topic": "Polynomy a jejich kořeny"
+            },
+            {
+              "prompt": "Je x = 2 kořenem polynomu P(x) = x² − 5x + 6?",
+              "options": [
+                "ano",
+                "ne",
+                "jen pro x = −2",
+                "nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "P(2) = 4 − 10 + 6 = 0, takže 2 je kořenem.",
+              "topic": "Polynomy a jejich kořeny"
+            },
+            {
+              "prompt": "Kolik komplexních kořenů má polynom stupně 3, započítáme-li jejich násobnosti?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "nekonečně mnoho"
+              ],
+              "answer": 2,
+              "explanation": "Podle základní věty algebry má každý polynom stupně 3 právě tři komplexní kořeny, počítáme-li jejich násobnosti.",
+              "topic": "Polynomy a jejich kořeny"
+            }
+          ]
         },
         {
           "title": "Vietovy vztahy",
@@ -440,7 +2074,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Vietovy vztahy“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Vietovy vztahy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Vietovy vztahy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Kvadratická rovnice má kořeny 2 a 5. Jaký je součet kořenů?",
+              "options": [
+                "7",
+                "10",
+                "3",
+                "−7"
+              ],
+              "answer": 0,
+              "explanation": "Součet kořenů je 2 + 5 = 7.",
+              "topic": "Vietovy vztahy"
+            },
+            {
+              "prompt": "Pro x² − 7x + 10 = 0 je podle Vietových vztahů součin kořenů:",
+              "options": [
+                "−7",
+                "10",
+                "7",
+                "−10"
+              ],
+              "answer": 1,
+              "explanation": "U x² + bx + c = 0 je součin kořenů c. Zde 10.",
+              "topic": "Vietovy vztahy"
+            },
+            {
+              "prompt": "Která rovnice má kořeny −1 a 4?",
+              "options": [
+                "x² + 3x − 4 = 0",
+                "x² − 3x − 4 = 0",
+                "x² − 5x + 4 = 0",
+                "x² + 5x + 4 = 0"
+              ],
+              "answer": 1,
+              "explanation": "Součet kořenů je 3 a součin −4. Rovnice je x² − 3x − 4 = 0.",
+              "topic": "Vietovy vztahy"
+            }
+          ]
         },
         {
           "title": "Rovnice vyšších stupňů",
@@ -449,7 +2121,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Rovnice vyšších stupňů“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Rovnice vyšších stupňů“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Rovnice vyšších stupňů“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Vyřeš x³ − 8 = 0 v reálných číslech.",
+              "options": [
+                "x = 2",
+                "x = −2",
+                "x = 4",
+                "x = ±2"
+              ],
+              "answer": 0,
+              "explanation": "x³ = 8, tedy x = 2.",
+              "topic": "Rovnice vyšších stupňů"
+            },
+            {
+              "prompt": "Který výraz je rozkladem x³ − 1?",
+              "options": [
+                "(x − 1)(x² + x + 1)",
+                "(x + 1)(x² + 1)",
+                "(x − 1)³",
+                "(x + 1)³"
+              ],
+              "answer": 0,
+              "explanation": "Rozdíl třetích mocnin: a³ − b³ = (a − b)(a² + ab + b²).",
+              "topic": "Rovnice vyšších stupňů"
+            },
+            {
+              "prompt": "Jaké reálné řešení má x⁴ = 16?",
+              "options": [
+                "jen x = 2",
+                "x = ±2",
+                "x = 4",
+                "x = ±4"
+              ],
+              "answer": 1,
+              "explanation": "Čtvrtá mocnina 2 i −2 je 16, takže řešení jsou ±2.",
+              "topic": "Rovnice vyšších stupňů"
+            }
+          ]
         },
         {
           "title": "Racionální lomené výrazy",
@@ -458,7 +2168,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Racionální lomené výrazy“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Racionální lomené výrazy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Racionální lomené výrazy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Pro jaké x není výraz 1/(x − 4) definován?",
+              "options": [
+                "x = 0",
+                "x = 1",
+                "x = 4",
+                "x = −4"
+              ],
+              "answer": 2,
+              "explanation": "Jmenovatel nesmí být nula. x − 4 = 0 právě pro x = 4.",
+              "topic": "Racionální lomené výrazy"
+            },
+            {
+              "prompt": "Zjednoduš (x² − 9)/(x + 3).",
+              "options": [
+                "x − 3 pro x ≠ −3",
+                "x + 3 pro x ≠ 3",
+                "x − 3 pro všechna x",
+                "x² − 3"
+              ],
+              "answer": 0,
+              "explanation": "Čitatel = (x − 3)(x + 3). Krátíme x + 3, ale jen pro x ≠ −3.",
+              "topic": "Racionální lomené výrazy"
+            },
+            {
+              "prompt": "Sečti 1/x + 2/(3x), kde x ≠ 0.",
+              "options": [
+                "1/x",
+                "5/(3x)",
+                "3/(4x)",
+                "3/x"
+              ],
+              "answer": 1,
+              "explanation": "Společný jmenovatel je 3x: 1/x = 3/(3x). Součet je 3/(3x) + 2/(3x) = 5/(3x).",
+              "topic": "Racionální lomené výrazy"
+            }
+          ]
         },
         {
           "title": "Rovnice s parametrem",
@@ -467,7 +2215,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Rovnice s parametrem“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Rovnice s parametrem“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Rovnice s parametrem“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Pro které hodnoty parametru a má rovnice ax = 6 jediné řešení?",
+              "options": [
+                "a = 0",
+                "a ≠ 0",
+                "pro každé a",
+                "a = 6"
+              ],
+              "answer": 1,
+              "explanation": "Je-li a nenulové, x = 6/a je jediné řešení. Pro a = 0 rovnice řešení nemá.",
+              "topic": "Rovnice s parametrem"
+            },
+            {
+              "prompt": "Pro které a má rovnice (a − 2)x = 0 nekonečně mnoho řešení?",
+              "options": [
+                "a = 0",
+                "a = 1",
+                "a = 2",
+                "a = 3"
+              ],
+              "answer": 2,
+              "explanation": "Při a = 2 dostaneme 0·x = 0, což platí pro každé x.",
+              "topic": "Rovnice s parametrem"
+            },
+            {
+              "prompt": "Rovnice (a + 1)x = 4 nemá řešení pro:",
+              "options": [
+                "a = −1",
+                "a = 0",
+                "a = 1",
+                "a = 3"
+              ],
+              "answer": 0,
+              "explanation": "Pro a = −1 je levá strana 0·x = 0, což se nemůže rovnat 4.",
+              "topic": "Rovnice s parametrem"
+            }
+          ]
         },
         {
           "title": "Nerovnosti a odhady",
@@ -476,7 +2262,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Nerovnosti a odhady“ patří do oblasti Pokročilá algebra a rovnice vyšších stupňů. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Nerovnosti a odhady“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Nerovnosti a odhady“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Pro každé reálné x platí:",
+              "options": [
+                "x² ≥ 0",
+                "x² < 0",
+                "x² ≤ x",
+                "x² = x"
+              ],
+              "answer": 0,
+              "explanation": "Druhá mocnina reálného čísla je vždy nezáporná.",
+              "topic": "Nerovnosti a odhady"
+            },
+            {
+              "prompt": "Která nerovnost platí pro všechna kladná x?",
+              "options": [
+                "x + 1 > x",
+                "x² < 0",
+                "1/x < 0",
+                "x − 1 > x"
+              ],
+              "answer": 0,
+              "explanation": "Odečtením x od obou stran dostaneme 1 > 0, což je vždy pravda.",
+              "topic": "Nerovnosti a odhady"
+            },
+            {
+              "prompt": "Z nerovnosti |x| ≤ 3 plyne:",
+              "options": [
+                "x ≤ −3",
+                "−3 ≤ x ≤ 3",
+                "x ≥ 3",
+                "−3 < x < 3"
+              ],
+              "answer": 1,
+              "explanation": "Absolutní hodnota nejvýše 3 znamená vzdálenost od nuly nejvýše 3, tedy uzavřený interval [−3; 3].",
+              "topic": "Nerovnosti a odhady"
+            }
+          ]
         }
       ]
     },
@@ -491,7 +2315,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4).",
+          "questions": [
+            {
+              "prompt": "Ve které souřadnici leží bod A(−3; 4)?",
+              "options": [
+                "I. kvadrant",
+                "II. kvadrant",
+                "III. kvadrant",
+                "IV. kvadrant"
+              ],
+              "answer": 1,
+              "explanation": "x je záporné a y kladné, proto bod leží ve II. kvadrantu.",
+              "topic": "Souřadnice v rovině"
+            },
+            {
+              "prompt": "Jaké souřadnice má počátek soustavy?",
+              "options": [
+                "(1; 1)",
+                "(0; 1)",
+                "(0; 0)",
+                "(1; 0)"
+              ],
+              "answer": 2,
+              "explanation": "Počátek soustavy je průsečík os x a y, tedy (0; 0).",
+              "topic": "Souřadnice v rovině"
+            },
+            {
+              "prompt": "Bod B(0; −5) leží:",
+              "options": [
+                "na ose x",
+                "na ose y",
+                "v III. kvadrantu",
+                "v IV. kvadrantu"
+              ],
+              "answer": 1,
+              "explanation": "Souřadnice x je 0, proto bod leží na ose y.",
+              "topic": "Souřadnice v rovině"
+            }
+          ]
         },
         {
           "title": "Vzdálenost bodů a střed úsečky",
@@ -500,7 +2362,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4).",
+          "questions": [
+            {
+              "prompt": "Vzdálenost bodů A(0; 0) a B(3; 4) je:",
+              "options": [
+                "5",
+                "7",
+                "12",
+                "1"
+              ],
+              "answer": 0,
+              "explanation": "Vzdálenost je √((3 − 0)² + (4 − 0)²) = √25 = 5.",
+              "topic": "Vzdálenost bodů a střed úsečky"
+            },
+            {
+              "prompt": "Urči střed úsečky s krajními body A(2; 4), B(6; 8).",
+              "options": [
+                "(4; 6)",
+                "(8; 12)",
+                "(2; 2)",
+                "(3; 4)"
+              ],
+              "answer": 0,
+              "explanation": "Střed má souřadnice ((2 + 6)/2; (4 + 8)/2) = (4; 6).",
+              "topic": "Vzdálenost bodů a střed úsečky"
+            },
+            {
+              "prompt": "Jaká je vzdálenost bodů (−1; 2) a (−1; 7)?",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "Body mají stejnou x souřadnici. Vzdálenost je |7 − 2| = 5.",
+              "topic": "Vzdálenost bodů a střed úsečky"
+            }
+          ]
         },
         {
           "title": "Přímka – rovnice a směrnice",
@@ -509,7 +2409,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4).",
+          "questions": [
+            {
+              "prompt": "Jaká je směrnice přímky y = 3x − 2?",
+              "options": [
+                "−2",
+                "2",
+                "3",
+                "−3"
+              ],
+              "answer": 2,
+              "explanation": "Ve tvaru y = kx + q je směrnice koeficient k, zde 3.",
+              "topic": "Přímka – rovnice a směrnice"
+            },
+            {
+              "prompt": "Který bod leží na přímce y = 2x + 1?",
+              "options": [
+                "(1; 3)",
+                "(1; 2)",
+                "(2; 2)",
+                "(0; 0)"
+              ],
+              "answer": 0,
+              "explanation": "Pro x = 1 vyjde y = 2·1 + 1 = 3, tedy bod (1; 3).",
+              "topic": "Přímka – rovnice a směrnice"
+            },
+            {
+              "prompt": "Přímka procházející bodem (0; 4) má průsečík s osou y:",
+              "options": [
+                "4",
+                "0",
+                "−4",
+                "nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "Při x = 0 je y = 4, takže průsečík s osou y je 4.",
+              "topic": "Přímka – rovnice a směrnice"
+            }
+          ]
         },
         {
           "title": "Vzájemná poloha přímek",
@@ -518,7 +2456,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Téma „Vzájemná poloha přímek“ patří do oblasti Analytická geometrie. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Vzájemná poloha přímek“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "examples": "Ukázkový postup k tématu „Vzájemná poloha přímek“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb.",
+          "questions": [
+            {
+              "prompt": "Jakou vzájemnou polohu mají přímky y = 2x + 1 a y = 2x − 3?",
+              "options": [
+                "protínají se",
+                "jsou rovnoběžné",
+                "jsou totožné",
+                "jsou kolmé"
+              ],
+              "answer": 1,
+              "explanation": "Mají stejnou směrnici 2 a různé průsečíky s osou y, proto jsou rovnoběžné.",
+              "topic": "Vzájemná poloha přímek"
+            },
+            {
+              "prompt": "Přímky y = x + 1 a y = −x + 3 se protínají v bodě:",
+              "options": [
+                "(1; 2)",
+                "(2; 1)",
+                "(0; 3)",
+                "(3; 0)"
+              ],
+              "answer": 0,
+              "explanation": "Položíme x + 1 = −x + 3. Pak 2x = 2, x = 1 a y = 2.",
+              "topic": "Vzájemná poloha přímek"
+            },
+            {
+              "prompt": "Přímky se směrnicemi 2 a −1/2 jsou:",
+              "options": [
+                "rovnoběžné",
+                "kolmé",
+                "totožné",
+                "bez průsečíku, ale ne rovnoběžné"
+              ],
+              "answer": 1,
+              "explanation": "Součin směrnic je 2·(−1/2) = −1, což je podmínka kolmosti.",
+              "topic": "Vzájemná poloha přímek"
+            }
+          ]
         },
         {
           "title": "Vzdálenost bodu od přímky",
@@ -527,7 +2503,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4).",
+          "questions": [
+            {
+              "prompt": "Vzdálenost bodu P(0; 0) od přímky x = 3 je:",
+              "options": [
+                "0",
+                "3",
+                "√3",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Přímka x = 3 je svislá a nejbližší bod na ní k počátku je (3; 0). Vzdálenost je 3.",
+              "topic": "Vzdálenost bodu od přímky"
+            },
+            {
+              "prompt": "Který bod leží na přímce 3x + 4y − 12 = 0?",
+              "options": [
+                "(0; 3)",
+                "(3; 0)",
+                "(0; 4)",
+                "(4; 0)"
+              ],
+              "answer": 0,
+              "explanation": "Dosadíme (0; 3): 3·0 + 4·3 − 12 = 0, takže bod na přímce leží.",
+              "topic": "Vzdálenost bodu od přímky"
+            },
+            {
+              "prompt": "Vzdálenost bodu (0; 0) od přímky 3x + 4y − 10 = 0 je:",
+              "options": [
+                "2",
+                "10",
+                "5",
+                "1"
+              ],
+              "answer": 0,
+              "explanation": "d = |−10|/√(3² + 4²) = 10/5 = 2.",
+              "topic": "Vzdálenost bodu od přímky"
+            }
+          ]
         },
         {
           "title": "Analytická geometrie v prostoru – základy",
@@ -536,7 +2550,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4).",
+          "questions": [
+            {
+              "prompt": "Jaký je vektor AB pro A(1; 2; 3), B(4; 0; 5)?",
+              "options": [
+                "(3; −2; 2)",
+                "(5; 2; 8)",
+                "(−3; 2; −2)",
+                "(4; 0; 5)"
+              ],
+              "answer": 0,
+              "explanation": "Vektor AB = B − A = (4−1; 0−2; 5−3) = (3; −2; 2).",
+              "topic": "Analytická geometrie v prostoru – základy"
+            },
+            {
+              "prompt": "Vzdálenost bodů A(0;0;0) a B(1;2;2) v prostoru je:",
+              "options": [
+                "3",
+                "5",
+                "√5",
+                "√7"
+              ],
+              "answer": 0,
+              "explanation": "d = √(1² + 2² + 2²) = √9 = 3.",
+              "topic": "Analytická geometrie v prostoru – základy"
+            },
+            {
+              "prompt": "Která souřadnice určuje polohu bodu ve třetím rozměru?",
+              "options": [
+                "x",
+                "y",
+                "z",
+                "žádná"
+              ],
+              "answer": 2,
+              "explanation": "V prostoru se bod zapisuje trojicí (x; y; z). Třetí souřadnice je z.",
+              "topic": "Analytická geometrie v prostoru – základy"
+            }
+          ]
         }
       ]
     },
@@ -551,7 +2603,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Pro funkci f(x) = 2ˣ vypočítej f(3).",
+              "options": [
+                "6",
+                "8",
+                "9",
+                "16"
+              ],
+              "answer": 1,
+              "explanation": "Dosadíme x = 3: 2³ = 8.",
+              "topic": "Exponenciální funkce"
+            },
+            {
+              "prompt": "Exponenciální funkce y = (1/2)ˣ je:",
+              "options": [
+                "rostoucí",
+                "klesající",
+                "konstantní",
+                "lineární"
+              ],
+              "answer": 1,
+              "explanation": "Základ 1/2 leží mezi 0 a 1, proto je exponenciální funkce klesající.",
+              "topic": "Exponenciální funkce"
+            },
+            {
+              "prompt": "Graf y = 3ˣ prochází bodem:",
+              "options": [
+                "(0; 0)",
+                "(0; 1)",
+                "(1; 0)",
+                "(1; 1)"
+              ],
+              "answer": 1,
+              "explanation": "Pro x = 0 je 3⁰ = 1, tedy bod (0; 1).",
+              "topic": "Exponenciální funkce"
+            }
+          ]
         },
         {
           "title": "Exponenciální rovnice a nerovnice",
@@ -560,7 +2650,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Vyřeš 2ˣ = 16.",
+              "options": [
+                "x = 2",
+                "x = 3",
+                "x = 4",
+                "x = 8"
+              ],
+              "answer": 2,
+              "explanation": "16 = 2⁴, proto x = 4.",
+              "topic": "Exponenciální rovnice a nerovnice"
+            },
+            {
+              "prompt": "Vyřeš 3ˣ > 9.",
+              "options": [
+                "x > 2",
+                "x < 2",
+                "x ≥ 2",
+                "x > 9"
+              ],
+              "answer": 0,
+              "explanation": "3ˣ > 3². Protože základ 3 > 1, funkce roste a nerovnost je ekvivalentní x > 2.",
+              "topic": "Exponenciální rovnice a nerovnice"
+            },
+            {
+              "prompt": "Rovnice 5ˣ = 1 má řešení:",
+              "options": [
+                "x = 0",
+                "x = 1",
+                "x = −1",
+                "žádné"
+              ],
+              "answer": 0,
+              "explanation": "Pro každý kladný základ různý od 1 platí a⁰ = 1.",
+              "topic": "Exponenciální rovnice a nerovnice"
+            }
+          ]
         },
         {
           "title": "Logaritmus a jeho vlastnosti",
@@ -569,7 +2697,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Kolik je log₂ 8?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Logaritmus hledá exponent: 2³ = 8, tedy log₂ 8 = 3.",
+              "topic": "Logaritmus a jeho vlastnosti"
+            },
+            {
+              "prompt": "Jaký je definiční obor logaritmu log₃(x − 2)?",
+              "options": [
+                "všechna reálná x",
+                "x > 2",
+                "x ≥ 2",
+                "x < 2"
+              ],
+              "answer": 1,
+              "explanation": "Argument logaritmu musí být kladný: x − 2 > 0, tedy x > 2.",
+              "topic": "Logaritmus a jeho vlastnosti"
+            },
+            {
+              "prompt": "Vypočítej log₁₀ 1000.",
+              "options": [
+                "2",
+                "3",
+                "10",
+                "100"
+              ],
+              "answer": 1,
+              "explanation": "Protože 10³ = 1000, log₁₀ 1000 = 3.",
+              "topic": "Logaritmus a jeho vlastnosti"
+            }
+          ]
         },
         {
           "title": "Logaritmická funkce",
@@ -578,7 +2744,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Jaký je definiční obor funkce y = log₂ x?",
+              "options": [
+                "x < 0",
+                "x ≥ 0",
+                "x > 0",
+                "všechna reálná x"
+              ],
+              "answer": 2,
+              "explanation": "Argument logaritmu musí být kladný, proto x > 0.",
+              "topic": "Logaritmická funkce"
+            },
+            {
+              "prompt": "Graf y = log₂ x prochází bodem:",
+              "options": [
+                "(0; 1)",
+                "(1; 0)",
+                "(2; 2)",
+                "(−1; 0)"
+              ],
+              "answer": 1,
+              "explanation": "log₂ 1 = 0, takže graf prochází bodem (1; 0).",
+              "topic": "Logaritmická funkce"
+            },
+            {
+              "prompt": "Funkce y = log₁/₂ x je na svém definičním oboru:",
+              "options": [
+                "rostoucí",
+                "klesající",
+                "konstantní",
+                "periodická"
+              ],
+              "answer": 1,
+              "explanation": "Logaritmická funkce se základem mezi 0 a 1 je klesající.",
+              "topic": "Logaritmická funkce"
+            }
+          ]
         },
         {
           "title": "Logaritmické rovnice",
@@ -587,7 +2791,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Vyřeš log₂ x = 4.",
+              "options": [
+                "x = 8",
+                "x = 16",
+                "x = 4",
+                "x = 2"
+              ],
+              "answer": 1,
+              "explanation": "Z definice logaritmu x = 2⁴ = 16.",
+              "topic": "Logaritmické rovnice"
+            },
+            {
+              "prompt": "Vyřeš log₁₀(x − 1) = 1.",
+              "options": [
+                "x = 1",
+                "x = 10",
+                "x = 11",
+                "x = 100"
+              ],
+              "answer": 2,
+              "explanation": "x − 1 = 10¹ = 10, tedy x = 11. Podmínka x > 1 je splněna.",
+              "topic": "Logaritmické rovnice"
+            },
+            {
+              "prompt": "Které řešení vyhovuje rovnici log₃(x + 2) = 2?",
+              "options": [
+                "x = 5",
+                "x = 7",
+                "x = 9",
+                "x = 11"
+              ],
+              "answer": 1,
+              "explanation": "x + 2 = 3² = 9, proto x = 7; argument 9 je kladný.",
+              "topic": "Logaritmické rovnice"
+            }
+          ]
         },
         {
           "title": "Aplikace exponenciálního růstu a poklesu",
@@ -596,7 +2838,45 @@
           "lastStudied": null,
           "history": [],
           "theory": "Exponenciální funkce f(x)=aˣ (a>0, a≠1) popisuje opakované násobení stejným faktorem. Logaritmus je opačná operace: logₐ b=c právě tehdy, když aᶜ=b. Platí logₐ(xy)=logₐx+logₐy a logₐ(x/y)=logₐx−logₐy pro kladné argumenty. Při řešení rovnic vždy hlídej definiční podmínku logaritmu x>0.",
-          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1."
+          "examples": "Rovnice 2ˣ=8 má řešení x=3, protože 2³=8. Rovnice log₂x=4 znamená x=2⁴=16. U logaritmického výrazu log₂(x−1) musí platit x−1>0, tedy x>1.",
+          "questions": [
+            {
+              "prompt": "Vklad 10 000 Kč se zhodnotí o 5 % za rok. Jaká částka bude po jednom roce při ročním složeném úročení?",
+              "options": [
+                "10 050 Kč",
+                "10 500 Kč",
+                "11 000 Kč",
+                "15 000 Kč"
+              ],
+              "answer": 1,
+              "explanation": "Po roce: 10 000·1,05 = 10 500 Kč.",
+              "topic": "Aplikace exponenciálního růstu a poklesu"
+            },
+            {
+              "prompt": "Počet bakterií se každou hodinu zdvojnásobí. Na začátku jich je 200. Kolik jich bude po 3 hodinách?",
+              "options": [
+                "600",
+                "800",
+                "1 200",
+                "1 600"
+              ],
+              "answer": 3,
+              "explanation": "Zdvojnásobení třikrát: 200·2³ = 200·8 = 1 600.",
+              "topic": "Aplikace exponenciálního růstu a poklesu"
+            },
+            {
+              "prompt": "Cena 800 Kč klesne o 10 %. Jaká je nová cena?",
+              "options": [
+                "720 Kč",
+                "790 Kč",
+                "700 Kč",
+                "880 Kč"
+              ],
+              "answer": 0,
+              "explanation": "Po poklesu zůstává 90 % ceny: 800·0,9 = 720 Kč.",
+              "topic": "Aplikace exponenciálního růstu a poklesu"
+            }
+          ]
         }
       ]
     },

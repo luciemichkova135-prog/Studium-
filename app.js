@@ -78,18 +78,23 @@ function buildQuestion(topic,idx,scopeTopics,seed){
  return {topic:topic.title,prompt:questionPrompts(topic,idx),options:opts,answer:opts.indexOf(correct),explanation:`Vztah k tématu ${topic.title}: ${correct}`};
 }
 function buildQuiz(topic){
+ const authored=Array.isArray(topic.questions)&&topic.questions.length?topic.questions:null;
+ if(authored){return stableShuffle(authored,hashText(currentSubject+currentChapter+topic.title)).slice(0,authored.length);}
  const scope=curriculum[currentSubject].find(c=>c.id===currentChapter)?.topics||[topic];
  return Array.from({length:10},(_,i)=>buildQuestion(topic,i,scope,hashText(currentSubject+currentChapter+topic.title)));
 }
 function hashText(str){let h=2166136261;for(let i=0;i<str.length;i++)h=Math.imul(h^str.charCodeAt(i),16777619);return h>>>0;}
 function buildChapterQuiz(subject,chapterId){
  const chapter=curriculum[subject].find(c=>c.id===chapterId);if(!chapter)return [];
- const topics=chapter.topics||[];const count=Math.max(20,Math.min(30,Math.max(1,topics.length)*3));
+ const topics=chapter.topics||[];
+ const authored=topics.flatMap(t=>(t.questions||[]).map(q=>({...q,topic:t.title})));
+ if(authored.length){return stableShuffle(authored,hashText(subject+chapterId)).slice(0,Math.min(24,authored.length));}
+ const count=Math.max(20,Math.min(30,Math.max(1,topics.length)*3));
  const questions=[];for(let i=0;i<count;i++){const topic=topics[i%topics.length];questions.push(buildQuestion(topic,Math.floor(i/topics.length),topics,hashText(subject+chapterId)+i*31));}
  return questions;
 }
 let activeQuiz=null, quizAnswers=[], activeQuizKind="topic", activeQuizChapter=null;
-function startTopicQuiz(){activeQuiz=buildQuiz(currentTopic);quizAnswers=Array(10).fill(null);activeQuizKind="topic";activeQuizChapter=null;activeTab="quiz";$$('[data-tab]').forEach(b=>b.classList.toggle("selected",b.dataset.tab==="quiz"));renderTab();}
+function startTopicQuiz(){activeQuiz=buildQuiz(currentTopic);quizAnswers=Array(activeQuiz.length).fill(null);activeQuizKind="topic";activeQuizChapter=null;activeTab="quiz";$$('[data-tab]').forEach(b=>b.classList.toggle("selected",b.dataset.tab==="quiz"));renderTab();}
 function startChapterQuiz(subject,chapterId){
  const chapter=curriculum[subject].find(c=>c.id===chapterId);if(!chapter)return;
  activeQuiz=buildChapterQuiz(subject,chapterId);quizAnswers=Array(activeQuiz.length).fill(null);activeQuizKind="chapter";activeQuizChapter={subject,id:chapterId,title:chapter.title};
@@ -102,7 +107,7 @@ function renderQuiz(){
  if(!activeQuiz)activeQuiz=activeQuizKind==="chapter"?buildChapterQuiz(activeQuizChapter.subject,activeQuizChapter.id):buildQuiz(currentTopic);
  const host=$("#tabContent"),isChapter=activeQuizKind==="chapter",total=activeQuiz.length;
  const heading=isChapter?`Souhrnný test ${activeQuizChapter.id}`:`Test: ${currentTopic.title}`;
- const intro=isChapter?`${total} náročnějších otázek ze všech ${curriculum[activeQuizChapter.subject].find(c=>c.id===activeQuizChapter.id).topics.length} podtémat kapitoly. Výsledek ověří kapitolu jako celek.`:`10 otázek k podtématu. Otázky kladou důraz na aplikaci pravidel, souvislosti a přesné porozumění.`;
+ const intro=isChapter?`${total} náročnějších otázek ze všech ${curriculum[activeQuizChapter.subject].find(c=>c.id===activeQuizChapter.id).topics.length} podtémat kapitoly. Výsledek ověří kapitolu jako celek.`:`${total} konkrétní úlohy k podtématu. Otázky kladou důraz na výpočty, aplikaci pravidel a přesné porozumění.`;
  host.innerHTML=`<div class="quiz-head"><p class="eyebrow">${isChapter?"ZÁVĚREČNÉ OPAKOVÁNÍ KAPITOLY":"OVĚŘENÍ ZNALOSTÍ"}</p><h2>${escapeHtml(heading)}</h2><p class="muted small">${escapeHtml(intro)}</p></div><div id="quizQuestions">${activeQuiz.map((q,i)=>`<article class="quiz-question"><b>${i+1}. ${escapeHtml(q.prompt)}</b><div class="quiz-options">${q.options.map((o,j)=>`<label class="quiz-option"><input type="radio" name="quiz${i}" value="${j}" ${quizAnswers[i]===j?"checked":""}><span>${escapeHtml(o)}</span></label>`).join("")}</div></article>`).join("")}</div><button class="primary" id="submitQuiz">Vyhodnotit test</button><div id="quizResult"></div>`;
  activeQuiz.forEach((q,i)=>$$(`input[name="quiz${i}"]`).forEach(el=>el.onchange=()=>quizAnswers[i]=Number(el.value)));
  $("#submitQuiz").onclick=()=>{
@@ -127,7 +132,7 @@ else if(activeTab==="examples"){host.innerHTML=currentTopic.examples?`<h2>Ukázk
 else if(activeTab==="quiz"){renderQuiz();}
 else if(activeTab==="note"){host.innerHTML=`<h2>Moje poznámka</h2><p class="muted small">Zapiš si vlastní vysvětlení, vzorce, otázky nebo připomínky. Ukládá se automaticky.</p><textarea id="noteArea" class="note-area" placeholder="Sem napiš svoji poznámku…"></textarea><p class="save-hint" id="saveHint">Poznámka se ukládá automaticky.</p>`;$("#noteArea").value=currentTopic.note||"";$("#noteArea").addEventListener("input",e=>{currentTopic.note=e.target.value;save();$("#saveHint").textContent="✓ Uloženo v tomto zařízení";});}
 else if(activeTab==="overview"){host.innerHTML=`<h2>Co se naučit</h2><p class="muted">Toto podtéma patří do kapitoly <b>${currentChapter}</b>. Postupně si doplň vlastní teorii, vzorce a příklady do poznámek.</p><div class="status-line" style="margin-top:14px">Známka: ${currentTopic.mastery}/5 · ${descriptions[currentTopic.mastery]}</div><p class="muted small" style="margin-top:12px">Označení a přesný soulad s oficiálními osnovami EJU/MEXT je potřeba ověřit podle konkrétní univerzity a aktuálních požadavků.</p>`;}
-else if(activeTab==="practice"){const ch=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=ch&&ch.topics.every(t=>Number(t.mastery)===1);host.innerHTML=`<h2>Test z podtématu</h2><p class="muted">Ověř si znalosti v náročnějším testu s deseti otázkami.</p><button class="primary" id="startQuiz">Spustit test (10 otázek)</button>${currentTopic.lastTest?`<p class="muted small">Poslední výsledek: ${currentTopic.lastTest.score}/10 · ${new Date(currentTopic.lastTest.date).toLocaleDateString("cs-CZ")}</p>`:""}${complete?`<div class="status-line" style="margin-top:16px"><b>Kapitola ${currentChapter} je dokončena.</b><p class="muted small">Všechna podtémata mají známku 1. Můžeš spustit souhrnný test kapitoly.</p><button class="secondary" id="startChapterQuiz">Spustit souhrnný test (20–30 otázek)</button></div>`:""}`;$("#startQuiz").onclick=startTopicQuiz;const cb=$("#startChapterQuiz");if(cb)cb.onclick=()=>startChapterQuiz(currentSubject,currentChapter);}
+else if(activeTab==="practice"){const ch=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=ch&&ch.topics.every(t=>Number(t.mastery)===1);host.innerHTML=`<h2>Test z podtématu</h2><p class="muted">Ověř si znalosti třemi konkrétními úlohami z tohoto podtématu.</p><button class="primary" id="startQuiz">Spustit test (3 otázky)</button>${currentTopic.lastTest?`<p class="muted small">Poslední výsledek: ${currentTopic.lastTest.score}/${currentTopic.lastTest.total||10} · ${new Date(currentTopic.lastTest.date).toLocaleDateString("cs-CZ")}</p>`:""}${complete?`<div class="status-line" style="margin-top:16px"><b>Kapitola ${currentChapter} je dokončena.</b><p class="muted small">Všechna podtémata mají známku 1. Můžeš spustit souhrnný test kapitoly.</p><button class="secondary" id="startChapterQuiz">Spustit souhrnný test (18 otázek)</button></div>`:""}`;$("#startQuiz").onclick=startTopicQuiz;const cb=$("#startChapterQuiz");if(cb)cb.onclick=()=>startChapterQuiz(currentSubject,currentChapter);}
 else{host.innerHTML=`<h2>Přehled</h2>`;}}
 function recordStudy(){const now=new Date();currentTopic.lastStudied=now.toISOString();currentTopic.history=currentTopic.history||[];currentTopic.history.push({date:now.toISOString(),mastery:currentTopic.mastery});studyLog.push({date:now.toISOString(),subject:currentSubject,chapter:currentChapter,topic:currentTopic.title});save();toast("Studium zaznamenáno");}
 function renderStats(){const items=allTopics(),p=pct(items);$("#statsRing").style.setProperty("--progress",p+"%");$("#statsPct").textContent=p+"%";$("#statsDone").textContent=`${mastered(items)} z ${items.length} témat zvládnuto`;$("#subjectStats").innerHTML=SUBJECTS.map(s=>{const a=curriculum[s].flatMap(c=>c.topics),v=pct(a);return `<div class="stat-line"><span>${ICONS[s]} ${s}</span><div class="stat-track"><span style="width:${v}%;background:${COLORS[s]}"></span></div><b>${v}%</b></div>`}).join("");
@@ -224,7 +229,7 @@ $$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="stats
 $$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
 $("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
 $$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab]").forEach(x=>x.classList.toggle("selected",x===b));renderTab();});
-$("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(currentTopic.mastery===1&&previous!==1){const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit deset otázek dlouhým testem?");if(go)startTopicQuiz();}};
+$("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(currentTopic.mastery===1&&previous!==1){const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");if(go)startTopicQuiz();}};
 $("#studyDone").onclick=()=>{recordStudy();renderHome();};
 $("#brandHome").onclick=()=>{renderHome();showView("homeView");};
 $$(".theme-choice").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));

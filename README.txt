@@ -36,3 +36,7 @@ OMEZENÍ A OVĚŘENÍ
 - Ověř aktuální požadavky EJU u JASSO a konkrétní univerzity, SAT u College Board.
 - PWA potřebuje HTTPS (např. GitHub Pages) a první načtení online, aby se uložila offline cache.
 - Data mohou být odstraněna vymazáním dat webu v prohlížeči; pravidelně zálohuj.
+
+
+AKTUALIZACE MATEMATIKY M1–M10
+Prvních 10 kapitol matematiky (60 podtémat) má vlastní sadu tří konkrétních početních nebo aplikačních otázek s možnostmi odpovědí a vysvětleným řešením. Souhrnné testy těchto kapitol vybírají otázky přímo z příslušných podtémat. Ostatní kapitoly a předměty zůstávají obsahově beze změny a dosud používají původní generátor kontrolních tvrzení.
