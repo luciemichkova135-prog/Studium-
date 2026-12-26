@@ -40,3 +40,11 @@ OMEZENÍ A OVĚŘENÍ
 
 AKTUALIZACE MATEMATIKY M1–M10
 Prvních 10 kapitol matematiky (60 podtémat) má vlastní sadu tří konkrétních početních nebo aplikačních otázek s možnostmi odpovědí a vysvětleným řešením. Souhrnné testy těchto kapitol vybírají otázky přímo z příslušných podtémat. Ostatní kapitoly a předměty zůstávají obsahově beze změny a dosud používají původní generátor kontrolních tvrzení.
+
+
+AKTUALIZACE MATEMATIKY M11–M20
+- Doplněn a přepracován obsah všech 60 podtémat kapitol M11 až M20.
+- Každé podtéma má vlastní teorii, ukázkový řešený příklad a 3 autorské kontrolní otázky s možnostmi a vysvětlením.
+- Souhrnný test kapitoly vybírá až 18 autorských otázek napříč jejími podtématy.
+- Tato aktualizace navazuje na M1–M10 v předchozí verzi ZIP.
+- Obsah M11–M20 je na úrovni rozšířené středoškolské matematiky a úvodních vysokoškolských témat; před použitím v oficiální přípravě je vhodná odborná kontrola.

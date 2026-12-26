@@ -2890,8 +2890,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "theory": "Funkce y=sin x a y=cos x mají definiční obor ℝ, obor hodnot ⟨−1;1⟩ a periodu 2π. Sinus prochází bodem (0,0), kosinus bodem (0,1). Funkce y=tan x má periodu π a není definována v bodech x=π/2+kπ. Grafy lze posouvat a měnit jejich měřítko.",
+          "examples": "Pro y=2sin x je hodnota v x=π/6 rovna 2·1/2=1. Maximum je 2, minimum −2 a perioda zůstává 2π.",
+          "questions": [
+            {
+              "prompt": "Jakou hodnotu má y=2 sin x pro x=π/6?",
+              "options": [
+                "0",
+                "1",
+                "√2",
+                "2"
+              ],
+              "answer": 1,
+              "explanation": "sin(π/6)=1/2, tedy y=2·1/2=1."
+            },
+            {
+              "prompt": "Jaký je obor hodnot funkce y=3 cos x?",
+              "options": [
+                "⟨−1;1⟩",
+                "⟨−3;3⟩",
+                "ℝ",
+                "⟨0;3⟩"
+              ],
+              "answer": 1,
+              "explanation": "Kosinus nabývá hodnot od −1 do 1. Násobení třemi dává interval ⟨−3;3⟩."
+            },
+            {
+              "prompt": "Který bod leží na grafu y=sin x?",
+              "options": [
+                "(0;1)",
+                "(π/2;0)",
+                "(0;0)",
+                "(π;1)"
+              ],
+              "answer": 2,
+              "explanation": "sin 0=0, proto graf prochází bodem (0;0)."
+            }
+          ]
         },
         {
           "title": "Perioda, amplituda a fáze",
@@ -2899,8 +2934,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Perioda, amplituda a fáze“ patří do oblasti Pokročilé goniometrické funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Perioda, amplituda a fáze“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "U funkce y=A sin(Bx+C)+D je amplituda |A|, perioda 2π/|B| (pro B≠0), fázový posun −C/B a svislý posun D. Stejné vztahy platí pro kosinus. Amplituda popisuje polovinu vzdálenosti mezi maximem a minimem.",
+          "examples": "U y=3sin(2x−π)+1 je amplituda 3, perioda π, posun doprava o π/2 a nahoru o 1.",
+          "questions": [
+            {
+              "prompt": "Urči periodu funkce y=sin(4x).",
+              "options": [
+                "4π",
+                "2π",
+                "π/2",
+                "π/4"
+              ],
+              "answer": 2,
+              "explanation": "T=2π/|4|=π/2."
+            },
+            {
+              "prompt": "Jaká je amplituda funkce y=−5cos(2x)+3?",
+              "options": [
+                "−5",
+                "2",
+                "3",
+                "5"
+              ],
+              "answer": 3,
+              "explanation": "Amplituda je absolutní hodnota koeficientu u kosinu: |−5|=5."
+            },
+            {
+              "prompt": "Kam je posunut graf y=sin(x−π/3)?",
+              "options": [
+                "Doleva o π/3",
+                "Doprava o π/3",
+                "Nahoru o π/3",
+                "Dolů o π/3"
+              ],
+              "answer": 1,
+              "explanation": "Výraz x−π/3 znamená vodorovný posun doprava o π/3."
+            }
+          ]
         },
         {
           "title": "Goniometrické identity",
@@ -2908,8 +2978,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "theory": "Základní identita je sin²x+cos²x=1. Dále tan x=sin x/cos x pro cos x≠0 a 1+tan²x=1/cos²x. Identity platí pouze v definičních podmínkách příslušných výrazů. Lze je používat k úpravám výrazů i ověřování rovností.",
+          "examples": "Je-li sin x=3/5 a x je v I. kvadrantu, pak cos x=√(1−9/25)=4/5 a tan x=3/4.",
+          "questions": [
+            {
+              "prompt": "Zjednoduš výraz sin²x+cos²x.",
+              "options": [
+                "0",
+                "1",
+                "sin x",
+                "cos x"
+              ],
+              "answer": 1,
+              "explanation": "Podle základní goniometrické identity je součet vždy 1."
+            },
+            {
+              "prompt": "Je-li cos x=4/5 a x leží v I. kvadrantu, kolik je sin x?",
+              "options": [
+                "3/5",
+                "4/5",
+                "1/5",
+                "5/4"
+              ],
+              "answer": 0,
+              "explanation": "sin²x=1−16/25=9/25. V I. kvadrantu je sinus kladný, tedy 3/5."
+            },
+            {
+              "prompt": "Pro které x není výraz tan x=sin x/cos x definován?",
+              "options": [
+                "cos x=1",
+                "cos x=0",
+                "sin x=0",
+                "x=0"
+              ],
+              "answer": 1,
+              "explanation": "Podíl není definován, když je jmenovatel cos x roven nule."
+            }
+          ]
         },
         {
           "title": "Součtové vzorce",
@@ -2917,8 +3022,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Součtové vzorce“ patří do oblasti Pokročilé goniometrické funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Součtové vzorce“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Součtové vzorce: sin(α±β)=sinα cosβ±cosα sinβ; cos(α±β)=cosα cosβ∓sinα sinβ. Pro tangens platí tan(α±β)=(tanα±tanβ)/(1∓tanα tanβ), pokud jsou výrazy definovány. U kosinu se znaménko mezi členy obrací.",
+          "examples": "sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√6+√2)/4.",
+          "questions": [
+            {
+              "prompt": "Který vzorec správně vyjadřuje cos(α+β)?",
+              "options": [
+                "cosαcosβ+sinαsinβ",
+                "cosαcosβ−sinαsinβ",
+                "sinαcosβ+cosαsinβ",
+                "sinαsinβ−cosαcosβ"
+              ],
+              "answer": 1,
+              "explanation": "U kosinu součtu je mezi členy minus."
+            },
+            {
+              "prompt": "Vypočti sin(30°+60°).",
+              "options": [
+                "0",
+                "1/2",
+                "√3/2",
+                "1"
+              ],
+              "answer": 3,
+              "explanation": "30°+60°=90° a sin 90°=1."
+            },
+            {
+              "prompt": "Vypočti cos(60°+60°).",
+              "options": [
+                "1",
+                "1/2",
+                "−1/2",
+                "−1"
+              ],
+              "answer": 2,
+              "explanation": "Součet úhlů je 120°. cos 120°=−1/2."
+            }
+          ]
         },
         {
           "title": "Goniometrické rovnice",
@@ -2926,8 +3066,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "theory": "Rovnice sin x=a má řešení jen pro a∈⟨−1;1⟩; obecně x=arcsin(a)+2kπ nebo x=π−arcsin(a)+2kπ. Pro cos x=a platí x=±arccos(a)+2kπ. Rovnice tan x=a má řešení x=arctan(a)+kπ. V konkrétním intervalu se vyberou pouze řešení, která do něj patří.",
+          "examples": "Rovnice sin x=1/2 má v intervalu ⟨0;2π) řešení x=π/6 a x=5π/6.",
+          "questions": [
+            {
+              "prompt": "Kolik řešení má rovnice sin x=2 v reálných číslech?",
+              "options": [
+                "Žádné",
+                "Jedno",
+                "Dvě",
+                "Nekonečně mnoho"
+              ],
+              "answer": 0,
+              "explanation": "Sinus nabývá pouze hodnot z intervalu ⟨−1;1⟩, proto řešení neexistuje."
+            },
+            {
+              "prompt": "Která čísla řeší cos x=0 v intervalu ⟨0;2π)?",
+              "options": [
+                "0 a π",
+                "π/2 a 3π/2",
+                "π/4 a 7π/4",
+                "π a 2π"
+              ],
+              "answer": 1,
+              "explanation": "Kosinus je nulový pro x=π/2 a x=3π/2."
+            },
+            {
+              "prompt": "Jaký je obecný tvar řešení tan x=1?",
+              "options": [
+                "x=π/4+kπ",
+                "x=π/4+2kπ",
+                "x=π/2+kπ",
+                "x=π/2+2kπ"
+              ],
+              "answer": 0,
+              "explanation": "arctan(1)=π/4 a tangens má periodu π."
+            }
+          ]
         },
         {
           "title": "Inverzní goniometrické funkce",
@@ -2935,8 +3110,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "theory": "Funkce arcsin, arccos a arctan vracejí úhel k dané hodnotě goniometrické funkce. arcsin má obor hodnot ⟨−π/2;π/2⟩, arccos ⟨0;π⟩ a arctan (−π/2;π/2). Jejich definiční obory jsou u arcsin a arccos ⟨−1;1⟩, u arctan ℝ.",
+          "examples": "arcsin(1/2)=π/6, protože sin(π/6)=1/2 a π/6 leží v hlavním oboru arcsin.",
+          "questions": [
+            {
+              "prompt": "Kolik je arcsin(1)?",
+              "options": [
+                "0",
+                "π/6",
+                "π/2",
+                "π"
+              ],
+              "answer": 2,
+              "explanation": "Hledáme úhel z ⟨−π/2;π/2⟩, jehož sinus je 1. Je to π/2."
+            },
+            {
+              "prompt": "Jaká je hodnota arccos(−1)?",
+              "options": [
+                "0",
+                "π/2",
+                "π",
+                "−π"
+              ],
+              "answer": 2,
+              "explanation": "Arccos vrací úhel z ⟨0;π⟩ a cos π=−1."
+            },
+            {
+              "prompt": "Kolik je arctan(0)?",
+              "options": [
+                "−π/2",
+                "0",
+                "π/4",
+                "π/2"
+              ],
+              "answer": 1,
+              "explanation": "Tangens úhlu 0 je 0 a hlavní hodnota je 0."
+            }
+          ]
         }
       ]
     },
@@ -2950,8 +3160,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Aritmetická posloupnost má konstantní diferenci d=aₙ₊₁−aₙ. n-tý člen je aₙ=a₁+(n−1)d. Součet prvních n členů je Sₙ=n(a₁+aₙ)/2. Diferenci lze určit odečtením dvou sousedních členů.",
+          "examples": "Pro a₁=5 a d=3 je a₈=5+7·3=26 a S₈=8(5+26)/2=124.",
+          "questions": [
+            {
+              "prompt": "Posloupnost začíná 4, 7, 10, … . Kolik je a₁₂?",
+              "options": [
+                "34",
+                "37",
+                "40",
+                "43"
+              ],
+              "answer": 1,
+              "explanation": "d=3, a₁₂=4+11·3=37."
+            },
+            {
+              "prompt": "Aritmetická posloupnost má a₁=2 a d=5. Urči součet prvních 6 členů.",
+              "options": [
+                "72",
+                "87",
+                "90",
+                "102"
+              ],
+              "answer": 1,
+              "explanation": "a₆=2+5·5=27. S₆=6(2+27)/2=87."
+            },
+            {
+              "prompt": "V aritmetické posloupnosti je a₃=11 a a₄=15. Jaká je diference?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "d=a₄−a₃=15−11=4."
+            }
+          ]
         },
         {
           "title": "Geometrická posloupnost",
@@ -2959,8 +3204,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Geometrická posloupnost má konstantní kvocient q=aₙ₊₁/aₙ (pro nenulový předchozí člen). n-tý člen je aₙ=a₁qⁿ⁻¹. Pro q≠1 je součet Sₙ=a₁(1−qⁿ)/(1−q).",
+          "examples": "Pro a₁=3 a q=2 je a₆=3·2⁵=96 a S₆=3(1−64)/(1−2)=189.",
+          "questions": [
+            {
+              "prompt": "Posloupnost 2, 6, 18, … má jaký kvocient?",
+              "options": [
+                "2",
+                "3",
+                "6",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "Každý člen dělíme předchozím: 6/2=3 a 18/6=3."
+            },
+            {
+              "prompt": "Geometrická posloupnost má a₁=5 a q=2. Kolik je a₅?",
+              "options": [
+                "40",
+                "60",
+                "80",
+                "100"
+              ],
+              "answer": 2,
+              "explanation": "a₅=5·2⁴=80."
+            },
+            {
+              "prompt": "Jaký je součet prvních 4 členů posloupnosti 1, 2, 4, 8, …?",
+              "options": [
+                "12",
+                "14",
+                "15",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "S₄=1+2+4+8=15."
+            }
+          ]
         },
         {
           "title": "Součet konečné řady",
@@ -2968,8 +3248,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Řada je součet členů posloupnosti. U aritmetické řady Sₙ=n(a₁+aₙ)/2; u geometrické řady s q≠1 platí Sₙ=a₁(1−qⁿ)/(1−q). Při výpočtu je důležité určit počet členů a správně dosadit první i poslední člen.",
+          "examples": "Součet 2+5+8+11+14 je aritmetická řada: n=5, S₅=5(2+14)/2=40.",
+          "questions": [
+            {
+              "prompt": "Vypočti součet 1+2+3+…+10.",
+              "options": [
+                "45",
+                "50",
+                "55",
+                "60"
+              ],
+              "answer": 2,
+              "explanation": "Jde o aritmetickou řadu: S₁₀=10(1+10)/2=55."
+            },
+            {
+              "prompt": "Vypočti 3+6+12+24.",
+              "options": [
+                "42",
+                "45",
+                "48",
+                "51"
+              ],
+              "answer": 1,
+              "explanation": "Součet je 3+6+12+24=45."
+            },
+            {
+              "prompt": "Aritmetická řada má 8 členů, první 4 a poslední 25. Jaký je součet?",
+              "options": [
+                "108",
+                "112",
+                "116",
+                "120"
+              ],
+              "answer": 2,
+              "explanation": "S₈=8(4+25)/2=116."
+            }
+          ]
         },
         {
           "title": "Nekonečná geometrická řada",
@@ -2977,8 +3292,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Nekonečná geometrická řada a₁+a₁q+a₁q²+… má konečný součet právě tehdy, když |q|<1. Pak S=a₁/(1−q). Pro |q|≥1 se řada obecně nesčítá na konečné číslo.",
+          "examples": "Řada 8+4+2+1+… má a₁=8, q=1/2, proto S=8/(1−1/2)=16.",
+          "questions": [
+            {
+              "prompt": "Jaký je součet 6+3+1,5+…?",
+              "options": [
+                "9",
+                "10",
+                "12",
+                "18"
+              ],
+              "answer": 2,
+              "explanation": "a₁=6, q=1/2, S=6/(1−1/2)=12."
+            },
+            {
+              "prompt": "Která řada má konečný součet?",
+              "options": [
+                "1+2+4+…",
+                "5+5+5+…",
+                "8+4+2+…",
+                "1−2+4−8+…"
+              ],
+              "answer": 2,
+              "explanation": "U řady 8+4+2+… je q=1/2, tedy |q|<1."
+            },
+            {
+              "prompt": "Pro jaké q konverguje nekonečná geometrická řada?",
+              "options": [
+                "q>1",
+                "q≥1",
+                "|q|<1",
+                "q≠0"
+              ],
+              "answer": 2,
+              "explanation": "Nutnou a postačující podmínkou konvergence geometrické řady je |q|<1."
+            }
+          ]
         },
         {
           "title": "Rekurentní posloupnosti",
@@ -2986,8 +3336,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Rekurentní předpis určuje člen pomocí předchozích členů a počáteční podmínky. Například a₁=2, aₙ₊₁=aₙ+3 vytváří aritmetickou posloupnost. Při výpočtu dalších členů se postupuje postupně; bez počáteční hodnoty nemusí být posloupnost jednoznačně určena.",
+          "examples": "Je-li a₁=1 a aₙ₊₁=2aₙ+1, pak a₂=3, a₃=7 a a₄=15.",
+          "questions": [
+            {
+              "prompt": "Je dáno a₁=2 a aₙ₊₁=aₙ+4. Kolik je a₄?",
+              "options": [
+                "10",
+                "12",
+                "14",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "a₂=6, a₃=10, a₄=14."
+            },
+            {
+              "prompt": "Je dáno a₁=3 a aₙ₊₁=2aₙ. Urči a₄.",
+              "options": [
+                "12",
+                "18",
+                "24",
+                "48"
+              ],
+              "answer": 2,
+              "explanation": "Postupně 3, 6, 12, 24; tedy a₄=24."
+            },
+            {
+              "prompt": "Co je nutné znát, abychom mohli jednoznačně počítat posloupnost aₙ₊₁= aₙ−2?",
+              "options": [
+                "Pouze n",
+                "Počáteční člen",
+                "Součet řady",
+                "Kvocient"
+              ],
+              "answer": 1,
+              "explanation": "Rekurentní vztah potřebuje počáteční člen, od kterého lze pokračovat."
+            }
+          ]
         },
         {
           "title": "Matematická indukce",
@@ -2995,8 +3380,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Důkaz indukcí má dvě části: ověření základního případu (např. n=1) a indukční krok, v němž se předpokládá platnost pro n=k a dokazuje pro n=k+1. Z obou částí plyne platnost tvrzení pro všechna přirozená n od počáteční hodnoty.",
+          "examples": "Tvrzení 1+2+…+n=n(n+1)/2: pro n=1 platí. Předpokládejme součet do k a přičtěme k+1: k(k+1)/2+(k+1)=(k+1)(k+2)/2.",
+          "questions": [
+            {
+              "prompt": "Co je základním krokem indukčního důkazu tvrzení pro n≥1?",
+              "options": [
+                "Ověřit tvrzení pro n=1",
+                "Ověřit jen n=100",
+                "Odvodit vzorec bez předpokladu",
+                "Vypočítat limitu"
+              ],
+              "answer": 0,
+              "explanation": "Nejprve se ověřuje počáteční případ, zde n=1."
+            },
+            {
+              "prompt": "Co předpokládáme v indukčním kroku?",
+              "options": [
+                "Že tvrzení platí pro všechna reálná čísla",
+                "Že platí pro n=k a dokážeme pro k+1",
+                "Že platí pouze pro n=1",
+                "Že neplatí pro k"
+              ],
+              "answer": 1,
+              "explanation": "Indukční předpoklad říká, že tvrzení platí pro libovolné pevné k; z něj odvodíme případ k+1."
+            },
+            {
+              "prompt": "Který výraz vznikne po přičtení k+1 k součtu k(k+1)/2?",
+              "options": [
+                "k(k+1)/2",
+                "(k+1)(k+2)/2",
+                "(k+2)(k+3)/2",
+                "k(k+2)/2"
+              ],
+              "answer": 1,
+              "explanation": "k(k+1)/2+(k+1)=(k+1)(k/2+1)=(k+1)(k+2)/2."
+            }
+          ]
         }
       ]
     },
@@ -3010,8 +3430,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Statistika popisuje data pomocí četností a charakteristik polohy i variability. Aritmetický průměr je součet hodnot dělený jejich počtem, medián je prostřední hodnota po seřazení a modus nejčastější hodnota. Rozptyl měří průměrnou čtvercovou odchylku od průměru; směrodatná odchylka je jeho odmocnina. Volba charakteristiky závisí na tvaru dat a odlehlých hodnotách.",
-          "examples": "Data 2, 3, 3, 7, 10 mají průměr 25/5=5, medián 3 a modus 3. Průměr je vyšší kvůli hodnotě 10; medián lépe vystihuje střed typických hodnot."
+          "theory": "Statistický soubor je množina sledovaných jednotek. Absolutní četnost udává počet výskytů hodnoty; relativní četnost je podíl této četnosti a celkového počtu pozorování. Součet relativních četností je 1 (nebo 100 %). Data lze přehledně zobrazit tabulkou či grafem.",
+          "examples": "Ve třídě 25 žáků má 5 žáků známku 1. Absolutní četnost je 5 a relativní četnost 5/25=0,2=20 %.",
+          "questions": [
+            {
+              "prompt": "V souboru 40 hodnot se číslo 7 vyskytuje 10krát. Jaká je relativní četnost?",
+              "options": [
+                "10 %",
+                "20 %",
+                "25 %",
+                "40 %"
+              ],
+              "answer": 2,
+              "explanation": "Relativní četnost je 10/40=0,25=25 %."
+            },
+            {
+              "prompt": "Součet relativních četností všech kategorií musí být:",
+              "options": [
+                "0,5",
+                "1",
+                "10",
+                "závisí na počtu kategorií"
+              ],
+              "answer": 1,
+              "explanation": "Každé pozorování patří do některé kategorie, proto součet podílů je 1."
+            },
+            {
+              "prompt": "V tabulce je absolutní četnost kategorie 8 a celkem 32 pozorování. Kolik procent tvoří kategorie?",
+              "options": [
+                "8 %",
+                "16 %",
+                "25 %",
+                "32 %"
+              ],
+              "answer": 2,
+              "explanation": "8/32=0,25, tedy 25 %."
+            }
+          ]
         },
         {
           "title": "Průměr, medián a modus",
@@ -3019,8 +3474,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Statistika popisuje data pomocí četností a charakteristik polohy i variability. Aritmetický průměr je součet hodnot dělený jejich počtem, medián je prostřední hodnota po seřazení a modus nejčastější hodnota. Rozptyl měří průměrnou čtvercovou odchylku od průměru; směrodatná odchylka je jeho odmocnina. Volba charakteristiky závisí na tvaru dat a odlehlých hodnotách.",
-          "examples": "Data 2, 3, 3, 7, 10 mají průměr 25/5=5, medián 3 a modus 3. Průměr je vyšší kvůli hodnotě 10; medián lépe vystihuje střed typických hodnot."
+          "theory": "Aritmetický průměr je součet hodnot dělený jejich počtem. Medián je prostřední hodnota seřazeného souboru (u sudého počtu průměr dvou prostředních). Modus je nejčastější hodnota. Tyto charakteristiky popisují polohu dat, ale reagují různě na extrémní hodnoty.",
+          "examples": "Data 2, 3, 3, 4, 18 mají průměr 6, medián 3 a modus 3.",
+          "questions": [
+            {
+              "prompt": "Urči medián dat 2, 5, 7, 9, 20.",
+              "options": [
+                "5",
+                "7",
+                "8",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "Pět seřazených hodnot má prostřední třetí hodnotu 7."
+            },
+            {
+              "prompt": "Jaký je aritmetický průměr čísel 4, 6, 8, 10?",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "(4+6+8+10)/4=28/4=7."
+            },
+            {
+              "prompt": "Jaký je modus souboru 1, 2, 2, 3, 4, 4, 4, 5?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 2,
+              "explanation": "Číslo 4 se vyskytuje třikrát, nejčastěji."
+            }
+          ]
         },
         {
           "title": "Rozptyl a směrodatná odchylka",
@@ -3028,8 +3518,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Statistika popisuje data pomocí četností a charakteristik polohy i variability. Aritmetický průměr je součet hodnot dělený jejich počtem, medián je prostřední hodnota po seřazení a modus nejčastější hodnota. Rozptyl měří průměrnou čtvercovou odchylku od průměru; směrodatná odchylka je jeho odmocnina. Volba charakteristiky závisí na tvaru dat a odlehlých hodnotách.",
-          "examples": "Data 2, 3, 3, 7, 10 mají průměr 25/5=5, medián 3 a modus 3. Průměr je vyšší kvůli hodnotě 10; medián lépe vystihuje střed typických hodnot."
+          "theory": "Rozptyl popisuje průměrnou kvadratickou odchylku hodnot od aritmetického průměru. Pro celý soubor je σ²=(1/n)Σ(xᵢ−x̄)² a směrodatná odchylka σ=√σ². Rozptyl je v druhé mocnině jednotky dat, směrodatná odchylka ve stejné jednotce jako data.",
+          "examples": "Pro data 2 a 4 je průměr 3. Rozptyl populace je ((2−3)²+(4−3)²)/2=1 a směrodatná odchylka 1.",
+          "questions": [
+            {
+              "prompt": "Data jsou 2, 4. Jaký je populační rozptyl?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Průměr je 3; průměr čtverců odchylek je (1+1)/2=1."
+            },
+            {
+              "prompt": "Je-li rozptyl 25, jaká je směrodatná odchylka?",
+              "options": [
+                "5",
+                "10",
+                "12,5",
+                "625"
+              ],
+              "answer": 0,
+              "explanation": "Směrodatná odchylka je odmocnina z rozptylu: √25=5."
+            },
+            {
+              "prompt": "Co se stane s rozptylem, když ke každé hodnotě přičteme 7?",
+              "options": [
+                "Zvětší se o 7",
+                "Zmenší se o 7",
+                "Nezmění se",
+                "Vynásobí se 7"
+              ],
+              "answer": 2,
+              "explanation": "Posun všech dat nemění jejich odchylky od průměru, proto se rozptyl nemění."
+            }
+          ]
         },
         {
           "title": "Kombinování statistických dat",
@@ -3037,8 +3562,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Statistika popisuje data pomocí četností a charakteristik polohy i variability. Aritmetický průměr je součet hodnot dělený jejich počtem, medián je prostřední hodnota po seřazení a modus nejčastější hodnota. Rozptyl měří průměrnou čtvercovou odchylku od průměru; směrodatná odchylka je jeho odmocnina. Volba charakteristiky závisí na tvaru dat a odlehlých hodnotách.",
-          "examples": "Data 2, 3, 3, 7, 10 mají průměr 25/5=5, medián 3 a modus 3. Průměr je vyšší kvůli hodnotě 10; medián lépe vystihuje střed typických hodnot."
+          "theory": "Při spojování skupin je celkový průměr váženým průměrem skupinových průměrů podle počtu pozorování. Nelze jednoduše zprůměrovat skupinové průměry, pokud skupiny nemají stejnou velikost. Četnosti se sčítají; pro přesný rozptyl je nutné zohlednit i rozdíly mezi skupinami.",
+          "examples": "Skupina 10 žáků má průměr 2,0 a skupina 20 žáků průměr 3,0. Celkový průměr je (10·2+20·3)/30=8/3≈2,67.",
+          "questions": [
+            {
+              "prompt": "Skupina A má 10 osob s průměrem 4, skupina B 30 osob s průměrem 6. Jaký je společný průměr?",
+              "options": [
+                "5",
+                "5,5",
+                "5,8",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Vážený průměr=(10·4+30·6)/40=220/40=5,5."
+            },
+            {
+              "prompt": "Proč nelze vždy zprůměrovat dva skupinové průměry prostým průměrem?",
+              "options": [
+                "Protože průměr neexistuje",
+                "Protože skupiny mohou mít různý počet prvků",
+                "Protože se nesmí sčítat",
+                "Protože medián je přesnější"
+              ],
+              "answer": 1,
+              "explanation": "Při různých velikostech skupin musí mít skupinové průměry váhy odpovídající počtu pozorování."
+            },
+            {
+              "prompt": "Skupiny mají 5 a 15 pozorování. Jaké váhy mají jejich průměry v celkovém průměru?",
+              "options": [
+                "1 a 1",
+                "5 a 15 (po vydělení součtem 20)",
+                "15 a 5",
+                "0 a 1"
+              ],
+              "answer": 1,
+              "explanation": "Vážený průměr používá četnosti jako váhy; po normalizaci jsou váhy 1/4 a 3/4."
+            }
+          ]
         },
         {
           "title": "Binomické rozdělení",
@@ -3046,8 +3606,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kombinatorika počítá možnosti bez jejich vypisování. Faktoriál n! je součin 1·2·…·n a 0!=1. U permutací záleží na pořadí všech prvků, u variací na pořadí vybraných prvků a u kombinací na pořadí nezáleží. Rozhodující otázka zní: vybíráme všechny, nebo jen část a záleží na pořadí?",
-          "examples": "Kolika způsoby vybereme 2 žákyně z 5? Pořadí nehraje roli, proto jde o kombinace: C(5,2)=5!/(2!·3!)=10. Kdybychom vybíraly předsedkyni a místopředsedkyni, pořadí/funkce by hrály roli a možností by bylo 5·4=20."
+          "theory": "Binomické rozdělení modeluje počet úspěchů v n nezávislých pokusech se stejnou pravděpodobností úspěchu p. Pravděpodobnost přesně k úspěchů je P(X=k)=C(n,k)pᵏ(1−p)ⁿ⁻ᵏ. Střední hodnota je np a rozptyl np(1−p).",
+          "examples": "Při dvou hodech mincí je pravděpodobnost přesně jedné hlavy C(2,1)(1/2)(1/2)=1/2.",
+          "questions": [
+            {
+              "prompt": "Při 3 nezávislých hodech mincí jaká je pravděpodobnost přesně 3× panna?",
+              "options": [
+                "1/8",
+                "1/4",
+                "1/2",
+                "3/8"
+              ],
+              "answer": 0,
+              "explanation": "Pravděpodobnost je (1/2)³=1/8."
+            },
+            {
+              "prompt": "U binomického rozdělení n=10 a p=0,2. Jaká je střední hodnota?",
+              "options": [
+                "0,2",
+                "2",
+                "5",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "E(X)=np=10·0,2=2."
+            },
+            {
+              "prompt": "Která podmínka je pro binomický model důležitá?",
+              "options": [
+                "Pokusy jsou závislé",
+                "Pravděpodobnost úspěchu se mění",
+                "Pokusy jsou nezávislé a p je stejné",
+                "Výsledek může mít tři stavy"
+              ],
+              "answer": 2,
+              "explanation": "Binomický model předpokládá nezávislé pokusy se stejnou pravděpodobností úspěchu."
+            }
+          ]
         },
         {
           "title": "Normální rozdělení – úvod",
@@ -3055,8 +3650,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Statistika popisuje data pomocí četností a charakteristik polohy i variability. Aritmetický průměr je součet hodnot dělený jejich počtem, medián je prostřední hodnota po seřazení a modus nejčastější hodnota. Rozptyl měří průměrnou čtvercovou odchylku od průměru; směrodatná odchylka je jeho odmocnina. Volba charakteristiky závisí na tvaru dat a odlehlých hodnotách.",
-          "examples": "Data 2, 3, 3, 7, 10 mají průměr 25/5=5, medián 3 a modus 3. Průměr je vyšší kvůli hodnotě 10; medián lépe vystihuje střed typických hodnot."
+          "theory": "Normální rozdělení je spojité, symetrické kolem střední hodnoty μ a jeho tvar určuje směrodatná odchylka σ. Přibližně 68 % hodnot leží v intervalu μ±σ, 95 % v μ±2σ a 99,7 % v μ±3σ. Standardizace z=(x−μ)/σ převádí hodnotu na standardní normální rozdělení.",
+          "examples": "Je-li μ=100 a σ=15, pak hodnota 115 má z-skóre (115−100)/15=1, tedy leží jednu směrodatnou odchylku nad průměrem.",
+          "questions": [
+            {
+              "prompt": "Normální rozdělení má μ=50 a σ=5. Jaké z-skóre má x=60?",
+              "options": [
+                "1",
+                "2",
+                "5",
+                "10"
+              ],
+              "answer": 1,
+              "explanation": "z=(60−50)/5=2."
+            },
+            {
+              "prompt": "Přibližně kolik hodnot leží v intervalu μ±σ?",
+              "options": [
+                "34 %",
+                "50 %",
+                "68 %",
+                "95 %"
+              ],
+              "answer": 2,
+              "explanation": "Empirické pravidlo říká přibližně 68 % v jedné směrodatné odchylce od průměru."
+            },
+            {
+              "prompt": "Kde je vrchol symetrické normální křivky?",
+              "options": [
+                "V μ",
+                "V μ+σ",
+                "V μ−σ",
+                "V nule vždy"
+              ],
+              "answer": 0,
+              "explanation": "Normální rozdělení je symetrické a maximum hustoty je ve střední hodnotě μ."
+            }
+          ]
         }
       ]
     },
@@ -3070,8 +3700,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "theory": "Vektor je orientovaná úsečka charakterizovaná velikostí a směrem. V rovině má vektor v=(a,b) velikost |v|=√(a²+b²). Vektor z bodu A(x₁,y₁) do B(x₂,y₂) má souřadnice (x₂−x₁,y₂−y₁).",
+          "examples": "A(1,2), B(4,6): vektor AB=(3,4), jeho velikost je √(9+16)=5.",
+          "questions": [
+            {
+              "prompt": "Jaké souřadnice má vektor AB pro A(2,−1), B(5,3)?",
+              "options": [
+                "(7,2)",
+                "(3,4)",
+                "(−3,−4)",
+                "(3,2)"
+              ],
+              "answer": 1,
+              "explanation": "AB=(5−2, 3−(−1))=(3,4)."
+            },
+            {
+              "prompt": "Jaká je velikost vektoru (6,8)?",
+              "options": [
+                "7",
+                "10",
+                "12",
+                "14"
+              ],
+              "answer": 1,
+              "explanation": "|v|=√(6²+8²)=√100=10."
+            },
+            {
+              "prompt": "Který vektor je nulový?",
+              "options": [
+                "(1,0)",
+                "(0,1)",
+                "(0,0)",
+                "(−1,1)"
+              ],
+              "answer": 2,
+              "explanation": "Nulový vektor má všechny souřadnice rovny nule."
+            }
+          ]
         },
         {
           "title": "Sčítání a násobení vektoru číslem",
@@ -3079,8 +3744,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vektor má velikost i směr a v souřadnicích je určen složkami. Vektory sčítáme po složkách a násobíme číslem. Skalární součin a·b=a₁b₁+a₂b₂ (v prostoru přidáme třetí složku) je číslo a zároveň platí a·b=|a||b|cosφ. Kolmé nenulové vektory mají skalární součin 0.",
-          "examples": "Pro a=(2,1), b=(3,−2) je a·b=2·3+1·(−2)=4. Délka a je √5 a délka b je √13. Proto cosφ=4/√65."
+          "theory": "Vektory sčítáme po souřadnicích: (a,b)+(c,d)=(a+c,b+d). Násobení skalárem: k(a,b)=(ka,kb). Opačný vektor je −v a rozdíl u−v=u+(−v).",
+          "examples": "Pro u=(2,−1), v=(3,4) je u+v=(5,3) a 2u=(4,−2).",
+          "questions": [
+            {
+              "prompt": "Vypočti (2,−3)+(4,5).",
+              "options": [
+                "(6,2)",
+                "(2,8)",
+                "(−2,2)",
+                "(6,−8)"
+              ],
+              "answer": 0,
+              "explanation": "Sčítáme souřadnice: (2+4, −3+5)=(6,2)."
+            },
+            {
+              "prompt": "Vypočti 3·(−2,4).",
+              "options": [
+                "(−6,12)",
+                "(−5,7)",
+                "(−6,4)",
+                "(6,12)"
+              ],
+              "answer": 0,
+              "explanation": "Každou souřadnici vynásobíme třemi: (−6,12)."
+            },
+            {
+              "prompt": "Pro u=(5,2), v=(1,−3) urči u−v.",
+              "options": [
+                "(4,5)",
+                "(6,−1)",
+                "(4,−1)",
+                "(5,−6)"
+              ],
+              "answer": 0,
+              "explanation": "u−v=(5−1, 2−(−3))=(4,5)."
+            }
+          ]
         },
         {
           "title": "Skalární součin",
@@ -3088,8 +3788,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vektor má velikost i směr a v souřadnicích je určen složkami. Vektory sčítáme po složkách a násobíme číslem. Skalární součin a·b=a₁b₁+a₂b₂ (v prostoru přidáme třetí složku) je číslo a zároveň platí a·b=|a||b|cosφ. Kolmé nenulové vektory mají skalární součin 0.",
-          "examples": "Pro a=(2,1), b=(3,−2) je a·b=2·3+1·(−2)=4. Délka a je √5 a délka b je √13. Proto cosφ=4/√65."
+          "theory": "Skalární součin vektorů u=(a,b), v=(c,d) je u·v=ac+bd. Zároveň u·v=|u||v|cosφ. Skalární součin je číslo; využívá se k výpočtu úhlu a k ověření kolmosti. V prostoru se přičítá i součin třetích souřadnic.",
+          "examples": "u=(1,2), v=(3,−1): u·v=1·3+2·(−1)=1.",
+          "questions": [
+            {
+              "prompt": "Vypočti (2,3)·(4,−1).",
+              "options": [
+                "5",
+                "8",
+                "11",
+                "−5"
+              ],
+              "answer": 0,
+              "explanation": "2·4+3·(−1)=8−3=5."
+            },
+            {
+              "prompt": "Jaký je skalární součin (1,0)·(0,7)?",
+              "options": [
+                "0",
+                "1",
+                "7",
+                "8"
+              ],
+              "answer": 0,
+              "explanation": "1·0+0·7=0."
+            },
+            {
+              "prompt": "Jaký je skalární součin vektoru u=(−2,5) se sebou samým?",
+              "options": [
+                "21",
+                "25",
+                "29",
+                "−29"
+              ],
+              "answer": 2,
+              "explanation": "u·u=(−2)²+5²=4+25=29."
+            }
+          ]
         },
         {
           "title": "Úhel vektorů a kolmost",
@@ -3097,8 +3832,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vektor má velikost i směr a v souřadnicích je určen složkami. Vektory sčítáme po složkách a násobíme číslem. Skalární součin a·b=a₁b₁+a₂b₂ (v prostoru přidáme třetí složku) je číslo a zároveň platí a·b=|a||b|cosφ. Kolmé nenulové vektory mají skalární součin 0.",
-          "examples": "Pro a=(2,1), b=(3,−2) je a·b=2·3+1·(−2)=4. Délka a je √5 a délka b je √13. Proto cosφ=4/√65."
+          "theory": "Pro nenulové vektory platí cosφ=(u·v)/(|u||v|). Vektory jsou kolmé právě tehdy, když u·v=0. Úhel získáme pomocí arccos; je třeba zohlednit, že jeho hlavní hodnota je mezi 0 a π.",
+          "examples": "u=(1,0), v=(1,1): cosφ=1/√2, tedy φ=45°.",
+          "questions": [
+            {
+              "prompt": "Jsou vektory (2,1) a (1,−2) kolmé?",
+              "options": [
+                "Ano",
+                "Ne",
+                "Jsou rovnoběžné",
+                "Nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "Skalární součin je 2·1+1·(−2)=0, proto jsou kolmé."
+            },
+            {
+              "prompt": "Jaký úhel svírají vektory (1,0) a (0,1)?",
+              "options": [
+                "0°",
+                "45°",
+                "90°",
+                "180°"
+              ],
+              "answer": 2,
+              "explanation": "Jejich skalární součin je 0, tedy cosφ=0 a φ=90°."
+            },
+            {
+              "prompt": "Jaký je kosinus úhlu mezi vektory u=(1,0), v=(1,1)?",
+              "options": [
+                "0",
+                "1/2",
+                "√2/2",
+                "1"
+              ],
+              "answer": 2,
+              "explanation": "u·v=1, |u|=1, |v|=√2, takže cosφ=1/√2=√2/2."
+            }
+          ]
         },
         {
           "title": "Vektorová rovnice přímky",
@@ -3106,8 +3876,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "theory": "Přímku lze parametricky zapsat r=a+tv, kde a je polohový vektor bodu přímky, v je nenulový směrový vektor a t∈ℝ. V souřadnicích x=x₀+tu₁, y=y₀+tu₂. Různé parametry t určují různé body přímky.",
+          "examples": "Přímka procházející bodem (1,2) se směrem (3,−1) má x=1+3t, y=2−t. Pro t=2 dostaneme bod (7,0).",
+          "questions": [
+            {
+              "prompt": "Přímka x=2+t, y=−1+3t. Který bod odpovídá t=2?",
+              "options": [
+                "(2,−1)",
+                "(4,5)",
+                "(3,2)",
+                "(4,−5)"
+              ],
+              "answer": 1,
+              "explanation": "x=2+2=4 a y=−1+6=5."
+            },
+            {
+              "prompt": "Jaký směrový vektor má přímka x=4−2t, y=1+5t?",
+              "options": [
+                "(4,1)",
+                "(−2,5)",
+                "(2,−5)",
+                "(−2,1)"
+              ],
+              "answer": 1,
+              "explanation": "Koeficienty u parametru t tvoří směrový vektor (−2,5)."
+            },
+            {
+              "prompt": "Co musí platit pro směrový vektor přímky?",
+              "options": [
+                "Musí být nulový",
+                "Musí být nenulový",
+                "Musí mít obě souřadnice kladné",
+                "Musí mít délku 1"
+              ],
+              "answer": 1,
+              "explanation": "Nulový vektor neurčuje směr, proto musí být směrový vektor nenulový."
+            }
+          ]
         },
         {
           "title": "Vektory v prostoru",
@@ -3115,8 +3920,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vektor má velikost i směr a v souřadnicích je určen složkami. Vektory sčítáme po složkách a násobíme číslem. Skalární součin a·b=a₁b₁+a₂b₂ (v prostoru přidáme třetí složku) je číslo a zároveň platí a·b=|a||b|cosφ. Kolmé nenulové vektory mají skalární součin 0.",
-          "examples": "Pro a=(2,1), b=(3,−2) je a·b=2·3+1·(−2)=4. Délka a je √5 a délka b je √13. Proto cosφ=4/√65."
+          "theory": "Vektor v prostoru má tři souřadnice (a,b,c) a velikost √(a²+b²+c²). Sčítání, násobení skalárem a skalární součin se provádějí po souřadnicích. Dva vektory jsou kolmé, když jejich skalární součin vyjde nula.",
+          "examples": "Vektor (1,2,2) má velikost √(1+4+4)=3.",
+          "questions": [
+            {
+              "prompt": "Jaká je velikost vektoru (2,−3,6)?",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "√41"
+              ],
+              "answer": 2,
+              "explanation": "√(4+9+36)=√49=7."
+            },
+            {
+              "prompt": "Vypočti (1,2,3)·(2,0,−1).",
+              "options": [
+                "−1",
+                "1",
+                "5",
+                "−5"
+              ],
+              "answer": 0,
+              "explanation": "1·2+2·0+3·(−1)=2−3=−1."
+            },
+            {
+              "prompt": "Který vektor je kolmý k (1,0,0)?",
+              "options": [
+                "(2,0,0)",
+                "(0,3,4)",
+                "(1,1,0)",
+                "(−5,0,2)"
+              ],
+              "answer": 1,
+              "explanation": "Skalární součin (1,0,0)·(0,3,4)=0."
+            }
+          ]
         }
       ]
     },
@@ -3130,8 +3970,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Komplexní číslo má tvar z=a+bi, kde i²=−1. Část a je reálná a b imaginární. Sčítáme reálné a imaginární části zvlášť; při násobení roznásobíme závorky a použijeme i²=−1. Modul je |z|=√(a²+b²), komplexně sdružené číslo je a−bi. Komplexní čísla lze znázornit body v rovině.",
-          "examples": "Pro z=3+2i a w=1−i je z+w=4+i. Součin zw=(3+2i)(1−i)=3−3i+2i−2i²=5−i. Modul z je √(3²+2²)=√13."
+          "theory": "Komplexní číslo má tvar z=a+bi, kde a je reálná část, b imaginární část a i²=−1. Dvě komplexní čísla jsou stejná, právě když se rovnají jejich reálné i imaginární části. Reálná čísla jsou speciálním případem s b=0.",
+          "examples": "Pro z=−3+2i je Re(z)=−3 a Im(z)=2.",
+          "questions": [
+            {
+              "prompt": "Jaká je imaginární část čísla z=4−7i?",
+              "options": [
+                "4",
+                "−7",
+                "7",
+                "−4"
+              ],
+              "answer": 1,
+              "explanation": "Koeficient u i je −7."
+            },
+            {
+              "prompt": "Které číslo je čistě imaginární?",
+              "options": [
+                "3+2i",
+                "−4i",
+                "5",
+                "1−i"
+              ],
+              "answer": 1,
+              "explanation": "Čistě imaginární číslo má reálnou část rovnu nule."
+            },
+            {
+              "prompt": "Je-li z=a+bi a z=2−5i, jaké je a?",
+              "options": [
+                "−5",
+                "2",
+                "5",
+                "−2"
+              ],
+              "answer": 1,
+              "explanation": "Reálná část je koeficient bez i, tedy a=2."
+            }
+          ]
         },
         {
           "title": "Sčítání, odčítání, násobení a dělení",
@@ -3139,8 +4014,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Sčítání, odčítání, násobení a dělení“ patří do oblasti Komplexní čísla a komplexní rovina. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Sčítání, odčítání, násobení a dělení“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Komplexní čísla sčítáme a odčítáme po reálných a imaginárních částech. Při násobení roznásobíme závorky a použijeme i²=−1. Při dělení vynásobíme čitatele i jmenovatele komplexně sdruženým číslem jmenovatele.",
+          "examples": "(2+3i)(1−i)=2−2i+3i−3i²=5+i.",
+          "questions": [
+            {
+              "prompt": "Vypočti (3+2i)+(1−5i).",
+              "options": [
+                "4−3i",
+                "2+7i",
+                "4+7i",
+                "2−3i"
+              ],
+              "answer": 0,
+              "explanation": "Sečteme reálné části 3+1=4 a imaginární 2−5=−3."
+            },
+            {
+              "prompt": "Vypočti (1+i)(1−i).",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "2i"
+              ],
+              "answer": 2,
+              "explanation": "1−i+i−i²=1+1=2."
+            },
+            {
+              "prompt": "Vypočti (4+6i)/2.",
+              "options": [
+                "2+3i",
+                "4+3i",
+                "2+6i",
+                "8+12i"
+              ],
+              "answer": 0,
+              "explanation": "Dělíme obě části dvěma: 2+3i."
+            }
+          ]
         },
         {
           "title": "Komplexně sdružené číslo a modul",
@@ -3148,8 +4058,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Komplexní číslo má tvar z=a+bi, kde i²=−1. Část a je reálná a b imaginární. Sčítáme reálné a imaginární části zvlášť; při násobení roznásobíme závorky a použijeme i²=−1. Modul je |z|=√(a²+b²), komplexně sdružené číslo je a−bi. Komplexní čísla lze znázornit body v rovině.",
-          "examples": "Pro z=3+2i a w=1−i je z+w=4+i. Součin zw=(3+2i)(1−i)=3−3i+2i−2i²=5−i. Modul z je √(3²+2²)=√13."
+          "theory": "Komplexně sdružené číslo k z=a+bi je z̄=a−bi. Modul je |z|=√(a²+b²). Platí z·z̄=|z|²=a²+b². Modul je nezáporné reálné číslo a představuje vzdálenost bodu (a,b) od počátku komplexní roviny.",
+          "examples": "Pro z=3−4i je z̄=3+4i a |z|=√(9+16)=5.",
+          "questions": [
+            {
+              "prompt": "Jaké je komplexně sdružené číslo k 2−3i?",
+              "options": [
+                "−2+3i",
+                "2+3i",
+                "−2−3i",
+                "3+2i"
+              ],
+              "answer": 1,
+              "explanation": "Změníme znaménko imaginární části: 2+3i."
+            },
+            {
+              "prompt": "Urči modul čísla z=5+12i.",
+              "options": [
+                "12",
+                "13",
+                "17",
+                "√119"
+              ],
+              "answer": 1,
+              "explanation": "|z|=√(25+144)=√169=13."
+            },
+            {
+              "prompt": "Kolik je z·z̄ pro z=1+2i?",
+              "options": [
+                "1",
+                "3",
+                "5",
+                "−3"
+              ],
+              "answer": 2,
+              "explanation": "z·z̄=|z|²=1²+2²=5."
+            }
+          ]
         },
         {
           "title": "Komplexní rovina",
@@ -3157,8 +4102,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Komplexní číslo má tvar z=a+bi, kde i²=−1. Část a je reálná a b imaginární. Sčítáme reálné a imaginární části zvlášť; při násobení roznásobíme závorky a použijeme i²=−1. Modul je |z|=√(a²+b²), komplexně sdružené číslo je a−bi. Komplexní čísla lze znázornit body v rovině.",
-          "examples": "Pro z=3+2i a w=1−i je z+w=4+i. Součin zw=(3+2i)(1−i)=3−3i+2i−2i²=5−i. Modul z je √(3²+2²)=√13."
+          "theory": "Komplexní číslo a+bi znázorňujeme bodem (a,b): vodorovná osa je reálná, svislá imaginární. Sčítání odpovídá vektorovému sčítání. Modul je vzdálenost od počátku a argument je úhel s kladnou reálnou osou, určený s ohledem na kvadrant.",
+          "examples": "Číslo z=−1+i odpovídá bodu (−1,1), leží ve II. kvadrantu a jeho modul je √2.",
+          "questions": [
+            {
+              "prompt": "Ve kterém kvadrantu leží číslo z=−2−3i?",
+              "options": [
+                "I.",
+                "II.",
+                "III.",
+                "IV."
+              ],
+              "answer": 2,
+              "explanation": "Reálná i imaginární část jsou záporné, bod leží ve III. kvadrantu."
+            },
+            {
+              "prompt": "Jaký bod znázorňuje číslo 3−2i?",
+              "options": [
+                "(−2,3)",
+                "(3,−2)",
+                "(3,2)",
+                "(−3,−2)"
+              ],
+              "answer": 1,
+              "explanation": "Souřadnice bodu jsou (Re z, Im z)=(3,−2)."
+            },
+            {
+              "prompt": "Jaká je vzdálenost bodu 0+5i od počátku?",
+              "options": [
+                "0",
+                "5",
+                "10",
+                "25"
+              ],
+              "answer": 1,
+              "explanation": "Modul |5i|=√(0²+5²)=5."
+            }
+          ]
         },
         {
           "title": "Goniometrický tvar",
@@ -3166,8 +4146,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "V pravoúhlém trojúhelníku platí sin α = protilehlá odvěsna / přepona, cos α = přilehlá odvěsna / přepona a tan α = protilehlá / přilehlá odvěsna. Na jednotkové kružnici odpovídají kosinus a sinus souřadnicím bodu. Sinová a kosinová věta zobecňují vztahy i na obecné trojúhelníky. Při práci s funkcemi sleduj periodu, amplitudu a jednotky úhlu (stupně či radiány).",
-          "examples": "V pravoúhlém trojúhelníku je přepona 10 cm a úhel α=30°. Protilehlá odvěsna má délku 10·sin30°=10·0,5=5 cm. Přilehlá odvěsna je 10·cos30°≈8,66 cm. Zkontroluj, že kratší odvěsna leží proti menšímu úhlu."
+          "theory": "Nenulové komplexní číslo lze zapsat z=r(cosφ+i sinφ), kde r=|z|>0 a φ je argument. Při násobení se moduly násobí a argumenty sčítají; při dělení se moduly dělí a argumenty odčítají. Argument je určen modulo 2π.",
+          "examples": "Číslo 1+i má modul √2 a argument π/4, tedy z=√2(cos π/4+i sin π/4).",
+          "questions": [
+            {
+              "prompt": "Jaký modul má číslo 2(cosφ+i sinφ)?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "φ"
+              ],
+              "answer": 2,
+              "explanation": "Koeficient r před závorkou je modul, tedy 2."
+            },
+            {
+              "prompt": "Při násobení dvou komplexních čísel v goniometrickém tvaru se argumenty:",
+              "options": [
+                "Sčítají",
+                "Odčítají",
+                "Násobí",
+                "Dělí"
+              ],
+              "answer": 0,
+              "explanation": "Argument součinu je součet argumentů."
+            },
+            {
+              "prompt": "Jaký argument má číslo −1 na kladné ose?",
+              "options": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2"
+              ],
+              "answer": 2,
+              "explanation": "Číslo −1 leží na záporné reálné ose, argument je π (modulo 2π)."
+            }
+          ]
         },
         {
           "title": "Moivreova věta a odmocniny",
@@ -3175,8 +4190,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Moivreova věta a odmocniny“ patří do oblasti Komplexní čísla a komplexní rovina. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Moivreova věta a odmocniny“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Moivreova věta: [r(cosφ+i sinφ)]ⁿ=rⁿ(cos nφ+i sin nφ). n-té odmocniny nenulového čísla mají modul ⁿ√r a argumenty (φ+2kπ)/n pro k=0,…,n−1. V komplexní rovině tak vzniká n rovnoměrně rozmístěných kořenů.",
+          "examples": "(cosφ+i sinφ)³=cos3φ+i sin3φ. Třetí odmocniny z 1 mají argumenty 0, 2π/3 a 4π/3.",
+          "questions": [
+            {
+              "prompt": "Kolik různých komplexních n-tých odmocnin má nenulové komplexní číslo?",
+              "options": [
+                "1",
+                "n",
+                "2n",
+                "nekonečně mnoho"
+              ],
+              "answer": 1,
+              "explanation": "Nenulové číslo má právě n různých n-tých odmocnin."
+            },
+            {
+              "prompt": "Kolik je (cos 30°+i sin 30°)² podle Moivreovy věty?",
+              "options": [
+                "cos 15°+i sin 15°",
+                "cos 60°+i sin 60°",
+                "cos 90°+i sin 90°",
+                "cos 30°+i sin 30°"
+              ],
+              "answer": 1,
+              "explanation": "Při umocnění na druhou se argument násobí dvěma: 2·30°=60°."
+            },
+            {
+              "prompt": "Jaké argumenty mají třetí odmocniny z 1 v intervalu ⟨0;2π)?",
+              "options": [
+                "0, π/3, 2π/3",
+                "0, 2π/3, 4π/3",
+                "π/3, π, 5π/3",
+                "0, π, 2π"
+              ],
+              "answer": 1,
+              "explanation": "Argumenty jsou (0+2kπ)/3 pro k=0,1,2."
+            }
+          ]
         }
       ]
     },
@@ -3190,8 +4240,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "theory": "Kružnice se středem S(h,k) a poloměrem r má rovnici (x−h)²+(y−k)²=r². Střed je přímo čitelný z rovnice a poloměr je kladná odmocnina pravé strany. Obecnou rovnici lze úpravou na čtverec převést na středový tvar.",
+          "examples": "x²+y²−4x+2y−4=0 upravíme na (x−2)²+(y+1)²=9. Střed je (2,−1), poloměr 3.",
+          "questions": [
+            {
+              "prompt": "Jaký střed a poloměr má kružnice (x−3)²+(y+2)²=16?",
+              "options": [
+                "S(3,−2), r=4",
+                "S(−3,2), r=4",
+                "S(3,−2), r=16",
+                "S(−3,2), r=16"
+              ],
+              "answer": 0,
+              "explanation": "Střed je (3,−2) a r=√16=4."
+            },
+            {
+              "prompt": "Který bod leží na kružnici x²+y²=25?",
+              "options": [
+                "(1,1)",
+                "(3,4)",
+                "(2,2)",
+                "(0,4)"
+              ],
+              "answer": 1,
+              "explanation": "3²+4²=9+16=25."
+            },
+            {
+              "prompt": "Jaký poloměr má kružnice x²+y²=9?",
+              "options": [
+                "3",
+                "9",
+                "√3",
+                "18"
+              ],
+              "answer": 0,
+              "explanation": "r²=9, proto r=3."
+            }
+          ]
         },
         {
           "title": "Elipsa",
@@ -3199,8 +4284,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "theory": "Elipsa se středem v počátku a hlavní osou na ose x má rovnici x²/a²+y²/b²=1, kde a≥b>0. Vrcholy na ose x jsou (±a,0), na ose y (0,±b); ohnisková vzdálenost c splňuje c²=a²−b². Součet vzdáleností od ohnisek je konstantní 2a.",
+          "examples": "U x²/25+y²/9=1 je a=5, b=3 a c=√(25−9)=4; ohniska jsou (−4,0) a (4,0).",
+          "questions": [
+            {
+              "prompt": "U elipsy x²/16+y²/9=1 jaká je délka hlavní poloosy?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "16"
+              ],
+              "answer": 1,
+              "explanation": "Větší jmenovatel je 16=a², tedy a=4."
+            },
+            {
+              "prompt": "Jaká je ohnisková vzdálenost c elipsy s a=5, b=4?",
+              "options": [
+                "1",
+                "3",
+                "4",
+                "9"
+              ],
+              "answer": 1,
+              "explanation": "c=√(a²−b²)=√(25−16)=3."
+            },
+            {
+              "prompt": "Který bod je vrcholem elipsy x²/9+y²/4=1 na ose y?",
+              "options": [
+                "(3,0)",
+                "(−3,0)",
+                "(0,2)",
+                "(0,4)"
+              ],
+              "answer": 2,
+              "explanation": "Na ose y jsou vrcholy (0,±b), b=√4=2."
+            }
+          ]
         },
         {
           "title": "Hyperbola",
@@ -3208,8 +4328,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "theory": "Hyperbola se středem v počátku a příčnou osou na ose x má rovnici x²/a²−y²/b²=1. Vrcholy jsou (±a,0), ohniska (±c,0), kde c²=a²+b². Asymptoty jsou y=±(b/a)x. Pro příčnou osu na y se role x a y zamění.",
+          "examples": "U x²/9−y²/16=1 je a=3, b=4, c=5 a asymptoty y=±(4/3)x.",
+          "questions": [
+            {
+              "prompt": "U hyperboly x²/25−y²/9=1 jaké je a?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "a²=25, tedy a=5."
+            },
+            {
+              "prompt": "Jaká je hodnota c pro hyperbolu s a=3 a b=4?",
+              "options": [
+                "1",
+                "5",
+                "7",
+                "25"
+              ],
+              "answer": 1,
+              "explanation": "c=√(a²+b²)=√(9+16)=5."
+            },
+            {
+              "prompt": "Které jsou asymptoty hyperboly x²/4−y²/9=1?",
+              "options": [
+                "y=±(3/2)x",
+                "y=±(2/3)x",
+                "y=±2x",
+                "y=±3x"
+              ],
+              "answer": 0,
+              "explanation": "a=2, b=3, proto asymptoty y=±(b/a)x=±(3/2)x."
+            }
+          ]
         },
         {
           "title": "Parabola",
@@ -3217,8 +4372,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kvadratická funkce má tvar f(x)=ax²+bx+c, kde a≠0. Její graf je parabola. Znaménko a určuje orientaci: pro a>0 je otevřená nahoru a má minimum, pro a<0 dolů a má maximum. Souřadnice vrcholu lze určit xᵥ=−b/(2a), yᵥ=f(xᵥ). Kořeny jsou průsečíky s osou x. Při změně koeficientů se mění poloha a šířka paraboly.",
-          "examples": "Uvažuj f(x)=x²−4x+3. Vrchol má xᵥ=−(−4)/(2·1)=2 a yᵥ=f(2)=−1, tedy V=(2;−1). Kořeny: x²−4x+3=(x−1)(x−3), takže x=1 a x=3. Ověření: f(1)=f(3)=0."
+          "theory": "Parabola je množina bodů stejně vzdálených od ohniska a řídicí přímky. Základní rovnice y²=2px má vrchol v počátku, osu na ose x, ohnisko (p/2,0) a řídicí přímku x=−p/2. V běžném zápisu y²=4ax je ohnisko (a,0) a řídicí přímka x=−a.",
+          "examples": "Parabola y²=8x má 4a=8, a=2; ohnisko je (2,0), řídicí přímka x=−2.",
+          "questions": [
+            {
+              "prompt": "Jaké ohnisko má parabola y²=12x?",
+              "options": [
+                "(3,0)",
+                "(0,3)",
+                "(6,0)",
+                "(−3,0)"
+              ],
+              "answer": 0,
+              "explanation": "Ve tvaru y²=4ax je 4a=12, tedy a=3 a ohnisko (3,0)."
+            },
+            {
+              "prompt": "Jaký je vrchol paraboly y=(x−2)²+1?",
+              "options": [
+                "(0,0)",
+                "(2,1)",
+                "(−2,1)",
+                "(2,−1)"
+              ],
+              "answer": 1,
+              "explanation": "Vrcholový tvar y=(x−h)²+k má vrchol (h,k)=(2,1)."
+            },
+            {
+              "prompt": "Která přímka je řídicí přímkou paraboly y²=16x?",
+              "options": [
+                "x=4",
+                "x=−4",
+                "y=4",
+                "y=−4"
+              ],
+              "answer": 1,
+              "explanation": "4a=16, a=4, řídicí přímka je x=−a=−4."
+            }
+          ]
         },
         {
           "title": "Tečna ke kuželosečce – základy",
@@ -3226,8 +4416,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Geometrie zkoumá tvary, jejich rozměry a vzájemné vztahy. Při řešení si vždy načrtni obrázek, označ známé údaje a ověř, zda hledaná délka či úhel odpovídá podmínkám. U podobných útvarů jsou odpovídající úhly shodné a délky stran ve stejném poměru; obsahy se mění s druhou mocninou měřítka a objemy se třetí mocninou.",
-          "examples": "Dva podobné trojúhelníky mají poměr odpovídajících stran 2:3. Pokud kratší trojúhelník má stranu 4 cm, odpovídající strana většího je 4·3/2=6 cm. Je-li obsah menšího 12 cm², obsah většího je 12·(3/2)²=27 cm²."
+          "theory": "Tečna je přímka, která má s kuželosečkou v bodě dotyku společný bod a stejný směr jako její lokální průběh. U kružnice je tečna v bodě kolmá na poloměr vedený do bodu dotyku. U grafu y=f(x) je tečna v x₀ dána rovnicí y=f(x₀)+f′(x₀)(x−x₀), pokud derivace existuje.",
+          "examples": "Kružnice x²+y²=25 má v bodě (3,4) tečnu 3x+4y=25, protože normálou je poloměr (3,4).",
+          "questions": [
+            {
+              "prompt": "Jaká je tečna ke kružnici x²+y²=25 v bodě (5,0)?",
+              "options": [
+                "x=5",
+                "y=5",
+                "x=0",
+                "y=0"
+              ],
+              "answer": 0,
+              "explanation": "Tečna je kolmá na poloměr vodorovný, proto je svislá přímka x=5."
+            },
+            {
+              "prompt": "Jaký sklon má tečna ke grafu f(x)=x² v bodě x=3?",
+              "options": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ],
+              "answer": 1,
+              "explanation": "f′(x)=2x, tedy f′(3)=6."
+            },
+            {
+              "prompt": "Který vztah vyjadřuje tečnu ke grafu v bodě x₀?",
+              "options": [
+                "y=f′(x₀)+f(x₀)(x−x₀)",
+                "y=f(x₀)+f′(x₀)(x−x₀)",
+                "y=f(x)+f′(x)",
+                "y=f′(x₀)x"
+              ],
+              "answer": 1,
+              "explanation": "Rovnice tečny používá bod (x₀,f(x₀)) a směrnici f′(x₀)."
+            }
+          ]
         },
         {
           "title": "Polární souřadnice – úvod",
@@ -3235,8 +4460,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Analytická geometrie převádí geometrické objekty na rovnice a souřadnice. Vzdálenost bodů A(x₁,y₁), B(x₂,y₂) je d=√((x₂−x₁)²+(y₂−y₁)²). Střed úsečky má souřadnice ((x₁+x₂)/2,(y₁+y₂)/2). Přímku lze zapsat y=kx+q, kde k je směrnice a q průsečík s osou y.",
-          "examples": "Pro A(1,2), B(4,6) je d=√((4−1)²+(6−2)²)=√(9+16)=5. Střed je S((1+4)/2;(2+6)/2)=(2,5;4)."
+          "theory": "Bod v rovině lze popsat polárními souřadnicemi (r,φ), kde r je vzdálenost od počátku a φ úhel od kladné osy x. Převod na kartézské souřadnice: x=r cosφ, y=r sinφ. Pro r≥0 je φ určeno modulo 2π; záporné r lze převést změnou úhlu o π.",
+          "examples": "Pro r=2 a φ=60° je x=1 a y=√3.",
+          "questions": [
+            {
+              "prompt": "Převeď r=2, φ=0° na kartézské souřadnice.",
+              "options": [
+                "(0,2)",
+                "(2,0)",
+                "(−2,0)",
+                "(0,−2)"
+              ],
+              "answer": 1,
+              "explanation": "x=2cos0°=2, y=2sin0°=0."
+            },
+            {
+              "prompt": "Jaké kartézské souřadnice má r=4, φ=90°?",
+              "options": [
+                "(4,0)",
+                "(0,4)",
+                "(−4,0)",
+                "(0,−4)"
+              ],
+              "answer": 1,
+              "explanation": "x=4cos90°=0, y=4sin90°=4."
+            },
+            {
+              "prompt": "Co představuje souřadnice r?",
+              "options": [
+                "Úhel od osy x",
+                "Vzdálenost bodu od počátku",
+                "Souřadnici y",
+                "Sklon přímky"
+              ],
+              "answer": 1,
+              "explanation": "r je radiální vzdálenost bodu od počátku."
+            }
+          ]
         }
       ]
     },
@@ -3250,8 +4510,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Definiční obor a obor hodnot“ patří do oblasti Pokročilé funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Definiční obor a obor hodnot“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Definiční obor D(f) obsahuje všechna x, pro která je předpis funkce smysluplný. Obor hodnot H(f) tvoří všechny skutečně nabývané hodnoty f(x). U zlomku nesmí být jmenovatel nula; pod sudou odmocninou musí být nezáporné číslo; argument logaritmu musí být kladný.",
+          "examples": "Pro f(x)=√(x−2) je definiční obor ⟨2;∞) a obor hodnot ⟨0;∞).",
+          "questions": [
+            {
+              "prompt": "Urči definiční obor f(x)=1/(x−3).",
+              "options": [
+                "ℝ",
+                "ℝ ∖ {3}",
+                "⟨3;∞)",
+                "(−∞;3)"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel nesmí být nula, tedy x≠3."
+            },
+            {
+              "prompt": "Jaký je definiční obor f(x)=√(5−x)?",
+              "options": [
+                "x≥5",
+                "x≤5",
+                "x≠5",
+                "všechna reálná x"
+              ],
+              "answer": 1,
+              "explanation": "Pod odmocninou musí být 5−x≥0, tedy x≤5."
+            },
+            {
+              "prompt": "Jaký je obor hodnot funkce f(x)=x² pro x∈ℝ?",
+              "options": [
+                "ℝ",
+                "(0;∞)",
+                "⟨0;∞)",
+                "⟨−∞;0⟩"
+              ],
+              "answer": 2,
+              "explanation": "Druhá mocnina je vždy nezáporná a nuly dosáhne pro x=0."
+            }
+          ]
         },
         {
           "title": "Složené a inverzní funkce",
@@ -3259,8 +4554,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Složené a inverzní funkce“ patří do oblasti Pokročilé funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Složené a inverzní funkce“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Složená funkce f∘g je dána (f∘g)(x)=f(g(x)); nejprve se aplikuje g, potom f. Inverzní funkce f⁻¹ vrací původní vstup a existuje jako funkce, je-li f prostá (případně po omezení definičního oboru). Grafy f a f⁻¹ jsou souměrné podle přímky y=x.",
+          "examples": "Pro f(x)=2x+3 je inverzní funkce f⁻¹(x)=(x−3)/2. Složení f(g(x)) pro g(x)=x² je 2x²+3.",
+          "questions": [
+            {
+              "prompt": "Je-li f(x)=2x+1 a g(x)=x², kolik je (f∘g)(3)?",
+              "options": [
+                "7",
+                "18",
+                "19",
+                "37"
+              ],
+              "answer": 2,
+              "explanation": "g(3)=9 a f(9)=2·9+1=19."
+            },
+            {
+              "prompt": "Jaká je inverzní funkce k f(x)=x+4?",
+              "options": [
+                "x−4",
+                "x+4",
+                "4−x",
+                "1/(x+4)"
+              ],
+              "answer": 0,
+              "explanation": "Z y=x+4 vyjádříme x=y−4; tedy f⁻¹(x)=x−4."
+            },
+            {
+              "prompt": "Která funkce není prostá na ℝ?",
+              "options": [
+                "f(x)=x+1",
+                "f(x)=3x",
+                "f(x)=x²",
+                "f(x)=−2x+5"
+              ],
+              "answer": 2,
+              "explanation": "x² nabývá stejné hodnoty pro x i −x, proto není prostá na ℝ."
+            }
+          ]
         },
         {
           "title": "Transformace grafů",
@@ -3268,8 +4598,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Transformace grafů“ patří do oblasti Pokročilé funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Transformace grafů“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Graf y=f(x)+d se posune svisle o d; y=f(x−c) vodorovně doprava o c. Násobení f(x) koeficientem a mění svislé měřítko (při a<0 také převrací graf podle osy x). Funkce f(ax) mění vodorovné měřítko; pro a>1 dochází ke zúžení.",
+          "examples": "Graf y=(x−2)²+3 vznikne z y=x² posunem o 2 doprava a o 3 nahoru.",
+          "questions": [
+            {
+              "prompt": "Jak vznikne graf y=f(x)+5 z grafu y=f(x)?",
+              "options": [
+                "Posunem doprava o 5",
+                "Posunem doleva o 5",
+                "Posunem nahoru o 5",
+                "Posunem dolů o 5"
+              ],
+              "answer": 2,
+              "explanation": "Přičtení konstanty k funkční hodnotě posouvá graf svisle nahoru."
+            },
+            {
+              "prompt": "Co udělá předpis y=−f(x) s grafem f?",
+              "options": [
+                "Zrcadlí jej podle osy x",
+                "Zrcadlí jej podle osy y",
+                "Posune doprava",
+                "Zvětší periodu"
+              ],
+              "answer": 0,
+              "explanation": "Změna znaménka všech y-ových hodnot znamená souměrnost podle osy x."
+            },
+            {
+              "prompt": "Graf y=f(x−3) je oproti y=f(x) posunut:",
+              "options": [
+                "Doleva o 3",
+                "Doprava o 3",
+                "Nahoru o 3",
+                "Dolů o 3"
+              ],
+              "answer": 1,
+              "explanation": "Výraz x−3 uvnitř argumentu posouvá graf doprava o 3."
+            }
+          ]
         },
         {
           "title": "Po částech zadané funkce",
@@ -3277,8 +4642,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Po částech zadané funkce“ patří do oblasti Pokročilé funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Po částech zadané funkce“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Funkce zadaná po částech používá různé předpisy na různých intervalech. Při výpočtu f(x) nejprve určíme, do které části dané x patří, a až potom dosadíme. Na hranicích intervalů je třeba sledovat, zda jsou krajní body zahrnuty a zda funkce zůstává spojitá.",
+          "examples": "Je-li f(x)=x pro x<0 a f(x)=x² pro x≥0, pak f(−2)=−2 a f(3)=9.",
+          "questions": [
+            {
+              "prompt": "Je dáno f(x)=2x pro x<1 a f(x)=x+3 pro x≥1. Kolik je f(2)?",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              "answer": 1,
+              "explanation": "Protože 2≥1, použijeme druhý předpis: f(2)=2+3=5."
+            },
+            {
+              "prompt": "Pro funkci f(x)=x², x<0; f(x)=x+1, x≥0, kolik je f(−3)?",
+              "options": [
+                "−3",
+                "−2",
+                "9",
+                "10"
+              ],
+              "answer": 2,
+              "explanation": "−3<0, proto použijeme první předpis: (−3)²=9."
+            },
+            {
+              "prompt": "Který předpis se použije pro x=0, je-li první část pro x<0 a druhá pro x≥0?",
+              "options": [
+                "První",
+                "Druhý",
+                "Oba",
+                "Žádný"
+              ],
+              "answer": 1,
+              "explanation": "Nula splňuje podmínku x≥0, proto se použije druhá část."
+            }
+          ]
         },
         {
           "title": "Parametrické funkce",
@@ -3286,8 +4686,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Parametrické funkce“ patří do oblasti Pokročilé funkce. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Parametrické funkce“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Parametrické vyjádření popisuje souřadnice pomocí parametru t, například x=x(t), y=y(t). Parametr lze někdy odstranit a získat kartézskou rovnici křivky. Parametr může představovat čas, ale nemusí; jeho obor hodnot určuje, kterou část křivky popisujeme.",
+          "examples": "x=2t, y=3t+1. Z první rovnice t=x/2, tedy y=3x/2+1.",
+          "questions": [
+            {
+              "prompt": "Je dáno x=2t, y=t−1. Jaký bod odpovídá t=3?",
+              "options": [
+                "(3,2)",
+                "(6,2)",
+                "(6,3)",
+                "(2,6)"
+              ],
+              "answer": 1,
+              "explanation": "x=6 a y=2, tedy bod (6,2)."
+            },
+            {
+              "prompt": "Parametrické rovnice x=t, y=t² popisují jakou křivku?",
+              "options": [
+                "Přímku y=x",
+                "Parabolu y=x²",
+                "Kružnici",
+                "Hyperbolu"
+              ],
+              "answer": 1,
+              "explanation": "Protože x=t, dosazením získáme y=x²."
+            },
+            {
+              "prompt": "U x=1+t, y=2−t jaký je bod pro t=0?",
+              "options": [
+                "(0,0)",
+                "(1,2)",
+                "(2,1)",
+                "(−1,2)"
+              ],
+              "answer": 1,
+              "explanation": "Pro t=0 vyjde x=1 a y=2."
+            }
+          ]
         },
         {
           "title": "Asymptoty a chování funkcí",
@@ -3295,8 +4730,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita popisuje, k jaké hodnotě se funkce blíží, když se x přibližuje k danému bodu. Nevyžaduje, aby funkce měla v bodě tuto hodnotu. Spojitost v bodě znamená, že limita existuje a rovná se hodnotě funkce. Jednostranné limity zkoumají přiblížení zleva a zprava; rozdílné jednostranné limity znamenají, že oboustranná limita neexistuje.",
-          "examples": "Pro f(x)=x² platí lim(x→3)f(x)=9, protože polynom je spojitý a lze dosadit. Funkce f(x)=1/x má při x→0⁺ hodnoty rostoucí bez omezení, zatímco zleva klesá bez omezení; oboustranná konečná limita tedy neexistuje."
+          "theory": "Svislá asymptota x=a může nastat, když se f(x) při přibližování k a neomezeně zvětšuje nebo zmenšuje. Vodorovná asymptota y=L odpovídá limitě f(x)→L pro x→±∞. Šikmá asymptota má tvar y=mx+b. Asymptota nemusí být grafem nikdy protnuta; může ji však i protnout.",
+          "examples": "f(x)=1/x má svislou asymptotu x=0 a vodorovnou asymptotu y=0.",
+          "questions": [
+            {
+              "prompt": "Jaké asymptoty má f(x)=1/(x−2)?",
+              "options": [
+                "x=0 a y=2",
+                "x=2 a y=0",
+                "x=−2 a y=1",
+                "x=2 a y=2"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel je nulový pro x=2 (svislá asymptota) a limita v ±∞ je 0 (vodorovná)."
+            },
+            {
+              "prompt": "Jaká je vodorovná asymptota f(x)=3+1/x?",
+              "options": [
+                "y=0",
+                "y=1",
+                "y=3",
+                "x=3"
+              ],
+              "answer": 2,
+              "explanation": "Pro x→±∞ člen 1/x→0, proto f(x)→3."
+            },
+            {
+              "prompt": "Může graf funkce protnout vodorovnou asymptotu?",
+              "options": [
+                "Nikdy",
+                "Ano, může",
+                "Pouze v počátku",
+                "Jen pokud je asymptota svislá"
+              ],
+              "answer": 1,
+              "explanation": "Asymptota popisuje limitní chování; průsečík v konečné hodnotě není zakázán."
+            }
+          ]
         }
       ]
     },
@@ -3310,8 +4780,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Limita posloupnosti aₙ=L znamená, že se členy od určitého indexu libovolně přibližují k L. Například 1/n→0. Posloupnost může také divergovat, například (−1)ⁿ osciluje. Pro podíly polynomů v n se často porovnávají nejvyšší mocniny.",
+          "examples": "lim(n→∞)(3n+1)/(n+2)=3, protože po vydělení n dostaneme (3+1/n)/(1+2/n)→3.",
+          "questions": [
+            {
+              "prompt": "Jaká je limita posloupnosti aₙ=1/n pro n→∞?",
+              "options": [
+                "−1",
+                "0",
+                "1",
+                "∞"
+              ],
+              "answer": 1,
+              "explanation": "S rostoucím n se 1/n blíží nule."
+            },
+            {
+              "prompt": "Jaká je limita (2n+1)/(n+4) pro n→∞?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 2,
+              "explanation": "Po vydělení n dostaneme (2+1/n)/(1+4/n)→2."
+            },
+            {
+              "prompt": "Má posloupnost (−1)ⁿ limitu?",
+              "options": [
+                "Ano, 1",
+                "Ano, 0",
+                "Ano, −1",
+                "Ne, osciluje"
+              ],
+              "answer": 3,
+              "explanation": "Členy střídají hodnoty 1 a −1 a nepřibližují se k jediné hodnotě."
+            }
+          ]
         },
         {
           "title": "Limita funkce",
@@ -3319,8 +4824,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita popisuje, k jaké hodnotě se funkce blíží, když se x přibližuje k danému bodu. Nevyžaduje, aby funkce měla v bodě tuto hodnotu. Spojitost v bodě znamená, že limita existuje a rovná se hodnotě funkce. Jednostranné limity zkoumají přiblížení zleva a zprava; rozdílné jednostranné limity znamenají, že oboustranná limita neexistuje.",
-          "examples": "Pro f(x)=x² platí lim(x→3)f(x)=9, protože polynom je spojitý a lze dosadit. Funkce f(x)=1/x má při x→0⁺ hodnoty rostoucí bez omezení, zatímco zleva klesá bez omezení; oboustranná konečná limita tedy neexistuje."
+          "theory": "Limita f(x) pro x→a popisuje hodnotu, ke které se f(x) blíží, když se x blíží k a, nezávisle na případné hodnotě f(a). Limity lze počítat algebraickými pravidly; při neurčitém tvaru 0/0 je třeba výraz upravit, rozložit nebo použít jiné metody.",
+          "examples": "lim(x→2)(x²−4)/(x−2)=lim(x→2)(x+2)=4 pro x≠2.",
+          "questions": [
+            {
+              "prompt": "Vypočti lim(x→3)(2x+1).",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "Polynom je spojitý, dosadíme x=3: 2·3+1=7."
+            },
+            {
+              "prompt": "Vypočti lim(x→2)(x²−4)/(x−2).",
+              "options": [
+                "0",
+                "2",
+                "4",
+                "neexistuje"
+              ],
+              "answer": 2,
+              "explanation": "Rozložíme x²−4=(x−2)(x+2), zkrátíme a dosadíme 2+2=4."
+            },
+            {
+              "prompt": "Co znamená limita f(x) pro x→a?",
+              "options": [
+                "Vždy přesně f(a)",
+                "Hodnotu, ke které se f(x) blíží",
+                "Největší hodnotu funkce",
+                "Definiční obor"
+              ],
+              "answer": 1,
+              "explanation": "Limita popisuje chování funkce v okolí bodu, ne nutně její hodnotu v bodě."
+            }
+          ]
         },
         {
           "title": "Jednostranné limity",
@@ -3328,8 +4868,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Jednostranné limity“ patří do oblasti Limity a nekonečné řady. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Jednostranné limity“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Levá limita x→a− sleduje hodnoty zleva, pravá limita x→a+ zprava. Oboustranná limita existuje právě tehdy, když obě jednostranné limity existují a jsou stejné. U skokových funkcí nebo svislých asymptot se mohou lišit.",
+          "examples": "Pro f(x)=1/x v bodě 0 platí limita zleva −∞ a zprava +∞, oboustranná limita jako konečné číslo neexistuje.",
+          "questions": [
+            {
+              "prompt": "Funkce má v bodě a levou limitu 2 a pravou limitu 5. Existuje oboustranná limita?",
+              "options": [
+                "Ano, je 2",
+                "Ano, je 3,5",
+                "Ano, je 5",
+                "Ne"
+              ],
+              "answer": 3,
+              "explanation": "Jednostranné limity jsou různé, proto oboustranná limita neexistuje."
+            },
+            {
+              "prompt": "Jaká je limita zleva lim(x→0−) 1/x?",
+              "options": [
+                "+∞",
+                "−∞",
+                "0",
+                "1"
+              ],
+              "answer": 1,
+              "explanation": "Pro záporná x blízká nule je 1/x záporné a jeho velikost roste bez omezení."
+            },
+            {
+              "prompt": "Kdy existuje oboustranná limita?",
+              "options": [
+                "Když existuje jen levá",
+                "Když se levá a pravá limita rovnají",
+                "Když f(a)=0",
+                "Když je funkce rostoucí"
+              ],
+              "answer": 1,
+              "explanation": "Nutné a postačující je, aby obě jednostranné limity existovaly a byly stejné."
+            }
+          ]
         },
         {
           "title": "Spojitost funkce",
@@ -3337,8 +4912,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita popisuje, k jaké hodnotě se funkce blíží, když se x přibližuje k danému bodu. Nevyžaduje, aby funkce měla v bodě tuto hodnotu. Spojitost v bodě znamená, že limita existuje a rovná se hodnotě funkce. Jednostranné limity zkoumají přiblížení zleva a zprava; rozdílné jednostranné limity znamenají, že oboustranná limita neexistuje.",
-          "examples": "Pro f(x)=x² platí lim(x→3)f(x)=9, protože polynom je spojitý a lze dosadit. Funkce f(x)=1/x má při x→0⁺ hodnoty rostoucí bez omezení, zatímco zleva klesá bez omezení; oboustranná konečná limita tedy neexistuje."
+          "theory": "Funkce je spojitá v bodě a, pokud je definována v a, limita lim(x→a)f(x) existuje a rovná se f(a). Polynom je spojitý na ℝ; racionální funkce je spojitá všude, kde má nenulový jmenovatel. Spojitost na intervalu znamená spojitost v každém jeho bodě (s jednostrannými limity na krajích).",
+          "examples": "Funkce f(x)=x² je spojitá v x=2, protože limita i funkční hodnota jsou 4.",
+          "questions": [
+            {
+              "prompt": "Je polynom f(x)=x³−2x spojitý na ℝ?",
+              "options": [
+                "Ano",
+                "Ne, jen pro x>0",
+                "Ne, v nule není definován",
+                "Pouze pro celá x"
+              ],
+              "answer": 0,
+              "explanation": "Každý polynom je spojitý na celé reálné ose."
+            },
+            {
+              "prompt": "Je f(x)=1/(x−1) spojitá v x=1?",
+              "options": [
+                "Ano",
+                "Ne, není tam definována",
+                "Ano, hodnota je 1",
+                "Ano, limita je 0"
+              ],
+              "answer": 1,
+              "explanation": "V x=1 je jmenovatel nulový, funkce tam není definována."
+            },
+            {
+              "prompt": "Která podmínka je součástí spojitosti v bodě a?",
+              "options": [
+                "f(a) musí být rovno 0",
+                "Limita musí být rovna f(a)",
+                "Derivace musí být 0",
+                "Funkce musí být sudá"
+              ],
+              "answer": 1,
+              "explanation": "Spojitost vyžaduje existenci limity a její rovnost s funkční hodnotou."
+            }
+          ]
         },
         {
           "title": "Nevlastní limity a asymptoty",
@@ -3346,8 +4956,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita popisuje, k jaké hodnotě se funkce blíží, když se x přibližuje k danému bodu. Nevyžaduje, aby funkce měla v bodě tuto hodnotu. Spojitost v bodě znamená, že limita existuje a rovná se hodnotě funkce. Jednostranné limity zkoumají přiblížení zleva a zprava; rozdílné jednostranné limity znamenají, že oboustranná limita neexistuje.",
-          "examples": "Pro f(x)=x² platí lim(x→3)f(x)=9, protože polynom je spojitý a lze dosadit. Funkce f(x)=1/x má při x→0⁺ hodnoty rostoucí bez omezení, zatímco zleva klesá bez omezení; oboustranná konečná limita tedy neexistuje."
+          "theory": "Nevlastní limita může být +∞ nebo −∞ a popisuje neomezený růst či pokles funkce. Pokud lim(x→a)f(x)=±∞, často je x=a svislou asymptotou. Limity v ±∞ popisují chování pro velké absolutní hodnoty x a mohou určit vodorovné či šikmé asymptoty.",
+          "examples": "lim(x→0+)1/x=+∞ a lim(x→0−)1/x=−∞; přímka x=0 je svislou asymptotou.",
+          "questions": [
+            {
+              "prompt": "Jaká je limita lim(x→∞) 5/x?",
+              "options": [
+                "0",
+                "1",
+                "5",
+                "∞"
+              ],
+              "answer": 0,
+              "explanation": "Jmenovatel roste bez omezení, podíl se blíží nule."
+            },
+            {
+              "prompt": "Co je svislou asymptotou funkce f(x)=1/(x+4)?",
+              "options": [
+                "x=4",
+                "x=−4",
+                "y=0",
+                "y=−4"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel se rovná nule pro x=−4."
+            },
+            {
+              "prompt": "Jaká je limita lim(x→∞)(3x²+1)/x²?",
+              "options": [
+                "0",
+                "1",
+                "3",
+                "∞"
+              ],
+              "answer": 2,
+              "explanation": "Vydělíme x²: 3+1/x²→3."
+            }
+          ]
         },
         {
           "title": "Nekonečné řady – úvod",
@@ -3355,8 +5000,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Posloupnost je uspořádaná řada členů a₁,a₂,… . Aritmetická posloupnost má stálý rozdíl d: aₙ=a₁+(n−1)d. Geometrická posloupnost má stálý poměr q: aₙ=a₁qⁿ⁻¹. Součet konečné řady lze vypočítat vzorcem; matematická indukce dokazuje tvrzení nejprve pro první případ a poté přechodem z n na n+1.",
-          "examples": "Aritmetická posloupnost 3, 7, 11,… má a₁=3 a d=4. Desátý člen je a₁₀=3+9·4=39. U geometrické posloupnosti 2, 6, 18,… je q=3 a a₅=2·3⁴=162."
+          "theory": "Nekonečná řada je součet členů posloupnosti; její součet se definuje jako limita částečných součtů. Řada může konvergovat nebo divergovat. Nutnou podmínkou konvergence je, aby její členy směřovaly k nule, tato podmínka však sama nestačí. Geometrická řada konverguje pro |q|<1.",
+          "examples": "Harmonická řada 1+1/2+1/3+… diverguje, přestože její členy směřují k nule.",
+          "questions": [
+            {
+              "prompt": "Jaká je nutná podmínka konvergence řady Σaₙ?",
+              "options": [
+                "aₙ→0",
+                "aₙ→1",
+                "aₙ>0",
+                "aₙ je konstantní"
+              ],
+              "answer": 0,
+              "explanation": "Pokud řada konverguje, její členy musí směřovat k nule."
+            },
+            {
+              "prompt": "Konverguje geometrická řada s q=−1/2?",
+              "options": [
+                "Ano",
+                "Ne",
+                "Jen pokud a₁=0",
+                "Jen pro sudý počet členů"
+              ],
+              "answer": 0,
+              "explanation": "|q|=1/2<1, proto geometrická řada konverguje."
+            },
+            {
+              "prompt": "Co platí o harmonické řadě 1+1/2+1/3+…?",
+              "options": [
+                "Konverguje k 1",
+                "Konverguje k 2",
+                "Diverguje",
+                "Je geometrická"
+              ],
+              "answer": 2,
+              "explanation": "Harmonická řada diverguje, ačkoli její obecný člen jde k nule."
+            }
+          ]
         }
       ]
     },
@@ -3370,8 +5050,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Derivace f′(x) vyjadřuje okamžitou rychlost změny funkce a geometricky směrnici tečny ke grafu. Základní pravidla: (xⁿ)′=nxⁿ⁻¹, (c)′=0, (f+g)′=f′+g′ a (fg)′=f′g+fg′. Derivace pomáhá určit intervaly růstu a poklesu a hledat lokální extrémy; kandidáty jsou body, kde f′=0 nebo derivace neexistuje.",
-          "examples": "Pro f(x)=x²−4x platí f′(x)=2x−4. V bodě x=3 je směrnice tečny f′(3)=2. Stacionární bod: 2x−4=0, tedy x=2; protože parabola míří nahoru, jde o minimum."
+          "theory": "Derivace f′(a) je limita podílu změny [f(a+h)−f(a)]/h pro h→0, pokud existuje. Geometricky je směrnicí tečny ke grafu v bodě a. V kinematice je derivace polohy podle času okamžitá rychlost a derivace rychlosti zrychlení.",
+          "examples": "Pro s(t)=t² je v(t)=s′(t)=2t; v čase t=3 je okamžitá rychlost 6 (v jednotkách odpovídajících s a t).",
+          "questions": [
+            {
+              "prompt": "Jaká je derivace f(x)=x² v bodě x=3?",
+              "options": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ],
+              "answer": 1,
+              "explanation": "f′(x)=2x, proto f′(3)=6."
+            },
+            {
+              "prompt": "Co geometricky vyjadřuje derivace v bodě?",
+              "options": [
+                "Obsah pod grafem",
+                "Směrnici tečny",
+                "Průsečík s osou y",
+                "Délku definičního oboru"
+              ],
+              "answer": 1,
+              "explanation": "Derivace je směrnice tečny ke grafu v daném bodě."
+            },
+            {
+              "prompt": "Je-li poloha s(t)=5t, jaká je rychlost?",
+              "options": [
+                "0",
+                "5",
+                "5t",
+                "10t"
+              ],
+              "answer": 1,
+              "explanation": "Derivace polohy je s′(t)=5, tedy konstantní rychlost 5."
+            }
+          ]
         },
         {
           "title": "Derivace základních funkcí",
@@ -3379,8 +5094,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Derivace f′(x) vyjadřuje okamžitou rychlost změny funkce a geometricky směrnici tečny ke grafu. Základní pravidla: (xⁿ)′=nxⁿ⁻¹, (c)′=0, (f+g)′=f′+g′ a (fg)′=f′g+fg′. Derivace pomáhá určit intervaly růstu a poklesu a hledat lokální extrémy; kandidáty jsou body, kde f′=0 nebo derivace neexistuje.",
-          "examples": "Pro f(x)=x²−4x platí f′(x)=2x−4. V bodě x=3 je směrnice tečny f′(3)=2. Stacionární bod: 2x−4=0, tedy x=2; protože parabola míří nahoru, jde o minimum."
+          "theory": "Základní vzorce: (c)′=0, (xⁿ)′=nxⁿ⁻¹, (eˣ)′=eˣ, (aˣ)′=aˣ ln a, (ln x)′=1/x pro x>0, (sin x)′=cos x, (cos x)′=−sin x. Derivace se počítá na definičním oboru funkce.",
+          "examples": "f(x)=3x⁴−2x+7 má derivaci f′(x)=12x³−2.",
+          "questions": [
+            {
+              "prompt": "Jaká je derivace f(x)=x⁵?",
+              "options": [
+                "x⁴",
+                "5x⁴",
+                "5x",
+                "x⁶/6"
+              ],
+              "answer": 1,
+              "explanation": "Použijeme mocninné pravidlo: (x⁵)′=5x⁴."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=cos x?",
+              "options": [
+                "sin x",
+                "−sin x",
+                "cos x",
+                "−cos x"
+              ],
+              "answer": 1,
+              "explanation": "Derivace kosinu je −sin x."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=ln x pro x>0?",
+              "options": [
+                "ln x",
+                "x",
+                "1/x",
+                "eˣ"
+              ],
+              "answer": 2,
+              "explanation": "Základní vzorec je (ln x)′=1/x."
+            }
+          ]
         },
         {
           "title": "Pravidla derivování",
@@ -3388,8 +5138,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Derivace f′(x) vyjadřuje okamžitou rychlost změny funkce a geometricky směrnici tečny ke grafu. Základní pravidla: (xⁿ)′=nxⁿ⁻¹, (c)′=0, (f+g)′=f′+g′ a (fg)′=f′g+fg′. Derivace pomáhá určit intervaly růstu a poklesu a hledat lokální extrémy; kandidáty jsou body, kde f′=0 nebo derivace neexistuje.",
-          "examples": "Pro f(x)=x²−4x platí f′(x)=2x−4. V bodě x=3 je směrnice tečny f′(3)=2. Stacionární bod: 2x−4=0, tedy x=2; protože parabola míří nahoru, jde o minimum."
+          "theory": "Derivace součtu je součet derivací; konstantní násobek lze vytknout. Součin: (fg)′=f′g+fg′. Podíl: (f/g)′=(f′g−fg′)/g² pro g≠0. Tato pravidla umožňují derivovat složené algebraické výrazy.",
+          "examples": "f(x)=x² sin x: f′(x)=2x sin x+x² cos x.",
+          "questions": [
+            {
+              "prompt": "Derivuj f(x)=3x²+4x.",
+              "options": [
+                "6x+4",
+                "3x+4",
+                "6x²+4",
+                "x²+4"
+              ],
+              "answer": 0,
+              "explanation": "Derivace součtu je součet: 3·2x+4=6x+4."
+            },
+            {
+              "prompt": "Derivuj f(x)=x·eˣ.",
+              "options": [
+                "eˣ",
+                "xeˣ",
+                "eˣ+xeˣ",
+                "xeˣ−eˣ"
+              ],
+              "answer": 2,
+              "explanation": "Pravidlo součinu: 1·eˣ+x·eˣ=eˣ+xeˣ."
+            },
+            {
+              "prompt": "Jaký vzorec platí pro derivaci součinu fg?",
+              "options": [
+                "f′g′",
+                "f′g+fg′",
+                "f′g−fg′",
+                "(f+g)′=fg"
+              ],
+              "answer": 1,
+              "explanation": "Pravidlo součinu je (fg)′=f′g+fg′."
+            }
+          ]
         },
         {
           "title": "Derivace složené funkce",
@@ -3397,8 +5182,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Derivace f′(x) vyjadřuje okamžitou rychlost změny funkce a geometricky směrnici tečny ke grafu. Základní pravidla: (xⁿ)′=nxⁿ⁻¹, (c)′=0, (f+g)′=f′+g′ a (fg)′=f′g+fg′. Derivace pomáhá určit intervaly růstu a poklesu a hledat lokální extrémy; kandidáty jsou body, kde f′=0 nebo derivace neexistuje.",
-          "examples": "Pro f(x)=x²−4x platí f′(x)=2x−4. V bodě x=3 je směrnice tečny f′(3)=2. Stacionární bod: 2x−4=0, tedy x=2; protože parabola míří nahoru, jde o minimum."
+          "theory": "Řetězové pravidlo: (f(g(x)))′=f′(g(x))·g′(x). Nejprve derivujeme vnější funkci a ponecháme vnitřní výraz, potom násobíme derivací vnitřní funkce. U mocnin, exponenciál, logaritmů a goniometrických funkcí je třeba hlídat definiční obor.",
+          "examples": "f(x)=(3x+1)⁴: f′(x)=4(3x+1)³·3=12(3x+1)³.",
+          "questions": [
+            {
+              "prompt": "Derivuj f(x)=(2x+1)³.",
+              "options": [
+                "3(2x+1)²",
+                "6(2x+1)²",
+                "3(2x+1)³",
+                "6(2x+1)³"
+              ],
+              "answer": 1,
+              "explanation": "Řetězové pravidlo: 3(2x+1)²·2=6(2x+1)²."
+            },
+            {
+              "prompt": "Derivuj f(x)=sin(5x).",
+              "options": [
+                "cos(5x)",
+                "5cos(5x)",
+                "−5sin(5x)",
+                "5sin(5x)"
+              ],
+              "answer": 1,
+              "explanation": "Derivace sin(5x) je cos(5x)·5."
+            },
+            {
+              "prompt": "Derivuj f(x)=e^(x²).",
+              "options": [
+                "e^(x²)",
+                "2xe^(x²)",
+                "xe^(x²)",
+                "2e^x"
+              ],
+              "answer": 1,
+              "explanation": "Vnější derivace je e^(x²), násobíme derivací x², tedy 2x."
+            }
+          ]
         },
         {
           "title": "Monotónnost a extrémy",
@@ -3406,8 +5226,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Monotónnost a extrémy“ patří do oblasti Diferenciální počet – derivace. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Monotónnost a extrémy“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Je-li f′(x)>0 na intervalu, funkce tam roste; je-li f′(x)<0, klesá. Vnitřní lokální extrém může nastat v kritickém bodě, kde f′=0 nebo derivace neexistuje. Změna znaménka derivace z + na − značí lokální maximum, z − na + minimum.",
+          "examples": "f(x)=x² má f′=2x. Pro x<0 derivace záporná, pro x>0 kladná, proto má funkce minimum v x=0.",
+          "questions": [
+            {
+              "prompt": "Kde má f(x)=x² lokální minimum?",
+              "options": [
+                "x=−1",
+                "x=0",
+                "x=1",
+                "Nemá minimum"
+              ],
+              "answer": 1,
+              "explanation": "f′=2x mění znaménko z − na + v nule, kde je minimum."
+            },
+            {
+              "prompt": "Co lze vyvodit z f′(x)<0 na celém intervalu?",
+              "options": [
+                "Funkce roste",
+                "Funkce klesá",
+                "Funkce je konstantní",
+                "Funkce má maximum v každém bodě"
+              ],
+              "answer": 1,
+              "explanation": "Záporná derivace znamená klesající funkci."
+            },
+            {
+              "prompt": "Derivace mění znaménko z kladného na záporné. Jaký extrém nastává?",
+              "options": [
+                "Lokální minimum",
+                "Lokální maximum",
+                "Nutně inflexní bod",
+                "Žádný"
+              ],
+              "answer": 1,
+              "explanation": "Funkce nejprve roste a poté klesá, proto jde o lokální maximum."
+            }
+          ]
         },
         {
           "title": "Průběh funkce a optimalizace",
@@ -3415,8 +5270,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Průběh funkce a optimalizace“ patří do oblasti Diferenciální počet – derivace. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Průběh funkce a optimalizace“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Při vyšetřování průběhu funkce určujeme definiční obor, průsečíky s osami, limity a asymptoty, derivaci, intervaly monotónnosti a extrémy; podle druhé derivace lze zkoumat zakřivení a inflexní body. Optimalizační úloha převádí slovní podmínky na funkci jedné proměnné a hledá její největší či nejmenší hodnotu v přípustném oboru.",
+          "examples": "Obdélník s obvodem 20 má strany x a 10−x. Obsah A(x)=x(10−x) má maximum v x=5, tedy jde o čtverec 5×5.",
+          "questions": [
+            {
+              "prompt": "Obdélník má obvod 24. Které rozměry dávají největší obsah?",
+              "options": [
+                "3×9",
+                "4×8",
+                "5×7",
+                "6×6"
+              ],
+              "answer": 3,
+              "explanation": "Při pevném obvodu má největší obsah čtverec; strana je 24/4=6."
+            },
+            {
+              "prompt": "Funkce A(x)=x(10−x) má derivaci:",
+              "options": [
+                "10−2x",
+                "10+2x",
+                "x−10",
+                "2x−10"
+              ],
+              "answer": 0,
+              "explanation": "Roznásobíme A=10x−x², tedy A′=10−2x."
+            },
+            {
+              "prompt": "Který bod je kandidátem na vnitřní extrém diferencovatelné funkce?",
+              "options": [
+                "Bod, kde f′(x)=0",
+                "Každý bod definičního oboru",
+                "Pouze x=0",
+                "Bod, kde f(x)=0"
+              ],
+              "answer": 0,
+              "explanation": "Vnitřní lokální extrém může nastat v kritickém bodě, zejména kde f′=0."
+            }
+          ]
         }
       ]
     },
@@ -3430,8 +5320,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Primitivní funkce F k funkci f splňuje F′=f. Neurčitý integrál ∫f(x)dx je množina primitivních funkcí a zapisuje se s konstantou +C. Určitý integrál ∫ₐᵇf(x)dx vyjadřuje orientovaný obsah mezi grafem a osou x. Pokud je F primitivní funkce, Newtonova–Leibnizova formule dává ∫ₐᵇf(x)dx=F(b)−F(a).",
-          "examples": "∫2x dx=x²+C, protože derivace x² je 2x. Určitý integrál ∫₀²2x dx=[x²]₀²=4−0=4. Graf 2x leží na intervalu nad osou x, takže výsledek odpovídá běžnému obsahu plochy."
+          "theory": "Funkce F je primitivní funkcí k f na intervalu, pokud F′(x)=f(x). Dvě primitivní funkce se liší o konstantu. Hledání primitivní funkce je opačný proces k derivování; kontrolou je zderivovat nalezený výsledek.",
+          "examples": "K f(x)=3x² je primitivní funkce F(x)=x³+C, protože (x³+C)′=3x².",
+          "questions": [
+            {
+              "prompt": "Která funkce je primitivní k f(x)=2x?",
+              "options": [
+                "x²+C",
+                "2x²+C",
+                "x+C",
+                "2+C"
+              ],
+              "answer": 0,
+              "explanation": "Derivace x²+C je 2x."
+            },
+            {
+              "prompt": "Proč se k primitivní funkci přičítá konstanta C?",
+              "options": [
+                "Protože derivace konstanty je nula",
+                "Aby byl výsledek kladný",
+                "Kvůli definičnímu oboru",
+                "Protože integrál musí být 0"
+              ],
+              "answer": 0,
+              "explanation": "Všechny konstanty mají derivaci nula, proto primitivních funkcí je nekonečně mnoho."
+            },
+            {
+              "prompt": "Je F(x)=cos x primitivní funkcí k f(x)=−sin x?",
+              "options": [
+                "Ano",
+                "Ne, derivace je sin x",
+                "Ne, derivace je −cos x",
+                "Jen pro x>0"
+              ],
+              "answer": 0,
+              "explanation": "F′(x)=−sin x, což se rovná zadané funkci."
+            }
+          ]
         },
         {
           "title": "Neurčitý integrál",
@@ -3439,8 +5364,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Primitivní funkce F k funkci f splňuje F′=f. Neurčitý integrál ∫f(x)dx je množina primitivních funkcí a zapisuje se s konstantou +C. Určitý integrál ∫ₐᵇf(x)dx vyjadřuje orientovaný obsah mezi grafem a osou x. Pokud je F primitivní funkce, Newtonova–Leibnizova formule dává ∫ₐᵇf(x)dx=F(b)−F(a).",
-          "examples": "∫2x dx=x²+C, protože derivace x² je 2x. Určitý integrál ∫₀²2x dx=[x²]₀²=4−0=4. Graf 2x leží na intervalu nad osou x, takže výsledek odpovídá běžnému obsahu plochy."
+          "theory": "Neurčitý integrál ∫f(x)dx je množina všech primitivních funkcí: F(x)+C. Základní vzorce zahrnují ∫xⁿdx=xⁿ⁺¹/(n+1)+C pro n≠−1, ∫1/x dx=ln|x|+C, ∫eˣdx=eˣ+C a ∫cos x dx=sin x+C.",
+          "examples": "∫(6x²−4)dx=2x³−4x+C.",
+          "questions": [
+            {
+              "prompt": "Vypočti ∫4x³ dx.",
+              "options": [
+                "x⁴+C",
+                "4x⁴+C",
+                "12x²+C",
+                "x³+C"
+              ],
+              "answer": 0,
+              "explanation": "∫4x³dx=4·x⁴/4=x⁴+C."
+            },
+            {
+              "prompt": "Vypočti ∫cos x dx.",
+              "options": [
+                "−sin x+C",
+                "sin x+C",
+                "cos x+C",
+                "−cos x+C"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkcí ke cos x je sin x."
+            },
+            {
+              "prompt": "Vypočti ∫(2x+3) dx.",
+              "options": [
+                "x²+3x+C",
+                "2x²+3+C",
+                "x²+3+C",
+                "2x+3x+C"
+              ],
+              "answer": 0,
+              "explanation": "Integrujeme po částech: ∫2x dx=x² a ∫3 dx=3x."
+            }
+          ]
         },
         {
           "title": "Určitý integrál",
@@ -3448,8 +5408,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Primitivní funkce F k funkci f splňuje F′=f. Neurčitý integrál ∫f(x)dx je množina primitivních funkcí a zapisuje se s konstantou +C. Určitý integrál ∫ₐᵇf(x)dx vyjadřuje orientovaný obsah mezi grafem a osou x. Pokud je F primitivní funkce, Newtonova–Leibnizova formule dává ∫ₐᵇf(x)dx=F(b)−F(a).",
-          "examples": "∫2x dx=x²+C, protože derivace x² je 2x. Určitý integrál ∫₀²2x dx=[x²]₀²=4−0=4. Graf 2x leží na intervalu nad osou x, takže výsledek odpovídá běžnému obsahu plochy."
+          "theory": "Určitý integrál ∫ₐᵇ f(x)dx je limitou součtů a představuje orientovaný obsah mezi grafem a osou x. Je-li f nezáporná, odpovídá běžnému obsahu oblasti. Při záporných hodnotách se příspěvky započítávají se znaménkem.",
+          "examples": "∫₀² x dx=[x²/2]₀²=2.",
+          "questions": [
+            {
+              "prompt": "Vypočti ∫₀¹ 2x dx.",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkce je x²; x²|₀¹=1."
+            },
+            {
+              "prompt": "Jaký je ∫₀² 3 dx?",
+              "options": [
+                "3",
+                "5",
+                "6",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "Integrál konstanty je obsah obdélníku: 3·(2−0)=6."
+            },
+            {
+              "prompt": "Je určitý integrál orientovaným obsahem?",
+              "options": [
+                "Ano",
+                "Ne, vždy je kladný obsah",
+                "Jen pro polynomy",
+                "Jen pokud a=0"
+              ],
+              "answer": 0,
+              "explanation": "Určitý integrál započítává plochy pod osou x záporně."
+            }
+          ]
         },
         {
           "title": "Newtonova–Leibnizova formule",
@@ -3457,8 +5452,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Newtonova–Leibnizova formule“ patří do oblasti Integrální počet. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Newtonova–Leibnizova formule“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Je-li F primitivní funkcí k f na ⟨a,b⟩, pak ∫ₐᵇf(x)dx=F(b)−F(a). Nejprve nalezneme primitivní funkci a poté dosadíme horní a dolní mez v tomto pořadí. Integrační konstanta se odečtením vyruší.",
+          "examples": "∫₁³2x dx=[x²]₁³=9−1=8.",
+          "questions": [
+            {
+              "prompt": "Vypočti ∫₁² 2x dx.",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkce je x²; dosadíme 2²−1²=4−1=3."
+            },
+            {
+              "prompt": "Jaký je správný postup podle Newtonovy–Leibnizovy formule?",
+              "options": [
+                "F(a)−F(b)",
+                "F(b)−F(a)",
+                "f(b)−f(a)",
+                "F(a)+F(b)"
+              ],
+              "answer": 1,
+              "explanation": "Určitý integrál je hodnota primitivní funkce v horní mezi minus v dolní mezi."
+            },
+            {
+              "prompt": "Vypočti ∫₀³ 4 dx.",
+              "options": [
+                "4",
+                "7",
+                "12",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "Primitivní funkce je 4x; 4·3−4·0=12."
+            }
+          ]
         },
         {
           "title": "Obsah plochy pod grafem",
@@ -3466,8 +5496,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Obsah plochy pod grafem“ patří do oblasti Integrální počet. Při studiu si nejprve ujasni definice a význam jednotlivých veličin, potom vztahy mezi nimi a nakonec podmínky, za kterých lze použít příslušné pravidlo. V matematice je důležité rozlišovat zadání, zvolený postup a kontrolu výsledku. Zapisuj mezikroky a vždy ověř, zda výsledek splňuje původní podmínky.",
-          "examples": "Ukázkový postup k tématu „Obsah plochy pod grafem“: 1) vypiš známé údaje a označ neznámou, 2) vyber definici nebo vztah, který propojuje známé s neznámým, 3) dosaď hodnoty a uprav výraz, 4) dosaď výsledek zpět do zadání. U každého výpočtu zkontroluj znaménka, definiční podmínky a případně jednotky. Tím odhalíš většinu běžných chyb."
+          "theory": "Je-li f(x)≥0 na ⟨a,b⟩, obsah plochy pod grafem je ∫ₐᵇf(x)dx. Pokud funkce mění znaménko, geometrický obsah se počítá integrálem z |f(x)|, případně rozdělením intervalu v průsečících s osou x. Je třeba odlišit orientovaný integrál od nezáporného obsahu.",
+          "examples": "Graf y=x na intervalu ⟨0,2⟩ tvoří trojúhelník s obsahem 1/2·2·2=2; stejně ∫₀²x dx=2.",
+          "questions": [
+            {
+              "prompt": "Jaký je obsah pod grafem y=2 na intervalu ⟨0,3⟩?",
+              "options": [
+                "2",
+                "3",
+                "5",
+                "6"
+              ],
+              "answer": 3,
+              "explanation": "Jde o obdélník o výšce 2 a šířce 3, obsah je 6."
+            },
+            {
+              "prompt": "Proč může být ∫ₐᵇ f(x)dx záporný?",
+              "options": [
+                "Protože integrál neexistuje",
+                "Protože část grafu leží pod osou x",
+                "Protože interval je uzavřený",
+                "Protože f je spojitá"
+              ],
+              "answer": 1,
+              "explanation": "Plochy pod osou x přispívají do orientovaného integrálu záporně."
+            },
+            {
+              "prompt": "Jak spočítáme geometrický obsah, když f mění znaménko?",
+              "options": [
+                "Vždy jen ∫f",
+                "Integrujeme |f| nebo rozdělíme interval",
+                "Vynásobíme f(b)−f(a)",
+                "Použijeme derivaci"
+              ],
+              "answer": 1,
+              "explanation": "Geometrický obsah je nezáporný, proto je nutné záporné části obrátit na kladné."
+            }
+          ]
         },
         {
           "title": "Aplikace integrálu",
@@ -3475,8 +5540,43 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Primitivní funkce F k funkci f splňuje F′=f. Neurčitý integrál ∫f(x)dx je množina primitivních funkcí a zapisuje se s konstantou +C. Určitý integrál ∫ₐᵇf(x)dx vyjadřuje orientovaný obsah mezi grafem a osou x. Pokud je F primitivní funkce, Newtonova–Leibnizova formule dává ∫ₐᵇf(x)dx=F(b)−F(a).",
-          "examples": "∫2x dx=x²+C, protože derivace x² je 2x. Určitý integrál ∫₀²2x dx=[x²]₀²=4−0=4. Graf 2x leží na intervalu nad osou x, takže výsledek odpovídá běžnému obsahu plochy."
+          "theory": "Určitý integrál se používá pro výpočet obsahu, objemu, dráhy z rychlosti a práce proměnné síly. Při rotaci oblasti kolem osy x lze objem metodou disků vyjádřit V=π∫ₐᵇ[f(x)]²dx. Je nutné správně určit integrační meze, funkci i jednotky výsledku.",
+          "examples": "Těleso s konstantním průřezem o ploše 4 cm² a délkou 5 cm má objem V=∫₀⁵4 dx=20 cm³.",
+          "questions": [
+            {
+              "prompt": "Rychlost tělesa je v(t)=3 m/s po dobu 4 s. Jakou dráhu urazí?",
+              "options": [
+                "7 m",
+                "12 m",
+                "16 m",
+                "24 m"
+              ],
+              "answer": 1,
+              "explanation": "Dráha je integrál rychlosti: ∫₀⁴3 dt=12 m."
+            },
+            {
+              "prompt": "Jaký vzorec odpovídá objemu tělesa vzniklého rotací y=f(x) kolem osy x?",
+              "options": [
+                "2π∫f(x)dx",
+                "π∫[f(x)]²dx",
+                "∫f′(x)dx",
+                "π∫x f(x)dx"
+              ],
+              "answer": 1,
+              "explanation": "Metoda disků má průřez π[f(x)]², který integrujeme podle x."
+            },
+            {
+              "prompt": "Síla F(x)=2x N působí ve směru pohybu od x=0 do x=3 m. Jaká je práce?",
+              "options": [
+                "3 J",
+                "6 J",
+                "9 J",
+                "18 J"
+              ],
+              "answer": 2,
+              "explanation": "W=∫₀³2x dx=[x²]₀³=9 J."
+            }
+          ]
         }
       ]
     }
