@@ -62,3 +62,10 @@ Aktualizace: chemie CH1–CH10 (60 podtémat, 180 otázek, výklady a ukázkové
 
 
 Aktualizace: Chemie CH11–CH19. Doplněno 9 kapitol, 55 podtémat, výklady, ukázkové příklady a 165 testových otázek.
+
+
+VELKÁ AKTUALIZACE – KOMPLETNÍ BANKA OTÁZEK
+- Všech 3630 testových otázek je součástí souboru curriculum.json.
+- Banka pokrývá všech 363 podtémat matematiky, fyziky a chemie; každé má 10 otázek.
+- Otázky jsou dostupné v testech příslušných podtémat a v souhrnných testech kapitol.
+- Aktualizována verze offline cache service workeru, aby se po nasazení stáhly nové soubory.
