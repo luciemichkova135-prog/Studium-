@@ -14052,8 +14052,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "Při exotermické reakci se energie uvolňuje do okolí, obvykle jako teplo; entalpie soustavy klesá a ΔH < 0. Při endotermické reakci soustava energii přijímá a ΔH > 0. Příklady exotermických dějů jsou spalování a neutralizace silné kyseliny silnou zásadou; rozpouštění některých solí nebo tepelný rozklad mohou být endotermické.",
+          "examples": "Při reakci má soustava počáteční entalpii 250 kJ a konečnou 180 kJ. ΔH = H_konečná − H_počáteční = 180 − 250 = −70 kJ. Reakce je exotermická.",
+          "questions": [
+            {
+              "prompt": "Při exotermické reakci je změna entalpie:",
+              "options": [
+                "kladná",
+                "záporná",
+                "vždy nulová",
+                "nelze ji určit"
+              ],
+              "answer": 1,
+              "explanation": "Uvolněná energie odpovídá poklesu entalpie soustavy, tedy ΔH < 0.",
+              "topic": "Exotermické a endotermické reakce"
+            },
+            {
+              "prompt": "Který děj je typicky exotermický?",
+              "options": [
+                "Tání ledu",
+                "Spalování methanu",
+                "Odpařování vody",
+                "Tepelný rozklad CaCO₃"
+              ],
+              "answer": 1,
+              "explanation": "Spalování paliva uvolňuje energii do okolí.",
+              "topic": "Exotermické a endotermické reakce"
+            },
+            {
+              "prompt": "Soustava přijala teplo z okolí. Jaký typ děje z hlediska tepla proběhl?",
+              "options": [
+                "Vždy katalytický",
+                "Elektrolytický",
+                "Exotermický",
+                "Endotermický"
+              ],
+              "answer": 3,
+              "explanation": "Přijetí energie soustavou je endotermický děj.",
+              "topic": "Exotermické a endotermické reakce"
+            }
+          ]
         },
         {
           "title": "Reakční enthalpie",
@@ -14061,8 +14099,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "Reakční entalpie ΔH je změna entalpie při chemické reakci za daných podmínek. Pro reakci se vypočítá jako součet entalpií produktů minus součet entalpií reaktantů, se započtením stechiometrických koeficientů. Záporná hodnota značí exotermickou a kladná endotermickou reakci. Jednotkou bývá kJ·mol⁻¹ pro reakci podle zapsané rovnice.",
+          "examples": "Pro reakci A → B jsou entalpie A = 40 kJ·mol⁻¹ a B = 15 kJ·mol⁻¹. ΔH = 15 − 40 = −25 kJ·mol⁻¹; reakce je exotermická.",
+          "questions": [
+            {
+              "prompt": "Jak se obecně počítá reakční entalpie z entalpií látek?",
+              "options": [
+                "ΣH(produktů) − ΣH(reaktantů)",
+                "Součin všech entalpií",
+                "Rozdíl teplot",
+                "ΣH(reaktantů) − ΣH(produktů)"
+              ],
+              "answer": 0,
+              "explanation": "Reakční entalpie je entalpie produktů minus entalpie reaktantů.",
+              "topic": "Reakční enthalpie"
+            },
+            {
+              "prompt": "Je-li ΔH = +85 kJ·mol⁻¹, reakce je:",
+              "options": [
+                "Bez výměny energie",
+                "Nutně spontánní",
+                "Exotermická",
+                "Endotermická"
+              ],
+              "answer": 3,
+              "explanation": "Kladná reakční entalpie znamená, že soustava energii přijímá.",
+              "topic": "Reakční enthalpie"
+            },
+            {
+              "prompt": "Co je třeba při výpočtu ΔH zohlednit?",
+              "options": [
+                "Rychlost míchání",
+                "Pouze barvu látek",
+                "Stechiometrické koeficienty rovnice",
+                "Pouze skupenství katalyzátoru"
+              ],
+              "answer": 2,
+              "explanation": "Každá látka se započítává tolikrát, kolik určuje její koeficient v rovnici.",
+              "topic": "Reakční enthalpie"
+            }
+          ]
         },
         {
           "title": "Hessův zákon",
@@ -14070,8 +14146,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "Hessův zákon říká, že celková změna entalpie reakce závisí pouze na počátečním a konečném stavu, nikoli na reakční cestě. Pokud lze cílovou rovnici získat sečtením několika dílčích rovnic, sečtou se i jejich reakční entalpie. Při obrácení rovnice se změní znaménko ΔH; při násobení rovnice číslem se stejným číslem násobí i ΔH.",
+          "examples": "Je-li A → B, ΔH₁ = −30 kJ, a B → C, ΔH₂ = +10 kJ, pak A → C má ΔH = −30 + 10 = −20 kJ.",
+          "questions": [
+            {
+              "prompt": "Při obrácení chemické rovnice se reakční entalpie:",
+              "options": [
+                "Změní znaménko",
+                "Vždy stane nulovou",
+                "Nemění",
+                "Vynásobí dvěma"
+              ],
+              "answer": 0,
+              "explanation": "Obrácený děj má opačnou energetickou bilanci.",
+              "topic": "Hessův zákon"
+            },
+            {
+              "prompt": "Dvě navazující reakce mají ΔH₁ = −40 kJ a ΔH₂ = +15 kJ. Celkové ΔH je:",
+              "options": [
+                "+55 kJ",
+                "−55 kJ",
+                "−25 kJ",
+                "+25 kJ"
+              ],
+              "answer": 2,
+              "explanation": "Podle Hessova zákona se změny entalpie sečtou: −40 + 15 = −25 kJ.",
+              "topic": "Hessův zákon"
+            },
+            {
+              "prompt": "Na čem podle Hessova zákona závisí ΔH?",
+              "options": [
+                "Na počtu mezikroků",
+                "Pouze na počátečním a konečném stavu",
+                "Na rychlosti reakce",
+                "Na použitém katalyzátoru"
+              ],
+              "answer": 1,
+              "explanation": "Entalpie je stavová funkce; cesta reakce její celkovou změnu nemění.",
+              "topic": "Hessův zákon"
+            }
+          ]
         },
         {
           "title": "Standardní slučovací enthalpie",
@@ -14079,8 +14193,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "Standardní slučovací entalpie ΔH°f je změna entalpie při vzniku jednoho molu sloučeniny z prvků v jejich standardních stavech. U prvku v jeho nejstabilnější standardní podobě je standardní slučovací entalpie rovna nule. Reakční entalpii lze vypočítat ze vztahu ΔH° = ΣνΔH°f(produkty) − ΣνΔH°f(reaktanty).",
+          "examples": "Pro vznik CO₂: C(graphit) + O₂(g) → CO₂(g). Protože ΔH°f prvků C(graphit) a O₂(g) je 0, je ΔH° reakce rovna ΔH°f(CO₂), přibližně −394 kJ·mol⁻¹.",
+          "questions": [
+            {
+              "prompt": "Standardní slučovací entalpie prvku v jeho standardním stavu je:",
+              "options": [
+                "Nekonečná",
+                "0 kJ·mol⁻¹",
+                "Vždy −100 kJ·mol⁻¹",
+                "Vždy kladná"
+              ],
+              "answer": 1,
+              "explanation": "Referenční hodnota pro prvek v nejstabilnějším standardním stavu je nulová.",
+              "topic": "Standardní slučovací enthalpie"
+            },
+            {
+              "prompt": "Co vyjadřuje ΔH°f sloučeniny?",
+              "options": [
+                "Rozklad jednoho molu na ionty",
+                "Vznik jednoho molu sloučeniny z prvků ve standardních stavech",
+                "Teplotu varu sloučeniny",
+                "Rychlost jejího vzniku"
+              ],
+              "answer": 1,
+              "explanation": "Definice slučovací entalpie se vztahuje ke vzniku jednoho molu látky.",
+              "topic": "Standardní slučovací enthalpie"
+            },
+            {
+              "prompt": "Který vztah použijeme pro výpočet ΔH° reakce?",
+              "options": [
+                "Produkty minus reaktanty, se stechiometrickými koeficienty",
+                "Součin všech ΔH°f",
+                "Pouze ΔH°f hlavního produktu",
+                "Součet reaktantů minus produkty"
+              ],
+              "answer": 0,
+              "explanation": "Reakční entalpie je součet slučovacích entalpií produktů minus součet reaktantů.",
+              "topic": "Standardní slučovací enthalpie"
+            }
+          ]
         },
         {
           "title": "Vazebná energie",
@@ -14088,8 +14240,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "Vazebná energie je energie potřebná k rozštěpení jednoho molu daného typu chemických vazeb v plynném stavu. Při tvorbě vazeb se energie uvolňuje. Přibližnou reakční entalpii lze odhadnout: ΔH ≈ součet energií vazeb, které se štěpí, minus součet energií vazeb, které vznikají. Jde o odhad, protože tabulkové energie jsou průměrné.",
+          "examples": "Při reakci se štěpí vazby za 600 kJ·mol⁻¹ a vznikají nové vazby za 750 kJ·mol⁻¹. ΔH ≈ 600 − 750 = −150 kJ·mol⁻¹, tedy přibližně exotermický děj.",
+          "questions": [
+            {
+              "prompt": "Při štěpení chemické vazby se energie:",
+              "options": [
+                "Uvolňuje",
+                "Spotřebovává",
+                "Nemění",
+                "Mění na hmotnost bez energie"
+              ],
+              "answer": 1,
+              "explanation": "Rozštěpení vazby vyžaduje dodat energii.",
+              "topic": "Vazebná energie"
+            },
+            {
+              "prompt": "Při vzniku nové chemické vazby se energie obvykle:",
+              "options": [
+                "Spotřebovává",
+                "Vždy zdvojnásobí",
+                "Nedá nijak určit",
+                "Uvolňuje"
+              ],
+              "answer": 3,
+              "explanation": "Vznik stabilní vazby je spojen s uvolněním energie.",
+              "topic": "Vazebná energie"
+            },
+            {
+              "prompt": "Energie štěpených vazeb je 500 kJ·mol⁻¹ a vznikajících 650 kJ·mol⁻¹. Odhad ΔH je:",
+              "options": [
+                "+1150 kJ·mol⁻¹",
+                "−1150 kJ·mol⁻¹",
+                "+150 kJ·mol⁻¹",
+                "−150 kJ·mol⁻¹"
+              ],
+              "answer": 3,
+              "explanation": "ΔH ≈ 500 − 650 = −150 kJ·mol⁻¹.",
+              "topic": "Vazebná energie"
+            }
+          ]
         },
         {
           "title": "Termochemické výpočty",
@@ -14097,8 +14287,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Termochemie sleduje tepelné změny chemických reakcí. Exotermická reakce uvolňuje teplo a má při běžné konvenci ΔH<0; endotermická teplo přijímá a ΔH>0. Hessův zákon říká, že reakční enthalpie závisí pouze na počátečním a konečném stavu, nikoli na cestě. Při použití vazebných energií lze změnu enthalpie odhadnout jako energii rozštěpených vazeb minus energii vytvořených vazeb.",
-          "examples": "Jestliže reakce uvolní 50 kJ tepla při konstantním tlaku na definované množství reakce, její enthalpická změna je ΔH=−50 kJ. Záporné znaménko označuje exotermický průběh."
+          "theory": "V termochemických výpočtech se kombinuje reakční entalpie, látkové množství a případně tepelná kapacita. Pro n molů reakce platí Q = n·ΔH, pokud ΔH vztahujeme k jednomu molu reakce podle zapsané rovnice. Při ohřevu nebo ochlazení bez změny skupenství se často používá Q = m·c·ΔT. Je nutné hlídat jednotky a znaménkovou konvenci.",
+          "examples": "Při reakci se uvolní 50 kJ na 1 mol reakce. Pro 0,20 mol je Q = 0,20 · (−50) = −10 kJ; soustava uvolní 10 kJ.",
+          "questions": [
+            {
+              "prompt": "Reakce má ΔH = −120 kJ na 1 mol reakce. Jaká je změna entalpie pro 0,5 mol?",
+              "options": [
+                "−60 kJ",
+                "+60 kJ",
+                "−120,5 kJ",
+                "−240 kJ"
+              ],
+              "answer": 0,
+              "explanation": "Q = n·ΔH = 0,5 · (−120) = −60 kJ.",
+              "topic": "Termochemické výpočty"
+            },
+            {
+              "prompt": "Jaký vztah popisuje teplo při změně teploty bez změny skupenství?",
+              "options": [
+                "Q = c/(m·ΔT)",
+                "Q = n/V",
+                "Q = m·c·ΔT",
+                "Q = m/c"
+              ],
+              "answer": 2,
+              "explanation": "Teplo je součin hmotnosti, měrné tepelné kapacity a změny teploty.",
+              "topic": "Termochemické výpočty"
+            },
+            {
+              "prompt": "Vzorek o hmotnosti 0,2 kg má c = 1000 J·kg⁻¹·K⁻¹ a ohřeje se o 5 K. Kolik tepla přijme?",
+              "options": [
+                "5000 J",
+                "100 J",
+                "500 J",
+                "1000 J"
+              ],
+              "answer": 3,
+              "explanation": "Q = 0,2 · 1000 · 5 = 1000 J.",
+              "topic": "Termochemické výpočty"
+            }
+          ]
         }
       ]
     },
@@ -14112,8 +14340,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Elektrolyt je látka, jejíž roztok nebo tavenina vede elektrický proud díky pohybu iontů. Kationty putují ke katodě a anionty k anodě. Roztoky solí, silných kyselin a silných zásad obvykle vedou dobře; roztok cukru proud prakticky nevede, protože nevytváří významné množství iontů. V pevných iontových krystalech jsou ionty vázány v mřížce a volně se nepohybují.",
+          "examples": "Chlorid sodný se ve vodě disociuje: NaCl → Na⁺ + Cl⁻. V elektrickém poli se Na⁺ pohybuje ke katodě a Cl⁻ k anodě.",
+          "questions": [
+            {
+              "prompt": "Co přenáší elektrický náboj v roztoku elektrolytu?",
+              "options": [
+                "Pouze neutrální molekuly vody",
+                "Zvukové vlny",
+                "Volné protony v jádře",
+                "Pohybující se ionty"
+              ],
+              "answer": 3,
+              "explanation": "Ionty se v elektrickém poli pohybují k elektrodám a přenášejí náboj.",
+              "topic": "Elektrolyt a iontová vodivost"
+            },
+            {
+              "prompt": "Který roztok bude obvykle dobře vést elektrický proud?",
+              "options": [
+                "Roztok ethanolu bez iontů",
+                "Roztok NaCl",
+                "Roztok sacharózy",
+                "Destilovaná voda"
+              ],
+              "answer": 1,
+              "explanation": "NaCl ve vodě vytváří pohyblivé ionty Na⁺ a Cl⁻.",
+              "topic": "Elektrolyt a iontová vodivost"
+            },
+            {
+              "prompt": "Kterým směrem putují kationty při elektrolýze?",
+              "options": [
+                "Ke katodě",
+                "K anodě",
+                "K oběma elektrodám současně",
+                "Nepohybují se"
+              ],
+              "answer": 0,
+              "explanation": "Kladně nabité kationty jsou přitahovány zápornou katodou.",
+              "topic": "Elektrolyt a iontová vodivost"
+            }
+          ]
         },
         {
           "title": "Galvanický článek",
@@ -14121,8 +14387,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Galvanický článek přeměňuje energii samovolné redoxní reakce na elektrickou energii. Oxidace probíhá na anodě a redukce na katodě. Elektrony tečou vnějším obvodem od anody ke katodě. Solný můstek nebo porézní přepážka umožňuje pohyb iontů a udržuje elektroneutralitu roztoků. V galvanickém článku je anoda záporná a katoda kladná.",
+          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje: Zn → Zn²⁺ + 2e⁻. Ionty Cu²⁺ se redukují: Cu²⁺ + 2e⁻ → Cu. Elektrony tečou od zinkové elektrody k měděné.",
+          "questions": [
+            {
+              "prompt": "Kde v galvanickém článku probíhá oxidace?",
+              "options": [
+                "Vždy v obou elektrodách současně",
+                "Na katodě",
+                "Na anodě",
+                "V solném můstku"
+              ],
+              "answer": 2,
+              "explanation": "Oxidace probíhá na anodě.",
+              "topic": "Galvanický článek"
+            },
+            {
+              "prompt": "Jakým směrem tečou elektrony vnějším obvodem Daniellova článku Zn/Cu?",
+              "options": [
+                "Od Cu k Zn",
+                "Od Zn k Cu",
+                "Z roztoku do solného můstku",
+                "Elektrony netečou"
+              ],
+              "answer": 1,
+              "explanation": "Zinek se oxiduje a uvolňuje elektrony, které putují k měděné katodě.",
+              "topic": "Galvanický článek"
+            },
+            {
+              "prompt": "Jakou funkci má solný můstek?",
+              "options": [
+                "Umožňuje iontový tok a udržuje elektroneutralitu",
+                "Zastavuje všechny reakce",
+                "Slouží jako katalyzátor spalování",
+                "Dodává elektrony do vodiče"
+              ],
+              "answer": 0,
+              "explanation": "Pohyb iontů v můstku vyrovnává vznikající nábojové rozdíly.",
+              "topic": "Galvanický článek"
+            }
+          ]
         },
         {
           "title": "Elektrodový potenciál",
@@ -14130,8 +14434,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Elektrodový potenciál vyjadřuje tendenci redoxního páru přijímat elektrony (probíhat jako redukce) vzhledem ke zvolené referenční elektrodě. Standardní elektrodové potenciály se uvádějí jako redukční potenciály za standardních podmínek. Čím kladnější E°, tím snadněji se daná částice redukuje. Napětí článku za standardních podmínek je E°článku = E°katody − E°anody.",
+          "examples": "Je-li E°(Cu²⁺/Cu) = +0,34 V a E°(Zn²⁺/Zn) = −0,76 V, potom E°článku = 0,34 − (−0,76) = 1,10 V.",
+          "questions": [
+            {
+              "prompt": "Co obvykle znamená kladnější standardní redukční potenciál?",
+              "options": [
+                "Větší tendenci k redukci",
+                "Větší tendenci k odpařování",
+                "Nižší protonové číslo",
+                "Že látka není redoxně aktivní"
+              ],
+              "answer": 0,
+              "explanation": "Kladnější redukční potenciál značí větší ochotu přijímat elektrony.",
+              "topic": "Elektrodový potenciál"
+            },
+            {
+              "prompt": "E° katody je +0,80 V a E° anody −0,20 V. E° článku je:",
+              "options": [
+                "1,00 V",
+                "−1,00 V",
+                "−0,60 V",
+                "0,60 V"
+              ],
+              "answer": 0,
+              "explanation": "E°článku = E°katody − E°anody = 0,80 − (−0,20) = 1,00 V.",
+              "topic": "Elektrodový potenciál"
+            },
+            {
+              "prompt": "Vůči čemu se standardní elektrodové potenciály definují?",
+              "options": [
+                "Vůči nulové hmotnosti",
+                "Vůči atmosférickému kyslíku vždy bez výjimky",
+                "Vůči standardní vodíkové elektrodě",
+                "Vůči teploměru"
+              ],
+              "answer": 2,
+              "explanation": "Referenční nulový potenciál je přiřazen standardní vodíkové elektrodě.",
+              "topic": "Elektrodový potenciál"
+            }
+          ]
         },
         {
           "title": "Elektrochemická řada",
@@ -14139,8 +14481,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Elektrochemická řada uspořádává redoxní páry podle standardních elektrodových potenciálů. Látky s velmi záporným redukčním potenciálem se snadno oxidují a jejich redukované formy bývají silnými redukčními činidly. Částice s kladnějším potenciálem se snadněji redukují a jejich oxidované formy mohou být silnými oxidačními činidly. Řada pomáhá odhadnout, zda redoxní reakce může probíhat samovolně.",
+          "examples": "Zinek má E°(Zn²⁺/Zn) = −0,76 V a měď E°(Cu²⁺/Cu) = +0,34 V. Zinek se proto může oxidovat a redukovat Cu²⁺ na Cu; reakce Zn + Cu²⁺ → Zn²⁺ + Cu je samovolná za standardních podmínek.",
+          "questions": [
+            {
+              "prompt": "Který kov se z dvojice Zn a Cu snadněji oxiduje?",
+              "options": [
+                "Zinek",
+                "Oba stejně",
+                "Ani jeden",
+                "Měď"
+              ],
+              "answer": 0,
+              "explanation": "Zinek má zápornější standardní redukční potenciál a snadněji se oxiduje.",
+              "topic": "Elektrochemická řada"
+            },
+            {
+              "prompt": "Která reakce probíhá samovolně za standardních podmínek?",
+              "options": [
+                "Zn²⁺ + Cu²⁺ → Zn + Cu",
+                "Cu²⁺ → Cu + O₂",
+                "Cu + Zn²⁺ → Cu²⁺ + Zn",
+                "Zn + Cu²⁺ → Zn²⁺ + Cu"
+              ],
+              "answer": 3,
+              "explanation": "Zinek se oxiduje a Cu²⁺ se redukuje; E° článku je kladné.",
+              "topic": "Elektrochemická řada"
+            },
+            {
+              "prompt": "Oxidovaná forma redoxního páru s velmi kladným E° bývá:",
+              "options": [
+                "Vždy nerozpustná",
+                "Silné oxidační činidlo",
+                "Silné palivo vždy",
+                "Neutrální plyn"
+              ],
+              "answer": 1,
+              "explanation": "Má výraznou tendenci přijímat elektrony, tedy oxidovat jiné látky.",
+              "topic": "Elektrochemická řada"
+            }
+          ]
         },
         {
           "title": "Elektrolýza",
@@ -14148,8 +14528,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Elektrolýza je redoxní děj vyvolaný průchodem stejnosměrného elektrického proudu elektrolytem. Na katodě probíhá redukce kationtů nebo vody, na anodě oxidace aniontů nebo vody. V elektrolytickém článku je katoda záporná a anoda kladná. Produkty závisí na složení elektrolytu, koncentraci a materiálu elektrod.",
+          "examples": "Při elektrolýze roztoku CuSO₄ s inertními elektrodami se na katodě může vylučovat měď: Cu²⁺ + 2e⁻ → Cu. Na anodě se za běžných podmínek oxiduje voda za vzniku kyslíku.",
+          "questions": [
+            {
+              "prompt": "Jaký děj probíhá na katodě při elektrolýze?",
+              "options": [
+                "Neutralizace vždy",
+                "Sublimace",
+                "Oxidace",
+                "Redukce"
+              ],
+              "answer": 3,
+              "explanation": "Na katodě částice přijímají elektrony, tedy se redukují.",
+              "topic": "Elektrolýza"
+            },
+            {
+              "prompt": "Jaký náboj má katoda v elektrolytickém článku?",
+              "options": [
+                "Střídavě kladný a záporný",
+                "Kladný",
+                "Záporný",
+                "Je vždy neutrální"
+              ],
+              "answer": 2,
+              "explanation": "Katoda je připojena k zápornému pólu zdroje a přitahuje kationty.",
+              "topic": "Elektrolýza"
+            },
+            {
+              "prompt": "Co může vznikat na katodě při elektrolýze roztoku CuSO₄ s inertními elektrodami?",
+              "options": [
+                "Měď",
+                "Síra",
+                "Dusík",
+                "Chlorid sodný"
+              ],
+              "answer": 0,
+              "explanation": "Ionty Cu²⁺ přijímají elektrony a vylučuje se kovová měď.",
+              "topic": "Elektrolýza"
+            }
+          ]
         },
         {
           "title": "Baterie a koroze",
@@ -14157,8 +14575,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elektrochemie propojuje redoxní reakce s elektrickým proudem. Galvanický článek přeměňuje chemickou energii samovolné redoxní reakce na elektrickou; oxidace probíhá na anodě a redukce na katodě. Při elektrolýze naopak vnější zdroj proudu vynucuje nesamovolnou reakci. Elektrochemická řada porovnává tendenci částic přijímat elektrony. Koroze je nežádoucí redoxní přeměna materiálu.",
-          "examples": "V Daniellově článku Zn|Zn²⁺||Cu²⁺|Cu se zinek oxiduje na anodě a ionty Cu²⁺ se redukují na katodě. Elektrony tečou vnějším obvodem od zinkové elektrody k měděné."
+          "theory": "Baterie obsahuje jeden nebo více elektrochemických článků a přeměňuje chemickou energii na elektrickou. Primární články se běžně nenabíjejí, sekundární (akumulátory) lze opakovaně nabíjet vhodným postupem. Koroze je nežádoucí chemické nebo elektrochemické narušování materiálu prostředím. U železa vyžaduje běžná rezivění vodu a kyslík; ochrana zahrnuje nátěry, pokovování, legování nebo katodickou ochranu.",
+          "examples": "Železný předmět je vystaven vlhkému vzduchu. Voda umožní elektrochemické děje a kyslík se účastní katodické reakce; vznikají hydratované oxidy železa (rez). Nátěr omezí kontakt železa s vodou a kyslíkem.",
+          "questions": [
+            {
+              "prompt": "Který zdroj elektrické energie lze běžně opakovaně nabíjet?",
+              "options": [
+                "Palivový plyn bez článku",
+                "Primární zinko-uhlíkový článek",
+                "Akumulátor",
+                "Jednorázová alkalická baterie"
+              ],
+              "answer": 2,
+              "explanation": "Akumulátor je sekundární článek určený k opakovanému nabíjení.",
+              "topic": "Baterie a koroze"
+            },
+            {
+              "prompt": "Které podmínky podporují běžné rezivění železa?",
+              "options": [
+                "Pouze vakuum",
+                "Voda a kyslík",
+                "Pouze čistý dusík",
+                "Pouze suchý argon"
+              ],
+              "answer": 1,
+              "explanation": "Vlhkost a kyslík umožňují elektrochemické korozní děje.",
+              "topic": "Baterie a koroze"
+            },
+            {
+              "prompt": "Jak nátěr chrání železo před korozí?",
+              "options": [
+                "Odděluje povrch od vody a kyslíku",
+                "Mění železo na zlato",
+                "Zvyšuje koncentraci soli",
+                "Zvyšuje jeho protonové číslo"
+              ],
+              "answer": 0,
+              "explanation": "Souvislá ochranná vrstva omezuje kontakt kovu s korozním prostředím.",
+              "topic": "Baterie a koroze"
+            }
+          ]
         }
       ]
     },
@@ -14172,8 +14628,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Rychlost reakce popisuje změnu koncentrace za čas. Ovlivňuje ji koncentrace, teplota, povrch pevné látky a katalyzátor. Katalyzátor poskytuje alternativní reakční cestu s nižší aktivační energií, ale neposouvá rovnovážné složení. V dynamické rovnováze jsou rychlosti přímé a zpětné reakce stejné. Le Chatelierův princip předpovídá, jak systém reaguje na změnu koncentrace, tlaku nebo teploty.",
-          "examples": "Pro reakci A⇌B platí při rovnováze, že rychlost přeměny A na B se rovná rychlosti B na A. Přidáme-li A, systém se podle Le Chatelierova principu posune směrem k tvorbě B, aby část přidaného A spotřeboval."
+          "theory": "Rychlost reakce vyjadřuje změnu koncentrace reaktantu nebo produktu za čas. Lze ji ovlivnit koncentrací, teplotou, tlakem u plynných soustav, povrchem pevných látek a katalyzátorem. Při reakci se částice musí účinně srazit a mít dostatečnou energii a vhodnou orientaci. Rychlost se často vyjadřuje v mol·dm⁻³·s⁻¹.",
+          "examples": "Koncentrace produktu vzrostla z 0,10 na 0,34 mol·dm⁻³ za 12 s. Průměrná rychlost tvorby produktu je Δc/Δt = (0,34 − 0,10)/12 = 0,020 mol·dm⁻³·s⁻¹.",
+          "questions": [
+            {
+              "prompt": "Jak lze vyjádřit průměrnou rychlost tvorby produktu?",
+              "options": [
+                "Δc/Δt",
+                "Δt/Δc",
+                "c·t",
+                "c + t"
+              ],
+              "answer": 0,
+              "explanation": "Rychlost změny koncentrace je změna koncentrace dělená časem.",
+              "topic": "Rychlost chemické reakce"
+            },
+            {
+              "prompt": "Co musí při srážkové teorii nastat, aby srážka vedla k reakci?",
+              "options": [
+                "Dostatečná energie a vhodná orientace částic",
+                "Snížení tlaku na nulu",
+                "Zánik všech vazeb bez vzniku nových",
+                "Vždy pouze změna barvy"
+              ],
+              "answer": 0,
+              "explanation": "Pouze účinné srážky překonají aktivační bariéru a vedou k přeměně.",
+              "topic": "Rychlost chemické reakce"
+            },
+            {
+              "prompt": "Koncentrace produktu vzrostla o 0,6 mol·dm⁻³ za 3 s. Průměrná rychlost je:",
+              "options": [
+                "3,6 mol·dm⁻³·s⁻¹",
+                "0,05 mol·dm⁻³·s⁻¹",
+                "0,2 mol·dm⁻³·s⁻¹",
+                "1,8 mol·dm⁻³·s⁻¹"
+              ],
+              "answer": 2,
+              "explanation": "v = Δc/Δt = 0,6/3 = 0,2 mol·dm⁻³·s⁻¹.",
+              "topic": "Rychlost chemické reakce"
+            }
+          ]
         },
         {
           "title": "Vliv koncentrace a teploty",
@@ -14181,8 +14675,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Stechiometrie využívá poměry koeficientů ve vyčíslené chemické rovnici. Molární hmotnost M=m/n propojuje hmotnost a látkové množství. Látková koncentrace c=n/V, hmotnostní zlomek w=m(složky)/m(roztoku). Limitující reaktant se spotřebuje jako první a určuje maximální množství produktu. Výtěžek je poměr skutečného a teoretického množství produktu.",
-          "examples": "Reakce 2H₂+O₂→2H₂O říká, že 2 mol H₂ reagují s 1 mol O₂. Máme-li 3 mol H₂ a 2 mol O₂, vodík je limitující: spotřebuje 1,5 mol O₂ a vzniknou 3 mol H₂O."
+          "theory": "Vyšší koncentrace obvykle zvyšuje četnost srážek částic, a tím rychlost reakce. U plynů má podobný účinek zvýšení tlaku při stejné teplotě a objemu. Zvýšení teploty zvyšuje průměrnou kinetickou energii částic a podíl částic s energií alespoň rovnou aktivační energii. Rychlost často popisuje Arrheniova rovnice k = A·e^(−Ea/RT).",
+          "examples": "Jestliže se při zvýšení teploty zvýší rychlost reakce, vysvětlením je větší podíl částic, které mají energii alespoň Ea. Neznamená to, že se sníží aktivační energie.",
+          "questions": [
+            {
+              "prompt": "Proč zvýšení koncentrace často zrychlí reakci?",
+              "options": [
+                "Částice přestanou mít hmotnost",
+                "Vždy se sníží aktivační energie",
+                "Zmizí všechny produkty",
+                "Částice se častěji srážejí"
+              ],
+              "answer": 3,
+              "explanation": "Vyšší koncentrace znamená více částic v objemu a větší četnost srážek.",
+              "topic": "Vliv koncentrace a teploty"
+            },
+            {
+              "prompt": "Co se obvykle stane při zvýšení teploty?",
+              "options": [
+                "Reakce se vždy zastaví",
+                "Změní se protonové číslo",
+                "Klesne kinetická energie všech částic",
+                "Vzroste podíl částic s energií alespoň Ea"
+              ],
+              "answer": 3,
+              "explanation": "Vyšší teplota zvýší kinetickou energii a počet účinných srážek.",
+              "topic": "Vliv koncentrace a teploty"
+            },
+            {
+              "prompt": "Zvýšení teploty zrychlí reakci hlavně proto, že:",
+              "options": [
+                "Zmenší se počet molekul",
+                "Se automaticky změní rovnovážná konstanta na nulu",
+                "Více částic překoná aktivační energii",
+                "Zaniknou všechny katalyzátory"
+              ],
+              "answer": 2,
+              "explanation": "Vyšší podíl částic má dostatečnou energii pro účinnou srážku.",
+              "topic": "Vliv koncentrace a teploty"
+            }
+          ]
         },
         {
           "title": "Katalyzátory",
@@ -14190,8 +14722,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Rychlost reakce popisuje změnu koncentrace za čas. Ovlivňuje ji koncentrace, teplota, povrch pevné látky a katalyzátor. Katalyzátor poskytuje alternativní reakční cestu s nižší aktivační energií, ale neposouvá rovnovážné složení. V dynamické rovnováze jsou rychlosti přímé a zpětné reakce stejné. Le Chatelierův princip předpovídá, jak systém reaguje na změnu koncentrace, tlaku nebo teploty.",
-          "examples": "Pro reakci A⇌B platí při rovnováze, že rychlost přeměny A na B se rovná rychlosti B na A. Přidáme-li A, systém se podle Le Chatelierova principu posune směrem k tvorbě B, aby část přidaného A spotřeboval."
+          "theory": "Katalyzátor mění rychlost reakce tím, že poskytuje alternativní reakční mechanismus s nižší aktivační energií. V průběhu reakce se regeneruje a v celkové rovnici se nespotřebovává. Katalyzátor nemění hodnotu reakční entalpie ani polohu chemické rovnováhy; urychluje dosažení rovnováhy v obou směrech. Enzymy jsou biologické katalyzátory.",
+          "examples": "Bez katalyzátoru má reakce aktivační energii 90 kJ·mol⁻¹, s katalyzátorem 55 kJ·mol⁻¹. Katalyzátor snížil aktivační bariéru o 35 kJ·mol⁻¹.",
+          "questions": [
+            {
+              "prompt": "Jak katalyzátor obvykle urychluje reakci?",
+              "options": [
+                "Mění prvky na jiné prvky",
+                "Zvyšuje hmotnost reaktantů",
+                "Zvyšuje aktivační energii",
+                "Snižuje aktivační energii alternativní cestou"
+              ],
+              "answer": 3,
+              "explanation": "Katalyzátor poskytuje reakční mechanismus s nižší aktivační energií.",
+              "topic": "Katalyzátory"
+            },
+            {
+              "prompt": "Mění katalyzátor rovnovážnou konstantu reakce?",
+              "options": [
+                "Mění pouze její jednotku",
+                "Ano, vždy ji zdvojnásobí",
+                "Ne, pouze urychlí dosažení rovnováhy",
+                "Ano, vždy ji vynuluje"
+              ],
+              "answer": 2,
+              "explanation": "Katalyzátor zrychluje dopřednou i zpětnou reakci, rovnovážnou polohu nemění.",
+              "topic": "Katalyzátory"
+            },
+            {
+              "prompt": "Co platí o katalyzátoru v celkové chemické rovnici?",
+              "options": [
+                "Je vždy hlavním produktem",
+                "V celkovém součtu se nespotřebovává",
+                "Musí mít vyšší hmotnost než reaktanty",
+                "Vždy dodává atomy do produktu"
+              ],
+              "answer": 1,
+              "explanation": "Katalyzátor se v mechanismu účastní, ale na konci se regeneruje.",
+              "topic": "Katalyzátory"
+            }
+          ]
         },
         {
           "title": "Chemická rovnováha",
@@ -14199,8 +14769,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Rychlost reakce popisuje změnu koncentrace za čas. Ovlivňuje ji koncentrace, teplota, povrch pevné látky a katalyzátor. Katalyzátor poskytuje alternativní reakční cestu s nižší aktivační energií, ale neposouvá rovnovážné složení. V dynamické rovnováze jsou rychlosti přímé a zpětné reakce stejné. Le Chatelierův princip předpovídá, jak systém reaguje na změnu koncentrace, tlaku nebo teploty.",
-          "examples": "Pro reakci A⇌B platí při rovnováze, že rychlost přeměny A na B se rovná rychlosti B na A. Přidáme-li A, systém se podle Le Chatelierova principu posune směrem k tvorbě B, aby část přidaného A spotřeboval."
+          "theory": "Chemická rovnováha je dynamický stav vratné reakce, kdy se rychlost dopředné a zpětné reakce vyrovná. Koncentrace jednotlivých látek jsou v čase konstantní, ale reakce na mikroskopické úrovni pokračují. Rovnováha nemusí znamenat stejné koncentrace reaktantů a produktů. Změny teploty, tlaku nebo koncentrace mohou rovnováhu posunout.",
+          "examples": "V rovnováze A ⇌ B se A stále přeměňuje na B a B na A. Pokud jsou obě rychlosti stejné, koncentrace A a B se již makroskopicky nemění.",
+          "questions": [
+            {
+              "prompt": "Co platí v dynamické chemické rovnováze?",
+              "options": [
+                "Všechny reaktanty se spotřebují",
+                "Reakce se úplně zastaví",
+                "Rychlosti dopředné a zpětné reakce jsou stejné",
+                "Koncentrace všech látek jsou stejné"
+              ],
+              "answer": 2,
+              "explanation": "Rovnováha je dynamická: obě reakce pokračují stejnou rychlostí.",
+              "topic": "Chemická rovnováha"
+            },
+            {
+              "prompt": "Znamená chemická rovnováha vždy stejné koncentrace reaktantů a produktů?",
+              "options": [
+                "Ano",
+                "Ne",
+                "Pouze u plynů",
+                "Pouze při 0 °C"
+              ],
+              "answer": 1,
+              "explanation": "Rovnost rychlostí neznamená rovnost koncentrací.",
+              "topic": "Chemická rovnováha"
+            },
+            {
+              "prompt": "Co se děje s koncentracemi látek v rovnováze?",
+              "options": [
+                "Všechny klesají na nulu",
+                "Neustále se střídavě zdvojnásobují",
+                "Jsou vždy stejné",
+                "V čase se makroskopicky nemění"
+              ],
+              "answer": 3,
+              "explanation": "Při vyrovnaných rychlostech dopředné a zpětné reakce zůstávají koncentrace konstantní.",
+              "topic": "Chemická rovnováha"
+            }
+          ]
         },
         {
           "title": "Zákon působení hmot a rovnovážná konstanta",
@@ -14208,8 +14816,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Rychlost reakce popisuje změnu koncentrace za čas. Ovlivňuje ji koncentrace, teplota, povrch pevné látky a katalyzátor. Katalyzátor poskytuje alternativní reakční cestu s nižší aktivační energií, ale neposouvá rovnovážné složení. V dynamické rovnováze jsou rychlosti přímé a zpětné reakce stejné. Le Chatelierův princip předpovídá, jak systém reaguje na změnu koncentrace, tlaku nebo teploty.",
-          "examples": "Pro reakci A⇌B platí při rovnováze, že rychlost přeměny A na B se rovná rychlosti B na A. Přidáme-li A, systém se podle Le Chatelierova principu posune směrem k tvorbě B, aby část přidaného A spotřeboval."
+          "theory": "Pro reakci aA + bB ⇌ cC + dD je rovnovážná konstanta v koncentracích Kc = [C]^c[D]^d / ([A]^a[B]^b), při odpovídajícím zápisu a za dané teploty. Do výrazu se běžně nezahrnují čisté pevné látky a čisté kapaliny. Velké Kc znamená, že rovnovážné složení zvýhodňuje produkty; malé Kc zvýhodňuje reaktanty.",
+          "examples": "Pro A + 2B ⇌ C platí Kc = [C]/([A][B]²). Při [C]=0,20; [A]=0,10 a [B]=0,50 mol·dm⁻³ je Kc = 0,20/(0,10·0,25) = 8 dm⁶·mol⁻² při použití koncentrací v mol·dm⁻³.",
+          "questions": [
+            {
+              "prompt": "Jaký je výraz Kc pro A + B ⇌ C?",
+              "options": [
+                "[A][B]/[C]",
+                "[C]/([A][B])",
+                "[A]+[B]+[C]",
+                "[C]·[A]·[B]"
+              ],
+              "answer": 1,
+              "explanation": "Produkty jsou v čitateli a reaktanty ve jmenovateli, umocněné koeficienty.",
+              "topic": "Zákon působení hmot a rovnovážná konstanta"
+            },
+            {
+              "prompt": "Co obvykle naznačuje velmi velká hodnota Kc?",
+              "options": [
+                "Rovnováha zvýhodňuje reaktanty",
+                "Reakce nemůže probíhat",
+                "Katalyzátor je nutný",
+                "Rovnováha zvýhodňuje produkty"
+              ],
+              "answer": 3,
+              "explanation": "Velké Kc odpovídá vysokému poměru produktů k reaktantům v rovnováze.",
+              "topic": "Zákon působení hmot a rovnovážná konstanta"
+            },
+            {
+              "prompt": "Která látka se obvykle nezahrnuje do výrazu Kc?",
+              "options": [
+                "Čistá pevná látka",
+                "Rozpuštěný reaktant",
+                "Plynný produkt",
+                "Rozpuštěný ion"
+              ],
+              "answer": 0,
+              "explanation": "Aktivita čisté pevné látky je konstantní, a proto se do výrazu nezapisuje.",
+              "topic": "Zákon působení hmot a rovnovážná konstanta"
+            }
+          ]
         },
         {
           "title": "Le Chatelierův princip",
@@ -14217,8 +14863,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Rychlost reakce popisuje změnu koncentrace za čas. Ovlivňuje ji koncentrace, teplota, povrch pevné látky a katalyzátor. Katalyzátor poskytuje alternativní reakční cestu s nižší aktivační energií, ale neposouvá rovnovážné složení. V dynamické rovnováze jsou rychlosti přímé a zpětné reakce stejné. Le Chatelierův princip předpovídá, jak systém reaguje na změnu koncentrace, tlaku nebo teploty.",
-          "examples": "Pro reakci A⇌B platí při rovnováze, že rychlost přeměny A na B se rovná rychlosti B na A. Přidáme-li A, systém se podle Le Chatelierova principu posune směrem k tvorbě B, aby část přidaného A spotřeboval."
+          "theory": "Le Chatelierův princip říká, že soustava v rovnováze reaguje na vnější změnu tak, aby její účinek částečně potlačila. Přidání reaktantu posouvá rovnováhu směrem k produktům, odebrání produktu také. U plynných reakcí zvýšení tlaku zvýhodňuje stranu s menším počtem molů plynu. Změna teploty zvýhodňuje endotermický směr při zahřátí a exotermický při ochlazení. Katalyzátor rovnováhu neposouvá.",
+          "examples": "Pro N₂(g) + 3H₂(g) ⇌ 2NH₃(g) je vlevo 4 moly plynu a vpravo 2. Zvýšení tlaku posune rovnováhu doprava, k tvorbě NH₃.",
+          "questions": [
+            {
+              "prompt": "Co se stane po přidání reaktantu do rovnovážné směsi?",
+              "options": [
+                "Rovnováha se vždy zruší navždy",
+                "Rovnováha se posune k reaktantům",
+                "Katalyzátor se spotřebuje",
+                "Rovnováha se obvykle posune k produktům"
+              ],
+              "answer": 3,
+              "explanation": "Soustava částečně spotřebuje přidaný reaktant tvorbou produktů.",
+              "topic": "Le Chatelierův princip"
+            },
+            {
+              "prompt": "U N₂ + 3H₂ ⇌ 2NH₃ zvýšení tlaku (při konstantní teplotě) posune rovnováhu:",
+              "options": [
+                "Neposune ji, protože počty plynů jsou stejné",
+                "Zastaví reakci",
+                "Doleva",
+                "Doprava"
+              ],
+              "answer": 3,
+              "explanation": "Vpravo jsou 2 moly plynu, vlevo 4; vyšší tlak zvýhodňuje stranu s menším počtem molů.",
+              "topic": "Le Chatelierův princip"
+            },
+            {
+              "prompt": "Jaký vliv má katalyzátor na rovnovážné složení?",
+              "options": [
+                "Změní Kc na nulu",
+                "Posune rovnováhu doprava",
+                "Posune rovnováhu doleva",
+                "Rovnovážné složení nemění"
+              ],
+              "answer": 3,
+              "explanation": "Katalyzátor urychlí oba směry a pouze zkrátí dobu dosažení rovnováhy.",
+              "topic": "Le Chatelierův princip"
+            }
+          ]
         }
       ]
     },
@@ -14232,8 +14916,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Vodík H₂ je nejlehčí prvek, tvoří dvouatomové molekuly a při hoření v kyslíku vzniká voda. Kyslík O₂ je důležitý pro dýchání a podporuje hoření, sám však není palivem. Ozon O₃ je reaktivnější forma kyslíku; ve stratosféře pohlcuje část UV záření. Peroxid vodíku H₂O₂ je oxidační činidlo a může se rozkládat na vodu a kyslík.",
+          "examples": "Rozklad peroxidu vodíku: 2H₂O₂ → 2H₂O + O₂. Z rovnice plyne, že ze 2 mol H₂O₂ vznikne 1 mol O₂ a 2 mol H₂O.",
+          "questions": [
+            {
+              "prompt": "Jaký produkt vzniká při úplném hoření vodíku v kyslíku?",
+              "options": [
+                "Amoniak",
+                "Chlorovodík",
+                "Oxid uhličitý",
+                "Voda"
+              ],
+              "answer": 3,
+              "explanation": "Vodík reaguje s kyslíkem za vzniku vody: 2H₂ + O₂ → 2H₂O.",
+              "topic": "Vodík a kyslík"
+            },
+            {
+              "prompt": "Které tvrzení o kyslíku O₂ je správné?",
+              "options": [
+                "Je tvořen třemi atomy v molekule",
+                "Je sám palivem při běžném hoření",
+                "Podporuje hoření a je důležitý pro dýchání",
+                "Je vzácný plyn"
+              ],
+              "answer": 2,
+              "explanation": "Kyslík je oxidační složka a umožňuje řadu spalovacích reakcí.",
+              "topic": "Vodík a kyslík"
+            },
+            {
+              "prompt": "Kolik molů O₂ vznikne rozkladem 4 mol H₂O₂ podle 2H₂O₂ → 2H₂O + O₂?",
+              "options": [
+                "1 mol",
+                "2 mol",
+                "4 mol",
+                "8 mol"
+              ],
+              "answer": 1,
+              "explanation": "Poměr H₂O₂ : O₂ je 2 : 1, proto vzniknou 2 mol O₂.",
+              "topic": "Vodík a kyslík"
+            }
+          ]
         },
         {
           "title": "Halogeny a vzácné plyny",
@@ -14241,8 +14963,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Plyn nemá stálý tvar ani objem a vyplňuje nádobu. Ideální plyny přibližně splňují pV=nRT, přičemž T musí být v kelvinech. Daltonův zákon říká, že celkový tlak směsi ideálních plynů je součtem parciálních tlaků. Kinetická teorie vysvětluje tlak srážkami částic se stěnami nádoby a teplotu souvisí s jejich průměrnou kinetickou energií.",
-          "examples": "V nádobě je 1 mol ideálního plynu při 300 K a objemu 0,0249 m³. Tlak p=nRT/V≈1·8,314·300/0,0249≈100 200 Pa, tedy přibližně 100 kPa."
+          "theory": "Halogeny jsou prvky 17. skupiny: fluor, chlor, brom, jod a astat. Mají sedm valenčních elektronů a často tvoří dvouatomové molekuly X₂; jejich reaktivita obecně klesá směrem dolů skupinou. Vzácné plyny jsou prvky 18. skupiny s velmi nízkou reaktivitou, například helium, neon a argon. Chlor se používá k dezinfekci vody, ale jeho plyn je toxický.",
+          "examples": "Chlor reaguje se sodíkem: 2Na + Cl₂ → 2NaCl. Jeden mol Cl₂ tedy podle rovnice reaguje se dvěma moly Na a vzniknou dva moly NaCl.",
+          "questions": [
+            {
+              "prompt": "Do které skupiny periodické tabulky patří halogeny?",
+              "options": [
+                "18.",
+                "1.",
+                "2.",
+                "17."
+              ],
+              "answer": 3,
+              "explanation": "Halogeny jsou prvky 17. skupiny.",
+              "topic": "Halogeny a vzácné plyny"
+            },
+            {
+              "prompt": "Který z uvedených prvků je vzácný plyn?",
+              "options": [
+                "Chlor",
+                "Brom",
+                "Argon",
+                "Jod"
+              ],
+              "answer": 2,
+              "explanation": "Argon patří do 18. skupiny vzácných plynů.",
+              "topic": "Halogeny a vzácné plyny"
+            },
+            {
+              "prompt": "Jaký vzorec má běžná molekula elementárního chloru?",
+              "options": [
+                "Cl₂",
+                "Cl₃",
+                "C₂",
+                "Cl"
+              ],
+              "answer": 0,
+              "explanation": "Elementární chlor se za běžných podmínek vyskytuje jako dvouatomová molekula Cl₂.",
+              "topic": "Halogeny a vzácné plyny"
+            }
+          ]
         },
         {
           "title": "Alkalické kovy a kovy alkalických zemin",
@@ -14250,8 +15010,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Alkalické kovy jsou prvky 1. skupiny (Li, Na, K, …); mají jeden valenční elektron, tvoří kationty M⁺ a jsou velmi reaktivní. Kovy alkalických zemin jsou prvky 2. skupiny (Be, Mg, Ca, …), obvykle tvoří kationty M²⁺. Reaktivita alkalických kovů obecně roste směrem dolů skupinou. Sodík a draslík reagují prudce s vodou; v laboratoři se uchovávají bezpečně oddělené od vlhkosti.",
+          "examples": "Vápník reaguje s vodou: Ca + 2H₂O → Ca(OH)₂ + H₂. Z rovnice vyplývá, že 1 mol Ca vytvoří 1 mol H₂.",
+          "questions": [
+            {
+              "prompt": "Jaký ion obvykle tvoří alkalické kovy?",
+              "options": [
+                "M⁺",
+                "M²⁺",
+                "M³⁺",
+                "M⁻"
+              ],
+              "answer": 0,
+              "explanation": "Alkalické kovy mají jeden valenční elektron a obvykle jej odevzdají.",
+              "topic": "Alkalické kovy a kovy alkalických zemin"
+            },
+            {
+              "prompt": "Do které skupiny patří hořčík?",
+              "options": [
+                "2.",
+                "17.",
+                "18.",
+                "1."
+              ],
+              "answer": 0,
+              "explanation": "Hořčík je kov alkalických zemin ve 2. skupině.",
+              "topic": "Alkalické kovy a kovy alkalických zemin"
+            },
+            {
+              "prompt": "Jaký plyn vzniká reakcí vápníku s vodou?",
+              "options": [
+                "Vodík",
+                "Chlor",
+                "Kyslík",
+                "Dusík"
+              ],
+              "answer": 0,
+              "explanation": "Reakce Ca + 2H₂O → Ca(OH)₂ + H₂ uvolňuje vodík.",
+              "topic": "Alkalické kovy a kovy alkalických zemin"
+            }
+          ]
         },
         {
           "title": "Bor, uhlík, křemík a jejich sloučeniny",
@@ -14259,8 +15057,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Bor je polokov a jeho sloučeniny se využívají například ve skle a detergentech. Uhlík má významné alotropické modifikace: diamant, grafit a grafen; tvoří základ organické chemie. Křemík je polovodič používaný v elektronice a jeho oxid SiO₂ je hlavní složkou křemene a mnoha druhů skla. Oxid uhličitý CO₂ je skleníkový plyn; oxid uhelnatý CO je toxický.",
+          "examples": "Při úplném spalování uhlíku vzniká CO₂: C + O₂ → CO₂. Při nedostatku kyslíku může vznikat toxický CO: 2C + O₂ → 2CO.",
+          "questions": [
+            {
+              "prompt": "Která forma uhlíku dobře vede elektrický proud?",
+              "options": [
+                "Grafit",
+                "Vosk",
+                "Oxid uhličitý",
+                "Diamant"
+              ],
+              "answer": 0,
+              "explanation": "Grafit má delokalizované elektrony, které umožňují elektrickou vodivost.",
+              "topic": "Bor, uhlík, křemík a jejich sloučeniny"
+            },
+            {
+              "prompt": "Která sloučenina křemíku je hlavní složkou křemene?",
+              "options": [
+                "NaCl",
+                "CaCO₃",
+                "SiO₂",
+                "SiH₄"
+              ],
+              "answer": 2,
+              "explanation": "Křemen je krystalická forma oxidu křemičitého SiO₂.",
+              "topic": "Bor, uhlík, křemík a jejich sloučeniny"
+            },
+            {
+              "prompt": "Který oxid uhlíku je silně toxický a váže se na hemoglobin?",
+              "options": [
+                "SO₂",
+                "CO₂",
+                "CO",
+                "CaO"
+              ],
+              "answer": 2,
+              "explanation": "Oxid uhelnatý CO se pevně váže na hemoglobin a omezuje přenos kyslíku.",
+              "topic": "Bor, uhlík, křemík a jejich sloučeniny"
+            }
+          ]
         },
         {
           "title": "Dusík, fosfor a jejich sloučeniny",
@@ -14268,8 +15104,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Dusík N₂ tvoří většinu objemu vzduchu a jeho molekula je díky trojné vazbě málo reaktivní. Amoniak NH₃ je zásaditý plyn a surovina pro výrobu hnojiv. Kyselina dusičná HNO₃ je silná kyselina a oxidační činidlo. Fosfor má několik alotropických forem; červený fosfor se používá například v bezpečnostních zápalkách. Fosforečnany jsou důležité pro živé organismy, ale jejich nadbytek ve vodě podporuje eutrofizaci.",
+          "examples": "Ve výrobě amoniaku probíhá rovnovážná reakce N₂ + 3H₂ ⇌ 2NH₃. Z 1 mol N₂ může podle stechiometrie vzniknout nejvýše 2 mol NH₃ při dostatku vodíku.",
+          "questions": [
+            {
+              "prompt": "Jaký podíl přibližně tvoří dusík v suchém vzduchu?",
+              "options": [
+                "1 %",
+                "50 %",
+                "21 %",
+                "78 %"
+              ],
+              "answer": 3,
+              "explanation": "Dusík tvoří přibližně 78 % objemu suchého vzduchu.",
+              "topic": "Dusík, fosfor a jejich sloučeniny"
+            },
+            {
+              "prompt": "Jaký vzorec má amoniak?",
+              "options": [
+                "N₂O",
+                "NH₃",
+                "NO₂",
+                "HNO₃"
+              ],
+              "answer": 1,
+              "explanation": "Amoniak je molekula tvořená jedním atomem dusíku a třemi atomy vodíku.",
+              "topic": "Dusík, fosfor a jejich sloučeniny"
+            },
+            {
+              "prompt": "Proč může nadbytek fosforečnanů ve vodě škodit?",
+              "options": [
+                "Způsobuje eutrofizaci a přemnožení řas",
+                "Vždy vodu sterilizuje",
+                "Odstraňuje všechny živiny",
+                "Mění vodu na destilovanou"
+              ],
+              "answer": 0,
+              "explanation": "Přebytek živin může vést k masivnímu růstu řas a poklesu kyslíku ve vodě.",
+              "topic": "Dusík, fosfor a jejich sloučeniny"
+            }
+          ]
         },
         {
           "title": "Síra a její sloučeniny",
@@ -14277,8 +15151,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Síra je nekov, který tvoří různé alotropické formy. Hořením síry vzniká oxid siřičitý SO₂, který může v atmosféře přispívat ke vzniku kyselých srážek. Oxid sírový SO₃ reaguje s vodou za vzniku kyseliny sírové H₂SO₄. Kyselina sírová je významná průmyslová surovina a silná dvojsytná kyselina. Sulfidy obsahují síru v oxidačním čísle −II, sírany anion SO₄²⁻.",
+          "examples": "Hoření síry: S + O₂ → SO₂. Při reakci 0,5 mol síry za dostatku kyslíku vznikne 0,5 mol SO₂.",
+          "questions": [
+            {
+              "prompt": "Jaký oxid vzniká při hoření síry na vzduchu?",
+              "options": [
+                "SiO₂",
+                "SO₂",
+                "CO₂",
+                "NO₂"
+              ],
+              "answer": 1,
+              "explanation": "Síra reaguje s kyslíkem za vzniku oxidu siřičitého.",
+              "topic": "Síra a její sloučeniny"
+            },
+            {
+              "prompt": "Jaký vzorec má kyselina sírová?",
+              "options": [
+                "H₂SO₄",
+                "H₂SO₃",
+                "HCl",
+                "HNO₃"
+              ],
+              "answer": 0,
+              "explanation": "Kyselina sírová má vzorec H₂SO₄.",
+              "topic": "Síra a její sloučeniny"
+            },
+            {
+              "prompt": "Jaký náboj má síranový anion?",
+              "options": [
+                "−2",
+                "+1",
+                "+2",
+                "−1"
+              ],
+              "answer": 0,
+              "explanation": "Síranový anion je SO₄²⁻.",
+              "topic": "Síra a její sloučeniny"
+            }
+          ]
         },
         {
           "title": "Přechodné kovy",
@@ -14286,8 +15198,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Přechodné kovy jsou prvky d-bloku, často tvoří ionty s různými oxidačními čísly, barevné sloučeniny a komplexní částice. Mnohé jsou dobrými vodiči a katalyzátory. Železo je důležité pro výrobu oceli, měď pro elektrické vodiče, chrom a nikl pro korozivzdorné slitiny. Některé ionty přechodných kovů jsou v malých množstvích biologicky významné, ale ve vyšších koncentracích mohou být toxické.",
+          "examples": "Železo může tvořit Fe²⁺ i Fe³⁺. V iontu Fe³⁺ má železo oxidační číslo +III; ve sloučenině FeCl₃ odpovídají tři chloridové ionty celkovému náboji −3.",
+          "questions": [
+            {
+              "prompt": "Která vlastnost je pro mnoho přechodných kovů typická?",
+              "options": [
+                "Tvoří pouze bezbarvé ionty",
+                "Mohou mít více oxidačních čísel",
+                "Jsou všechny plyny",
+                "Nemohou tvořit komplexy"
+              ],
+              "answer": 1,
+              "explanation": "Přechodné kovy často vykazují více stabilních oxidačních stavů.",
+              "topic": "Přechodné kovy"
+            },
+            {
+              "prompt": "Jaký kov se běžně používá pro elektrické vodiče?",
+              "options": [
+                "Síra",
+                "Fosfor",
+                "Neon",
+                "Měď"
+              ],
+              "answer": 3,
+              "explanation": "Měď má vysokou elektrickou vodivost a dobře se zpracovává.",
+              "topic": "Přechodné kovy"
+            },
+            {
+              "prompt": "Jaké oxidační číslo má železo v FeCl₃?",
+              "options": [
+                "+II",
+                "+III",
+                "0",
+                "+I"
+              ],
+              "answer": 1,
+              "explanation": "Tři chloridy mají celkový náboj −3, proto železo musí mít +3.",
+              "topic": "Přechodné kovy"
+            }
+          ]
         }
       ]
     },
@@ -14301,8 +15251,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Chemické názvosloví převádí mezi názvem látky a jejím vzorcem. Oxidační číslo je formální účetní náboj atomu ve sloučenině; součet oxidačních čísel odpovídá celkovému náboji částice. U neutrální sloučeniny je součet nula. Při vyčíslování rovnic se upravují koeficienty před vzorci tak, aby byl počet atomů každého prvku na obou stranách stejný; vzorce látek se nemění.",
-          "examples": "Oxid železitý má železo v oxidačním čísle +III a kyslík −II. Nejmenší společný násobek 3 a 2 je 6, proto vzorec je Fe₂O₃. Kontrola: 2·(+3)+3·(−2)=0."
+          "theory": "Průmyslová výroba kyselin a zásad využívá vhodné chemické reakce a technologické podmínky. Kyselina sírová se vyrábí kontaktním způsobem: SO₂ se katalyticky oxiduje na SO₃ a ten se následně absorbuje do kyseliny. Kyselina dusičná se vyrábí oxidací amoniaku (Ostwaldův proces). Hydroxid sodný se průmyslově získává elektrolýzou koncentrovaného roztoku NaCl (chlor-alkalický proces).",
+          "examples": "V kontaktním procesu probíhá rovnovážná oxidace 2SO₂ + O₂ ⇌ 2SO₃. Katalyzátor V₂O₅ urychluje dosažení rovnováhy, ale neposouvá ji.",
+          "questions": [
+            {
+              "prompt": "Jaký katalyzátor se běžně používá při kontaktní výrobě SO₃?",
+              "options": [
+                "NaCl",
+                "CuSO₄",
+                "CaCO₃",
+                "V₂O₅"
+              ],
+              "answer": 3,
+              "explanation": "Oxid vanadičný V₂O₅ katalyzuje oxidaci SO₂ na SO₃.",
+              "topic": "Výroba kyselin a zásad"
+            },
+            {
+              "prompt": "Jaká surovina je výchozí pro Ostwaldův proces výroby kyseliny dusičné?",
+              "options": [
+                "Chlorid sodný",
+                "Ethanol",
+                "Amoniak",
+                "Methan"
+              ],
+              "answer": 2,
+              "explanation": "Ostwaldův proces začíná katalytickou oxidací amoniaku.",
+              "topic": "Výroba kyselin a zásad"
+            },
+            {
+              "prompt": "Jak se průmyslově vyrábí NaOH chlor-alkalickým procesem?",
+              "options": [
+                "Spalováním sodíku",
+                "Filtrací vápence",
+                "Elektrolýzou roztoku NaCl",
+                "Destilací vody"
+              ],
+              "answer": 2,
+              "explanation": "Elektrolýza solanky poskytuje NaOH, chlor a vodík.",
+              "topic": "Výroba kyselin a zásad"
+            }
+          ]
         },
         {
           "title": "Výroba amoniaku",
@@ -14310,8 +15298,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Průmyslová chemie převádí suroviny na užitečné látky ve velkém měřítku. Při návrhu procesu se sleduje výtěžek, spotřeba energie, bezpečnost, dostupnost surovin a dopad na životní prostředí. Katalyzátory urychlují reakce a umožňují pracovat za mírnějších podmínek. Výroba amoniaku (Haberův–Boschův proces) vychází z rovnovážné reakce N₂+3H₂⇌2NH₃.",
-          "examples": "Ve vyčíslené rovnici N₂+3H₂⇌2NH₃ odpovídá 1 mol dusíku třem molům vodíku a vzniknou 2 moly amoniaku. Průmyslové podmínky volí kompromis mezi rovnovážným výtěžkem, rychlostí reakce a náklady."
+          "theory": "Amoniak se průmyslově vyrábí Haberovým–Boschovým procesem z dusíku a vodíku: N₂ + 3H₂ ⇌ 2NH₃. Reakce je exotermická a rovnovážná. Vyšší tlak zvýhodňuje tvorbu amoniaku, protože na straně produktů je méně molů plynu. Nižší teplota je z hlediska rovnováhy výhodná, ale zpomaluje reakci; proto se používá kompromisní teplota a železný katalyzátor. Nezreagované plyny se recyklují.",
+          "examples": "Z rovnice N₂ + 3H₂ ⇌ 2NH₃ vyplývá, že 2 mol N₂ vyžadují 6 mol H₂ a mohou vytvořit 4 mol NH₃.",
+          "questions": [
+            {
+              "prompt": "Jaká je stechiometrická rovnice syntézy amoniaku?",
+              "options": [
+                "2N₂ + O₂ → 2NO₂",
+                "NH₃ + O₂ → N₂",
+                "N₂ + H₂ → NH₃",
+                "N₂ + 3H₂ ⇌ 2NH₃"
+              ],
+              "answer": 3,
+              "explanation": "Správně vyčíslená rovnice je N₂ + 3H₂ ⇌ 2NH₃.",
+              "topic": "Výroba amoniaku"
+            },
+            {
+              "prompt": "Proč vyšší tlak podporuje tvorbu NH₃?",
+              "options": [
+                "Protože katalyzátor zvyšuje tlak",
+                "Na straně produktů je méně molů plynu",
+                "Na straně produktů je více molů plynu",
+                "Protože tlak mění dusík na kyslík"
+              ],
+              "answer": 1,
+              "explanation": "Rovnováha se posouvá ke straně s menším počtem molů plynu.",
+              "topic": "Výroba amoniaku"
+            },
+            {
+              "prompt": "Jakou funkci má železný katalyzátor při syntéze amoniaku?",
+              "options": [
+                "Posouvá rovnováhu k produktům",
+                "Zvyšuje rychlost dosažení rovnováhy",
+                "Zvyšuje rovnovážnou konstantu",
+                "Nahrazuje dusík"
+              ],
+              "answer": 1,
+              "explanation": "Katalyzátor snižuje aktivační bariéru, ale rovnovážné složení nemění.",
+              "topic": "Výroba amoniaku"
+            }
+          ]
         },
         {
           "title": "Hutnictví a výroba kovů",
@@ -14319,8 +15345,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Průmyslová chemie převádí suroviny na užitečné látky ve velkém měřítku. Při návrhu procesu se sleduje výtěžek, spotřeba energie, bezpečnost, dostupnost surovin a dopad na životní prostředí. Katalyzátory urychlují reakce a umožňují pracovat za mírnějších podmínek. Výroba amoniaku (Haberův–Boschův proces) vychází z rovnovážné reakce N₂+3H₂⇌2NH₃.",
-          "examples": "Ve vyčíslené rovnici N₂+3H₂⇌2NH₃ odpovídá 1 mol dusíku třem molům vodíku a vzniknou 2 moly amoniaku. Průmyslové podmínky volí kompromis mezi rovnovážným výtěžkem, rychlostí reakce a náklady."
+          "theory": "Hutnictví získává kovy z rud a upravuje jejich vlastnosti. Železo se ve vysoké peci získává redukcí oxidů železa oxidem uhelnatým a uhlíkem; vápenec pomáhá vázat hlušinu do strusky. Hliník se vyrábí elektrolýzou oxidu hlinitého rozpuštěného v roztaveném kryolitu, protože Al₂O₃ má vysokou teplotu tání. Získané kovy se dále čistí a legují.",
+          "examples": "Zjednodušená redukce oxidu železitého: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Z 1 mol Fe₂O₃ vzniknou 2 mol Fe.",
+          "questions": [
+            {
+              "prompt": "Jakou roli má oxid uhelnatý ve vysoké peci?",
+              "options": [
+                "Slouží pouze jako chladivo",
+                "Redukuje oxidy železa",
+                "Je hlavním produktem železa",
+                "Zvyšuje obsah kyslíku v rudě"
+              ],
+              "answer": 1,
+              "explanation": "CO odnímá kyslík z oxidů železa a oxiduje se na CO₂.",
+              "topic": "Hutnictví a výroba kovů"
+            },
+            {
+              "prompt": "Proč se při výrobě hliníku používá kryolit?",
+              "options": [
+                "Snižuje teplotu tání elektrolytické směsi",
+                "Zvyšuje protonové číslo hliníku",
+                "Přeměňuje hliník na železo",
+                "Je zdrojem uhlíku"
+              ],
+              "answer": 0,
+              "explanation": "Kryolit umožňuje elektrolýzu při nižší teplotě než samotný Al₂O₃.",
+              "topic": "Hutnictví a výroba kovů"
+            },
+            {
+              "prompt": "Kolik molů Fe vznikne z 2 mol Fe₂O₃ podle Fe₂O₃ + 3CO → 2Fe + 3CO₂?",
+              "options": [
+                "2 mol",
+                "4 mol",
+                "6 mol",
+                "1 mol"
+              ],
+              "answer": 1,
+              "explanation": "Poměr Fe₂O₃ : Fe je 1 : 2, proto vzniknou 4 mol Fe.",
+              "topic": "Hutnictví a výroba kovů"
+            }
+          ]
         },
         {
           "title": "Sklo, keramika a cement",
@@ -14328,8 +15392,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Průmyslová chemie převádí suroviny na užitečné látky ve velkém měřítku. Při návrhu procesu se sleduje výtěžek, spotřeba energie, bezpečnost, dostupnost surovin a dopad na životní prostředí. Katalyzátory urychlují reakce a umožňují pracovat za mírnějších podmínek. Výroba amoniaku (Haberův–Boschův proces) vychází z rovnovážné reakce N₂+3H₂⇌2NH₃.",
-          "examples": "Ve vyčíslené rovnici N₂+3H₂⇌2NH₃ odpovídá 1 mol dusíku třem molům vodíku a vzniknou 2 moly amoniaku. Průmyslové podmínky volí kompromis mezi rovnovážným výtěžkem, rychlostí reakce a náklady."
+          "theory": "Sklo je amorfní anorganický materiál, jehož běžným základem je oxid křemičitý; přísady, například Na₂O a CaO, upravují teplotu zpracování a vlastnosti. Keramika vzniká tvarováním a výpalem anorganických nekovových surovin, často jílu. Cement je hydraulické pojivo: po smíchání s vodou hydratuje a tuhne. Beton vzniká smícháním cementu, vody a kameniva.",
+          "examples": "Při výrobě běžného sodnovápenatého skla se používá SiO₂, Na₂CO₃ a CaCO₃. Přísady umožňují snížit teplotu tavení a upravit chemickou odolnost výsledného skla.",
+          "questions": [
+            {
+              "prompt": "Jaký oxid tvoří základ běžného skla?",
+              "options": [
+                "SiO₂",
+                "CO",
+                "NO₂",
+                "SO₂"
+              ],
+              "answer": 0,
+              "explanation": "Oxid křemičitý je hlavní sklotvornou složkou.",
+              "topic": "Sklo, keramika a cement"
+            },
+            {
+              "prompt": "Co je typické pro keramiku?",
+              "options": [
+                "Je vždy kapalná",
+                "Je tvořena pouze čistým železem",
+                "Rozpouští se okamžitě ve vodě",
+                "Vzniká výpalem anorganických nekovových surovin"
+              ],
+              "answer": 3,
+              "explanation": "Keramické výrobky se tvarují a vypalují, čímž získávají pevnou strukturu.",
+              "topic": "Sklo, keramika a cement"
+            },
+            {
+              "prompt": "Co způsobuje tuhnutí cementu po přidání vody?",
+              "options": [
+                "Magnetizace",
+                "Jaderná přeměna",
+                "Hydratační chemické reakce",
+                "Pouhé odpaření veškeré vody"
+              ],
+              "answer": 2,
+              "explanation": "Cementové složky reagují s vodou a vytvářejí pevnou hydratační strukturu.",
+              "topic": "Sklo, keramika a cement"
+            }
+          ]
         },
         {
           "title": "Katalýza v průmyslu",
@@ -14337,8 +15439,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Průmyslová chemie převádí suroviny na užitečné látky ve velkém měřítku. Při návrhu procesu se sleduje výtěžek, spotřeba energie, bezpečnost, dostupnost surovin a dopad na životní prostředí. Katalyzátory urychlují reakce a umožňují pracovat za mírnějších podmínek. Výroba amoniaku (Haberův–Boschův proces) vychází z rovnovážné reakce N₂+3H₂⇌2NH₃.",
-          "examples": "Ve vyčíslené rovnici N₂+3H₂⇌2NH₃ odpovídá 1 mol dusíku třem molům vodíku a vzniknou 2 moly amoniaku. Průmyslové podmínky volí kompromis mezi rovnovážným výtěžkem, rychlostí reakce a náklady."
+          "theory": "Průmyslová katalýza umožňuje rychlejší, selektivnější a často energeticky úspornější výrobu. Heterogenní katalyzátor je v jiné fázi než reaktanty a reakce probíhá na jeho povrchu; homogenní katalyzátor je ve stejné fázi. Příklady jsou železo při syntéze amoniaku, V₂O₅ při výrobě SO₃ a katalyzátory v automobilových katalyzátorech. Katalyzátor může být deaktivován otravami nebo zanesením povrchu.",
+          "examples": "Při syntéze amoniaku se používá pevný železný katalyzátor a plynné reaktanty. Jde tedy o heterogenní katalýzu, protože katalyzátor a reaktanty jsou v různých fázích.",
+          "questions": [
+            {
+              "prompt": "Kdy jde o heterogenní katalýzu?",
+              "options": [
+                "Katalyzátor a reaktanty jsou v různých fázích",
+                "Katalyzátor není přítomen",
+                "Reakce probíhá pouze ve vakuu",
+                "Katalyzátor a reaktanty jsou ve stejné fázi"
+              ],
+              "answer": 0,
+              "explanation": "Heterogenní katalýza probíhá na rozhraní různých fází.",
+              "topic": "Katalýza v průmyslu"
+            },
+            {
+              "prompt": "Jakou funkci má katalyzátor v automobilovém katalyzátoru?",
+              "options": [
+                "Vyrábí palivo z dusíku",
+                "Zastavuje všechny chemické reakce",
+                "Pomáhá přeměňovat škodlivé složky výfukových plynů",
+                "Zvyšuje obsah olova v palivu"
+              ],
+              "answer": 2,
+              "explanation": "Katalytické povrchy podporují přeměnu CO, uhlovodíků a oxidů dusíku na méně škodlivé látky.",
+              "topic": "Katalýza v průmyslu"
+            },
+            {
+              "prompt": "Co může způsobit deaktivaci katalyzátoru?",
+              "options": [
+                "Změna barvy okolní nádoby",
+                "Otrava nebo zanesení aktivního povrchu",
+                "Zvýšení jeho povrchu bez omezení",
+                "Samotná přítomnost produktů vždy"
+              ],
+              "answer": 1,
+              "explanation": "Některé látky se pevně vážou na aktivní místa nebo je fyzicky zakrývají.",
+              "topic": "Katalýza v průmyslu"
+            }
+          ]
         },
         {
           "title": "Chemie životního prostředí",
@@ -14346,8 +15486,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Průmyslová chemie převádí suroviny na užitečné látky ve velkém měřítku. Při návrhu procesu se sleduje výtěžek, spotřeba energie, bezpečnost, dostupnost surovin a dopad na životní prostředí. Katalyzátory urychlují reakce a umožňují pracovat za mírnějších podmínek. Výroba amoniaku (Haberův–Boschův proces) vychází z rovnovážné reakce N₂+3H₂⇌2NH₃.",
-          "examples": "Ve vyčíslené rovnici N₂+3H₂⇌2NH₃ odpovídá 1 mol dusíku třem molům vodíku a vzniknou 2 moly amoniaku. Průmyslové podmínky volí kompromis mezi rovnovážným výtěžkem, rychlostí reakce a náklady."
+          "theory": "Chemie životního prostředí sleduje látky a reakce v ovzduší, vodě a půdě. Mezi významné problémy patří emise skleníkových plynů, kyselé srážky, fotochemický smog, eutrofizace vod a kontaminace toxickými látkami. Znečištění lze omezovat prevencí, čištěním emisí a odpadních vod, šetrným používáním surovin a správným nakládáním s odpady. Důležitá je také analýza koncentrací a osudu látek v prostředí.",
+          "examples": "Odpadní voda obsahuje zvýšené množství fosforečnanů. Po vypuštění do jezera mohou podporovat růst řas; jejich rozklad spotřebovává rozpuštěný kyslík a může ohrozit vodní organismy.",
+          "questions": [
+            {
+              "prompt": "Který jev může způsobit nadbytek dusíku a fosforu ve vodě?",
+              "options": [
+                "Zvýšení salinity na nulu",
+                "Destilaci vody",
+                "Eutrofizaci",
+                "Ozonovou díru přímo v jezeře"
+              ],
+              "answer": 2,
+              "explanation": "Nadbytek živin podporuje růst řas a sinic, tedy eutrofizaci.",
+              "topic": "Chemie životního prostředí"
+            },
+            {
+              "prompt": "Který plyn je významným antropogenním skleníkovým plynem?",
+              "options": [
+                "Ar",
+                "CO₂",
+                "He",
+                "Ne"
+              ],
+              "answer": 1,
+              "explanation": "Oxid uhličitý pohlcuje infračervené záření a přispívá ke skleníkovému efektu.",
+              "topic": "Chemie životního prostředí"
+            },
+            {
+              "prompt": "Co je jedním z účinných způsobů omezení znečištění vod?",
+              "options": [
+                "Čištění odpadních vod před vypuštěním",
+                "Přidávání dalších hnojiv do řek",
+                "Spalování plastů na břehu",
+                "Vypouštění průmyslových odpadů bez kontroly"
+              ],
+              "answer": 0,
+              "explanation": "Čištění odstraňuje nebo snižuje množství znečišťujících látek před vypuštěním.",
+              "topic": "Chemie životního prostředí"
+            }
+          ]
         }
       ]
     },
@@ -14361,8 +15539,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Chemická vazba drží atomy nebo ionty pohromadě. Iontová vazba vzniká elektrostatickým přitahováním opačně nabitých iontů, kovalentní sdílením elektronových párů a kovová kolektivním působením delokalizovaných elektronů. Rozdíl elektronegativit pomáhá odhadnout polaritu vazby, ale hranice mezi typy vazeb nejsou absolutní. Mezimolekulové síly jsou obvykle slabší než chemické vazby a ovlivňují teploty varu či rozpustnost.",
-          "examples": "V molekule H–Cl přitahuje chlor sdílený elektronový pár silněji než vodík, proto je vazba polární: chlor má částečný záporný náboj δ− a vodík δ+. Naopak v molekule Cl₂ jsou oba atomy stejné, vazba je nepolární."
+          "theory": "Organické sloučeniny jsou založeny především na uhlíku, který vytváří kovalentní vazby a řetězce. Uhlík je čtyřvazný; jednoduchá, dvojná a trojná vazba odpovídají různému sdílení elektronových párů. Struktura molekuly určuje její vlastnosti. Polární funkční skupiny zvyšují interakce s polárními rozpouštědly, zatímco dlouhé uhlovodíkové části bývají nepolární a hydrofobní.",
+          "examples": "Ethanol CH₃CH₂OH obsahuje polární hydroxylovou skupinu –OH, díky které se dobře mísí s vodou; dvouuhlíkový řetězec je relativně krátký.",
+          "questions": [
+            {
+              "prompt": "Kolik kovalentních vazeb obvykle vytváří atom uhlíku v běžných organických sloučeninách?",
+              "options": [
+                "4",
+                "1",
+                "2",
+                "3"
+              ],
+              "answer": 0,
+              "explanation": "Uhlík je čtyřvazný a obvykle vytváří čtyři vazebné jednotky.",
+              "topic": "Vazby a struktura organických látek"
+            },
+            {
+              "prompt": "Která funkční skupina je typická pro alkoholy?",
+              "options": [
+                "–OH",
+                "–COOH",
+                "–NH₂",
+                "–CHO"
+              ],
+              "answer": 0,
+              "explanation": "Alkoholy obsahují hydroxylovou skupinu navázanou na uhlíkový zbytek.",
+              "topic": "Vazby a struktura organických látek"
+            },
+            {
+              "prompt": "Proč se ethanol dobře mísí s vodou?",
+              "options": [
+                "Je tvořen pouze nepolárními vazbami",
+                "Obsahuje ionty Na⁺",
+                "Je to kov",
+                "Má polární hydroxylovou skupinu"
+              ],
+              "answer": 3,
+              "explanation": "Skupina –OH může vytvářet vodíkové vazby s molekulami vody.",
+              "topic": "Vazby a struktura organických látek"
+            }
+          ]
         },
         {
           "title": "Alkany a cykloalkany",
@@ -14370,8 +15586,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Uhlovodíky obsahují pouze uhlík a vodík. Alkany mají pouze jednoduché vazby C–C, alkeny alespoň jednu dvojnou vazbu a alkyny alespoň jednu trojnou vazbu. Otevřené acyklické alkany mají obecný vzorec CₙH₂ₙ₊₂. Izomery mají stejný sumární vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Aromatické látky obsahují stabilizovaný konjugovaný systém elektronů.",
-          "examples": "Ethan C₂H₆ je alkan a má pouze jednoduché vazby. Ethen C₂H₄ obsahuje dvojnou vazbu a může podléhat adičním reakcím. Ethen reaguje s bromem za vzniku 1,2-dibromethanu; odbarvení bromové vody je klasický důkaz dvojné vazby."
+          "theory": "Alkany jsou nasycené acyklické uhlovodíky s obecným vzorcem CₙH₂ₙ₊₂. Obsahují pouze jednoduché vazby C–C a C–H. Cykloalkany mají uhlíkový kruh a pro jeden kruh obecný vzorec CₙH₂ₙ. Alkany jsou málo reaktivní, typické reakce jsou spalování a radikálová substituce, například halogenace za vhodných podmínek.",
+          "examples": "Pro alkan s pěti uhlíky je n = 5, takže vzorec je C₅H₁₂ (pentan). Úplné spalování: C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O.",
+          "questions": [
+            {
+              "prompt": "Jaký je obecný vzorec acyklických alkanů?",
+              "options": [
+                "CₙH₂ₙ",
+                "CₙH₂ₙ₊₂",
+                "CₙH₂ₙ₋₂",
+                "CₙHₙ"
+              ],
+              "answer": 1,
+              "explanation": "Acyklické nasycené alkany mají vzorec CₙH₂ₙ₊₂.",
+              "topic": "Alkany a cykloalkany"
+            },
+            {
+              "prompt": "Jaký molekulový vzorec má propan?",
+              "options": [
+                "C₃H₈",
+                "C₂H₆",
+                "C₄H₁₀",
+                "C₃H₆"
+              ],
+              "answer": 0,
+              "explanation": "Pro n = 3: C₃H₂·₃₊₂ = C₃H₈.",
+              "topic": "Alkany a cykloalkany"
+            },
+            {
+              "prompt": "Který typ reakce je typický pro alkany?",
+              "options": [
+                "Polymerace dvojné vazby",
+                "Neutralizace",
+                "Elektrofilní adice na dvojnou vazbu",
+                "Radikálová substituce"
+              ],
+              "answer": 3,
+              "explanation": "Alkany mohou podléhat radikálové substituci, například halogenaci.",
+              "topic": "Alkany a cykloalkany"
+            }
+          ]
         },
         {
           "title": "Alkeny a alkyny",
@@ -14379,8 +15633,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Uhlovodíky obsahují pouze uhlík a vodík. Alkany mají pouze jednoduché vazby C–C, alkeny alespoň jednu dvojnou vazbu a alkyny alespoň jednu trojnou vazbu. Otevřené acyklické alkany mají obecný vzorec CₙH₂ₙ₊₂. Izomery mají stejný sumární vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Aromatické látky obsahují stabilizovaný konjugovaný systém elektronů.",
-          "examples": "Ethan C₂H₆ je alkan a má pouze jednoduché vazby. Ethen C₂H₄ obsahuje dvojnou vazbu a může podléhat adičním reakcím. Ethen reaguje s bromem za vzniku 1,2-dibromethanu; odbarvení bromové vody je klasický důkaz dvojné vazby."
+          "theory": "Alkeny jsou nenasycené uhlovodíky obsahující alespoň jednu dvojnou vazbu C=C; pro acyklické monoalkeny platí CₙH₂ₙ. Alkyny obsahují trojnou vazbu C≡C; pro acyklické monoalkyny platí CₙH₂ₙ₋₂. Typickou reakcí je adice na násobnou vazbu, například hydrogenace nebo halogenace. Ethen a propen jsou důležité suroviny pro výrobu polymerů.",
+          "examples": "Ethen reaguje s bromem adicí: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. Bromová voda se tím odbarví, což lze využít jako důkaz násobné vazby.",
+          "questions": [
+            {
+              "prompt": "Která vazba je charakteristická pro alkeny?",
+              "options": [
+                "C=C dvojná",
+                "C≡C trojná",
+                "Iontová vazba",
+                "C–C jednoduchá"
+              ],
+              "answer": 0,
+              "explanation": "Alkeny obsahují alespoň jednu dvojnou vazbu uhlík–uhlík.",
+              "topic": "Alkeny a alkyny"
+            },
+            {
+              "prompt": "Jaký je vzorec ethynu (acetylenu)?",
+              "options": [
+                "C₂H₆",
+                "CH₄",
+                "C₂H₂",
+                "C₂H₄"
+              ],
+              "answer": 2,
+              "explanation": "Ethyn je nejjednodušší alkyn s trojnou vazbou: C₂H₂.",
+              "topic": "Alkeny a alkyny"
+            },
+            {
+              "prompt": "Co se pozoruje při adici bromu na ethen?",
+              "options": [
+                "Roztok zmodrá",
+                "Bromová voda se odbarví",
+                "Vznikne kovová měď",
+                "Vzniká amoniak"
+              ],
+              "answer": 1,
+              "explanation": "Brom se spotřebovává při adici na dvojnou vazbu a jeho zbarvení mizí.",
+              "topic": "Alkeny a alkyny"
+            }
+          ]
         },
         {
           "title": "Aromatické uhlovodíky",
@@ -14388,8 +15680,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Uhlovodíky obsahují pouze uhlík a vodík. Alkany mají pouze jednoduché vazby C–C, alkeny alespoň jednu dvojnou vazbu a alkyny alespoň jednu trojnou vazbu. Otevřené acyklické alkany mají obecný vzorec CₙH₂ₙ₊₂. Izomery mají stejný sumární vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Aromatické látky obsahují stabilizovaný konjugovaný systém elektronů.",
-          "examples": "Ethan C₂H₆ je alkan a má pouze jednoduché vazby. Ethen C₂H₄ obsahuje dvojnou vazbu a může podléhat adičním reakcím. Ethen reaguje s bromem za vzniku 1,2-dibromethanu; odbarvení bromové vody je klasický důkaz dvojné vazby."
+          "theory": "Aromatické uhlovodíky obsahují stabilizovaný konjugovaný π-systém; nejznámějším příkladem je benzen C₆H₆. U benzenu jsou elektrony delokalizované nad a pod rovinou kruhu, takže vazby C–C jsou rovnocenné. Typickou reakcí je elektrofilní aromatická substituce, která zachovává aromatický systém. Benzen je toxický a karcinogenní, proto se s ním zachází jako s nebezpečnou látkou.",
+          "examples": "Při nitraci benzenu se jeden vodík v kruhu nahradí skupinou –NO₂; vzniká nitrobenzen. Jde o substituci, nikoli o adici, protože aromatický systém zůstává zachován.",
+          "questions": [
+            {
+              "prompt": "Jaký je molekulový vzorec benzenu?",
+              "options": [
+                "C₆H₁₄",
+                "C₅H₆",
+                "C₆H₆",
+                "C₆H₁₂"
+              ],
+              "answer": 2,
+              "explanation": "Benzen má šest uhlíků a šest vodíků.",
+              "topic": "Aromatické uhlovodíky"
+            },
+            {
+              "prompt": "Jaký typ reakce je pro benzen typický?",
+              "options": [
+                "Neutralizace",
+                "Elektrofilní aromatická substituce",
+                "Radikálová polymerace",
+                "Hydrolýza esteru"
+              ],
+              "answer": 1,
+              "explanation": "Substituce zachovává aromatický systém a je typická pro benzen.",
+              "topic": "Aromatické uhlovodíky"
+            },
+            {
+              "prompt": "Proč je benzen zdravotně nebezpečný?",
+              "options": [
+                "Je karcinogenní",
+                "Je to neškodný vzácný plyn",
+                "Je to vitamin",
+                "Je nerozpustný ve všech látkách a neškodný"
+              ],
+              "answer": 0,
+              "explanation": "Benzen je prokázaný karcinogen a jeho expozici je nutné minimalizovat.",
+              "topic": "Aromatické uhlovodíky"
+            }
+          ]
         },
         {
           "title": "Izomerie",
@@ -14397,8 +15727,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Uhlovodíky obsahují pouze uhlík a vodík. Alkany mají pouze jednoduché vazby C–C, alkeny alespoň jednu dvojnou vazbu a alkyny alespoň jednu trojnou vazbu. Otevřené acyklické alkany mají obecný vzorec CₙH₂ₙ₊₂. Izomery mají stejný sumární vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Aromatické látky obsahují stabilizovaný konjugovaný systém elektronů.",
-          "examples": "Ethan C₂H₆ je alkan a má pouze jednoduché vazby. Ethen C₂H₄ obsahuje dvojnou vazbu a může podléhat adičním reakcím. Ethen reaguje s bromem za vzniku 1,2-dibromethanu; odbarvení bromové vody je klasický důkaz dvojné vazby."
+          "theory": "Izomery mají stejný sumární (molekulový) vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Konstituční izomery se liší propojením atomů; stereoisomery mají stejné propojení, ale jiné prostorové uspořádání. Patří sem například geometrická cis-trans (E/Z) izomerie a optická izomerie. Izomery mohou mít odlišné fyzikální i chemické vlastnosti.",
+          "examples": "Ethanol a dimethylether mají stejný sumární vzorec C₂H₆O, ale jiné propojení atomů: CH₃CH₂OH versus CH₃OCH₃. Jsou konstitučními izomery.",
+          "questions": [
+            {
+              "prompt": "Co mají izomery společné?",
+              "options": [
+                "Stejný název",
+                "Stejný sumární vzorec",
+                "Vždy stejnou strukturu",
+                "Vždy stejné vlastnosti"
+              ],
+              "answer": 1,
+              "explanation": "Izomery mají stejné složení, ale odlišné uspořádání atomů.",
+              "topic": "Izomerie"
+            },
+            {
+              "prompt": "Ethanol a dimethylether jsou příkladem:",
+              "options": [
+                "Konstitučních izomerů",
+                "Izotopů",
+                "Stejné látky pod dvěma názvy",
+                "Enantiomerů"
+              ],
+              "answer": 0,
+              "explanation": "Mají vzorec C₂H₆O, ale rozdílné propojení atomů.",
+              "topic": "Izomerie"
+            },
+            {
+              "prompt": "Kdy může vznikat cis-trans izomerie?",
+              "options": [
+                "Pouze u vzácných plynů",
+                "U každé jednoduché vazby bez omezení",
+                "Pouze v iontových krystalech",
+                "Při omezené rotaci, například kolem dvojné vazby"
+              ],
+              "answer": 3,
+              "explanation": "Dvojná vazba omezuje rotaci a umožňuje odlišné prostorové uspořádání substituentů.",
+              "topic": "Izomerie"
+            }
+          ]
         },
         {
           "title": "Základní reakce uhlovodíků",
@@ -14406,8 +15774,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Uhlovodíky obsahují pouze uhlík a vodík. Alkany mají pouze jednoduché vazby C–C, alkeny alespoň jednu dvojnou vazbu a alkyny alespoň jednu trojnou vazbu. Otevřené acyklické alkany mají obecný vzorec CₙH₂ₙ₊₂. Izomery mají stejný sumární vzorec, ale odlišné uspořádání atomů nebo prostorové uspořádání. Aromatické látky obsahují stabilizovaný konjugovaný systém elektronů.",
-          "examples": "Ethan C₂H₆ je alkan a má pouze jednoduché vazby. Ethen C₂H₄ obsahuje dvojnou vazbu a může podléhat adičním reakcím. Ethen reaguje s bromem za vzniku 1,2-dibromethanu; odbarvení bromové vody je klasický důkaz dvojné vazby."
+          "theory": "Uhlovodíky podléhají několika typům reakcí. Alkeny a alkyny často reagují adicí na násobnou vazbu; alkany mohou podléhat substituci; uhlovodíky se spalují na oxid uhličitý a vodu při dostatku kyslíku, při nedostatku kyslíku může vznikat CO nebo uhlík. Aromatické uhlovodíky typicky podléhají substituci. Typ reakce závisí na struktuře a podmínkách.",
+          "examples": "Úplné spalování propanu: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Rovnice je vyčíslená: 3 atomy C, 8 atomů H a 10 atomů O na obou stranách.",
+          "questions": [
+            {
+              "prompt": "Jaký produkt vzniká při úplném spalování uhlovodíku?",
+              "options": [
+                "CO₂ a H₂O",
+                "Pouze CO",
+                "NH₃ a H₂",
+                "NaCl a H₂O"
+              ],
+              "answer": 0,
+              "explanation": "Při úplném spalování v dostatku kyslíku vzniká oxid uhličitý a voda.",
+              "topic": "Základní reakce uhlovodíků"
+            },
+            {
+              "prompt": "Jaký typ reakce probíhá při přidání H₂ na dvojnou vazbu alkenu?",
+              "options": [
+                "Substituce",
+                "Polymerace vždy",
+                "Neutralizace",
+                "Adice"
+              ],
+              "answer": 3,
+              "explanation": "Vodík se aduje na uhlíky dvojné vazby a vzniká alkan.",
+              "topic": "Základní reakce uhlovodíků"
+            },
+            {
+              "prompt": "Který produkt může vznikat při nedokonalém spalování uhlovodíků?",
+              "options": [
+                "HCl",
+                "CaCO₃",
+                "CO",
+                "NaOH"
+              ],
+              "answer": 2,
+              "explanation": "Při nedostatku kyslíku může vznikat toxický oxid uhelnatý.",
+              "topic": "Základní reakce uhlovodíků"
+            }
+          ]
         }
       ]
     },
@@ -14421,8 +15827,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Vlastnosti prvků souvisejí s jejich polohou v periodické tabulce a elektronovou konfigurací. Prvky ve stejné skupině mají podobné valenční uspořádání, a proto často podobné chemické vlastnosti. Alkalické kovy jsou velmi reaktivní, halogeny tvoří často anionty −1 a vzácné plyny jsou za běžných podmínek málo reaktivní. Přechodné kovy mívají více oxidačních čísel a často tvoří barevné sloučeniny.",
-          "examples": "Sodík reaguje s vodou za vzniku hydroxidu sodného a vodíku: 2Na+2H₂O→2NaOH+H₂. Rovnice je vyčíslená: na obou stranách jsou 2 Na, 4 H a 2 O. Reakce je prudká, proto se neprovádí jako domácí pokus."
+          "theory": "Halogenderiváty jsou organické sloučeniny, v nichž je jeden nebo více vodíků uhlovodíku nahrazen atomem halogenu (F, Cl, Br, I). Vazba C–X je polární. Mohou reagovat nukleofilní substitucí nebo eliminací; průběh závisí na struktuře substrátu, nukleofilu a podmínkách. Některé halogenderiváty se používají jako rozpouštědla nebo suroviny, jiné poškozují ozonovou vrstvu či jsou toxické.",
+          "examples": "Chlorethan může reagovat s hydroxidovým iontem ve vodném prostředí substitucí: C₂H₅Cl + OH⁻ → C₂H₅OH + Cl⁻. Chlor je nahrazen skupinou –OH.",
+          "questions": [
+            {
+              "prompt": "Co je halogenderivát?",
+              "options": [
+                "Sloučenina obsahující pouze sodík",
+                "Směs vody a soli",
+                "Čistý halogen",
+                "Uhlovodík s jedním či více halogeny místo vodíku"
+              ],
+              "answer": 3,
+              "explanation": "Halogenderiváty vznikají náhradou vodíku v uhlovodíku halogenem.",
+              "topic": "Halogenderiváty"
+            },
+            {
+              "prompt": "Co vznikne substitucí chlorethanu hydroxidovým iontem ve vodě?",
+              "options": [
+                "Benzen",
+                "Amoniak",
+                "Ethanol",
+                "Ethen vždy"
+              ],
+              "answer": 2,
+              "explanation": "Hydroxidový ion nahradí chlor a vzniká ethanol.",
+              "topic": "Halogenderiváty"
+            },
+            {
+              "prompt": "Který atom je halogen?",
+              "options": [
+                "Dusík",
+                "Chlor",
+                "Uhlík",
+                "Křemík"
+              ],
+              "answer": 1,
+              "explanation": "Chlor je prvek 17. skupiny a patří mezi halogeny.",
+              "topic": "Halogenderiváty"
+            }
+          ]
         },
         {
           "title": "Alkoholy a fenoly",
@@ -14430,8 +15874,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Deriváty uhlovodíků vznikají nahrazením vodíku nebo změnou funkční skupiny. Halogenderiváty obsahují vazbu C–X, alkoholy skupinu –OH navázanou na nasycený uhlík, aldehydy skupinu –CHO, ketony karbonyl uvnitř řetězce a karboxylové kyseliny skupinu –COOH. Estery vznikají reakcí kyseliny s alkoholem. Funkční skupina významně ovlivňuje polaritu, rozpustnost i reaktivitu.",
-          "examples": "Ethanol CH₃CH₂OH je alkohol. Oxidací může za vhodných podmínek vznikat ethanal CH₃CHO a dále kyselina ethanová CH₃COOH. Jde o postupné změny funkční skupiny a oxidačního stupně uhlíku."
+          "theory": "Alkoholy obsahují hydroxylovou skupinu –OH navázanou na nasycený uhlíkový atom; fenoly mají –OH přímo navázanou na aromatické jádro. Nižší alkoholy, například methanol a ethanol, jsou polární a mísitelné s vodou. Methanol je prudce toxický. Alkoholy mohou oxidovat, dehydratovat nebo esterifikovat; fenoly jsou díky stabilizaci fenolátového aniontu slabě kyselé.",
+          "examples": "Ethanol se oxiduje na ethanal a při další oxidaci na kyselinu ethanovou. Zjednodušeně: CH₃CH₂OH + [O] → CH₃CHO + H₂O.",
+          "questions": [
+            {
+              "prompt": "Jak se liší fenol od běžného alkoholu?",
+              "options": [
+                "Alkohol vždy obsahuje halogen",
+                "Fenol je vždy plyn",
+                "Fenol má –OH přímo na aromatickém jádře",
+                "Fenol neobsahuje kyslík"
+              ],
+              "answer": 2,
+              "explanation": "Rozhodující je přímá vazba hydroxylové skupiny na aromatický kruh.",
+              "topic": "Alkoholy a fenoly"
+            },
+            {
+              "prompt": "Který alkohol je zvlášť toxický a může způsobit oslepnutí?",
+              "options": [
+                "Sorbitol",
+                "Methanol",
+                "Glycerol",
+                "Ethanol v každém množství"
+              ],
+              "answer": 1,
+              "explanation": "Methanol se v organismu metabolizuje na toxické látky, které mohou vážně poškodit zrak.",
+              "topic": "Alkoholy a fenoly"
+            },
+            {
+              "prompt": "Jaký produkt vzniká mírnou oxidací primárního alkoholu?",
+              "options": [
+                "Aldehyd",
+                "Alkan",
+                "Sůl chloridu",
+                "Polymer vždy"
+              ],
+              "answer": 0,
+              "explanation": "Primární alkohol se při mírné oxidaci mění na aldehyd.",
+              "topic": "Alkoholy a fenoly"
+            }
+          ]
         },
         {
           "title": "Ethery",
@@ -14439,8 +15921,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Deriváty uhlovodíků vznikají nahrazením vodíku nebo změnou funkční skupiny. Halogenderiváty obsahují vazbu C–X, alkoholy skupinu –OH navázanou na nasycený uhlík, aldehydy skupinu –CHO, ketony karbonyl uvnitř řetězce a karboxylové kyseliny skupinu –COOH. Estery vznikají reakcí kyseliny s alkoholem. Funkční skupina významně ovlivňuje polaritu, rozpustnost i reaktivitu.",
-          "examples": "Ethanol CH₃CH₂OH je alkohol. Oxidací může za vhodných podmínek vznikat ethanal CH₃CHO a dále kyselina ethanová CH₃COOH. Jde o postupné změny funkční skupiny a oxidačního stupně uhlíku."
+          "theory": "Ethery mají funkční skupinu R–O–R′, tedy atom kyslíku mezi dvěma uhlíkovými zbytky. Jsou méně polární než odpovídající alkoholy a nemohou mezi sebou vytvářet vodíkové vazby jako donory, proto mají často nižší teploty varu než izomerní alkoholy. Diethylether se historicky používal jako anestetikum a je velmi těkavý a hořlavý.",
+          "examples": "Diethylether má strukturu CH₃CH₂–O–CH₂CH₃. Kyslík spojuje dvě ethylové skupiny; funkční skupina je etherová vazba C–O–C.",
+          "questions": [
+            {
+              "prompt": "Jakou funkční skupinu mají ethery?",
+              "options": [
+                "R–CHO",
+                "R–O–R′",
+                "R–OH",
+                "R–COOH"
+              ],
+              "answer": 1,
+              "explanation": "Ether obsahuje kyslík mezi dvěma uhlíkovými zbytky.",
+              "topic": "Ethery"
+            },
+            {
+              "prompt": "Proč mají ethery často nižší teplotu varu než izomerní alkoholy?",
+              "options": [
+                "Nemohou mezi sebou tvořit vodíkové vazby jako donory",
+                "Mají vždy větší molární hmotnost",
+                "Jsou iontové",
+                "Obsahují kovové vazby"
+              ],
+              "answer": 0,
+              "explanation": "Alkoholy tvoří mezi molekulami vodíkové vazby, ethery nikoli jako donory.",
+              "topic": "Ethery"
+            },
+            {
+              "prompt": "Které tvrzení o diethyletheru je správné?",
+              "options": [
+                "Je nehořlavá pevná látka",
+                "Je to vzácný plyn",
+                "Je to silná minerální kyselina",
+                "Je těkavý a hořlavý"
+              ],
+              "answer": 3,
+              "explanation": "Diethylether je velmi těkavá a hořlavá kapalina.",
+              "topic": "Ethery"
+            }
+          ]
         },
         {
           "title": "Aldehydy a ketony",
@@ -14448,8 +15968,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Deriváty uhlovodíků vznikají nahrazením vodíku nebo změnou funkční skupiny. Halogenderiváty obsahují vazbu C–X, alkoholy skupinu –OH navázanou na nasycený uhlík, aldehydy skupinu –CHO, ketony karbonyl uvnitř řetězce a karboxylové kyseliny skupinu –COOH. Estery vznikají reakcí kyseliny s alkoholem. Funkční skupina významně ovlivňuje polaritu, rozpustnost i reaktivitu.",
-          "examples": "Ethanol CH₃CH₂OH je alkohol. Oxidací může za vhodných podmínek vznikat ethanal CH₃CHO a dále kyselina ethanová CH₃COOH. Jde o postupné změny funkční skupiny a oxidačního stupně uhlíku."
+          "theory": "Aldehydy a ketony obsahují karbonylovou skupinu C=O. U aldehydů je karbonylový uhlík na konci řetězce a váže alespoň jeden vodík (–CHO); u ketonů je uvnitř řetězce mezi dvěma uhlíkovými zbytky. Aldehydy se mohou oxidovat na karboxylové kyseliny, ketony se za mírných podmínek oxidují obtížněji. Obě skupiny mohou podléhat nukleofilní adici.",
+          "examples": "Ethanal CH₃CHO se oxiduje na kyselinu ethanovou CH₃COOH. Karbonylová skupina aldehydu se při oxidaci mění na karboxylovou skupinu.",
+          "questions": [
+            {
+              "prompt": "Která funkční skupina je typická pro aldehydy?",
+              "options": [
+                "–CHO",
+                "–OH",
+                "–COO–",
+                "–NH₂"
+              ],
+              "answer": 0,
+              "explanation": "Aldehyd má koncovou skupinu –CHO.",
+              "topic": "Aldehydy a ketony"
+            },
+            {
+              "prompt": "Jaký je rozdíl mezi aldehydem a ketonem?",
+              "options": [
+                "Keton neobsahuje kyslík",
+                "Aldehyd vždy obsahuje dusík",
+                "Jsou to stejné funkční skupiny",
+                "Aldehyd má karbonyl na konci řetězce, keton uvnitř"
+              ],
+              "answer": 3,
+              "explanation": "Poloha karbonylové skupiny odlišuje aldehydy a ketony.",
+              "topic": "Aldehydy a ketony"
+            },
+            {
+              "prompt": "Na jakou skupinu se může oxidovat aldehyd?",
+              "options": [
+                "Halogen",
+                "Ether bez další změny",
+                "Karboxylovou kyselinu",
+                "Alkanovou skupinu"
+              ],
+              "answer": 2,
+              "explanation": "Aldehydy se oxidují na karboxylové kyseliny.",
+              "topic": "Aldehydy a ketony"
+            }
+          ]
         },
         {
           "title": "Karboxylové kyseliny a estery",
@@ -14457,8 +16015,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Chemické názvosloví převádí mezi názvem látky a jejím vzorcem. Oxidační číslo je formální účetní náboj atomu ve sloučenině; součet oxidačních čísel odpovídá celkovému náboji částice. U neutrální sloučeniny je součet nula. Při vyčíslování rovnic se upravují koeficienty před vzorci tak, aby byl počet atomů každého prvku na obou stranách stejný; vzorce látek se nemění.",
-          "examples": "Oxid železitý má železo v oxidačním čísle +III a kyslík −II. Nejmenší společný násobek 3 a 2 je 6, proto vzorec je Fe₂O₃. Kontrola: 2·(+3)+3·(−2)=0."
+          "theory": "Karboxylové kyseliny obsahují skupinu –COOH a mohou odštěpit proton, proto se chovají jako kyseliny. Jejich soli se nazývají karboxyláty. Estery mají skupinu –COO– mezi uhlíkovými zbytky a vznikají například esterifikací kyseliny alkoholem za odštěpení vody. Mnohé estery mají charakteristické vůně; tuky jsou triestery glycerolu a vyšších mastných kyselin.",
+          "examples": "Esterifikace kyseliny ethanové ethanolem: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Produktem je ethyl-ethanoát (ethylacetát) a voda.",
+          "questions": [
+            {
+              "prompt": "Která funkční skupina je typická pro karboxylové kyseliny?",
+              "options": [
+                "–CHO",
+                "–O–",
+                "–NH₂",
+                "–COOH"
+              ],
+              "answer": 3,
+              "explanation": "Karboxylová skupina –COOH určuje kyselý charakter těchto látek.",
+              "topic": "Karboxylové kyseliny a estery"
+            },
+            {
+              "prompt": "Jaké látky reagují při běžné esterifikaci?",
+              "options": [
+                "Sůl a kov vždy",
+                "Voda a kyslík",
+                "Karboxylová kyselina a alkohol",
+                "Alkan a vzácný plyn"
+              ],
+              "answer": 2,
+              "explanation": "Esterifikací kyseliny s alkoholem vzniká ester a voda.",
+              "topic": "Karboxylové kyseliny a estery"
+            },
+            {
+              "prompt": "Jaké produkty vzniknou z kyseliny ethanové a ethanolu při esterifikaci?",
+              "options": [
+                "Chlorid sodný a vodík",
+                "Ethyl-ethanoát a voda",
+                "Ethan a kyslík",
+                "Methanol a CO₂"
+              ],
+              "answer": 1,
+              "explanation": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+              "topic": "Karboxylové kyseliny a estery"
+            }
+          ]
         },
         {
           "title": "Aminy a amidy",
@@ -14466,8 +16062,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Deriváty uhlovodíků vznikají nahrazením vodíku nebo změnou funkční skupiny. Halogenderiváty obsahují vazbu C–X, alkoholy skupinu –OH navázanou na nasycený uhlík, aldehydy skupinu –CHO, ketony karbonyl uvnitř řetězce a karboxylové kyseliny skupinu –COOH. Estery vznikají reakcí kyseliny s alkoholem. Funkční skupina významně ovlivňuje polaritu, rozpustnost i reaktivitu.",
-          "examples": "Ethanol CH₃CH₂OH je alkohol. Oxidací může za vhodných podmínek vznikat ethanal CH₃CHO a dále kyselina ethanová CH₃COOH. Jde o postupné změny funkční skupiny a oxidačního stupně uhlíku."
+          "theory": "Aminy jsou deriváty amoniaku, v nichž je jeden nebo více vodíků nahrazen uhlíkovými zbytky; dusík má volný elektronový pár, proto jsou mnohé aminy zásadité. Amidy obsahují karbonylovou skupinu navázanou na dusík (–CONH₂, –CONHR nebo –CONR₂). Peptidová vazba v bílkovinách je amidová vazba. Vlastnosti aminů a amidů se výrazně liší podle struktury a prostředí.",
+          "examples": "Methylamin CH₃NH₂ je slabá zásada. Ve vodě může přijmout proton: CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻.",
+          "questions": [
+            {
+              "prompt": "Proč jsou mnohé aminy zásadité?",
+              "options": [
+                "Jsou tvořeny pouze uhlíkem",
+                "Nemohou reagovat s vodou",
+                "Dusík má volný elektronový pár, kterým může přijmout proton",
+                "Obsahují vždy hydroxidový ion"
+              ],
+              "answer": 2,
+              "explanation": "Volný elektronový pár na dusíku umožňuje vazbu protonu.",
+              "topic": "Aminy a amidy"
+            },
+            {
+              "prompt": "Která skupina je typická pro amidy?",
+              "options": [
+                "–CHO",
+                "–CONH₂",
+                "–COOH",
+                "–OH"
+              ],
+              "answer": 1,
+              "explanation": "Amidy obsahují karbonylovou skupinu přímo navázanou na dusík.",
+              "topic": "Aminy a amidy"
+            },
+            {
+              "prompt": "Jaký typ vazby spojuje aminokyseliny v bílkovinách?",
+              "options": [
+                "Peptidová (amidová)",
+                "Iontová mezi všemi atomy",
+                "Kovová",
+                "Halogenová"
+              ],
+              "answer": 0,
+              "explanation": "Peptidová vazba je amidová vazba vzniklá mezi karboxylovou a aminoskupinou.",
+              "topic": "Aminy a amidy"
+            }
+          ]
         }
       ]
     },
@@ -14481,8 +16115,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Biochemie zkoumá chemické látky živých organismů. Sacharidy slouží jako zdroj energie i stavební látky, lipidy ukládají energii a tvoří membrány, bílkoviny jsou polymery aminokyselin a plní strukturální i katalytické funkce. Nukleové kyseliny uchovávají a přenášejí genetickou informaci. Enzymy jsou biologické katalyzátory, jejichž činnost závisí na teplotě, pH a struktuře aktivního místa.",
-          "examples": "Škrob je polysacharid složený z jednotek glukózy. Při trávení se enzymaticky štěpí na menší sacharidy a nakonec na glukózu, kterou buňky využívají v buněčném dýchání. Enzym reakci urychluje, ale v celkové bilanci se nespotřebovává."
+          "theory": "Sacharidy jsou organické látky tvořené hlavně uhlíkem, vodíkem a kyslíkem. Monosacharidy jsou jednoduché cukry, například glukóza a fruktóza; disacharidy vznikají spojením dvou monosacharidů, například sacharóza; polysacharidy jsou dlouhé řetězce, například škrob, glykogen a celulóza. Glukóza je důležitým zdrojem energie, škrob zásobní látkou rostlin a celulóza stavební složkou rostlinných buněčných stěn.",
+          "examples": "Sacharóza se skládá z glukózy a fruktózy. Při hydrolýze jedné molekuly sacharózy vzniká jedna molekula glukózy a jedna molekula fruktózy.",
+          "questions": [
+            {
+              "prompt": "Který sacharid je monosacharid?",
+              "options": [
+                "Celulóza",
+                "Glukóza",
+                "Sacharóza",
+                "Škrob"
+              ],
+              "answer": 1,
+              "explanation": "Glukóza je jednoduchý cukr, který se již hydrolýzou na menší sacharidové jednotky nerozkládá.",
+              "topic": "Sacharidy"
+            },
+            {
+              "prompt": "Jakou zásobní funkci má škrob?",
+              "options": [
+                "Zásobní polysacharid rostlin",
+                "Stavební látka živočišných kostí",
+                "Hlavní složka DNA",
+                "Enzym pro trávení tuků"
+              ],
+              "answer": 0,
+              "explanation": "Rostliny ukládají energii ve formě škrobu.",
+              "topic": "Sacharidy"
+            },
+            {
+              "prompt": "Z jakých monosacharidů vzniká sacharóza?",
+              "options": [
+                "Dvou molekul aminokyselin",
+                "Glukózy a glycerolu",
+                "Ribózy a fosfátu",
+                "Glukózy a fruktózy"
+              ],
+              "answer": 3,
+              "explanation": "Sacharóza je disacharid složený z glukózy a fruktózy.",
+              "topic": "Sacharidy"
+            }
+          ]
         },
         {
           "title": "Lipidy",
@@ -14490,8 +16162,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Biochemie zkoumá chemické látky živých organismů. Sacharidy slouží jako zdroj energie i stavební látky, lipidy ukládají energii a tvoří membrány, bílkoviny jsou polymery aminokyselin a plní strukturální i katalytické funkce. Nukleové kyseliny uchovávají a přenášejí genetickou informaci. Enzymy jsou biologické katalyzátory, jejichž činnost závisí na teplotě, pH a struktuře aktivního místa.",
-          "examples": "Škrob je polysacharid složený z jednotek glukózy. Při trávení se enzymaticky štěpí na menší sacharidy a nakonec na glukózu, kterou buňky využívají v buněčném dýchání. Enzym reakci urychluje, ale v celkové bilanci se nespotřebovává."
+          "theory": "Lipidy jsou různorodá skupina převážně hydrofobních látek. Triacylglyceroly (tuky a oleje) jsou estery glycerolu a tří mastných kyselin; slouží jako zásobárna energie a tepelná izolace. Fosfolipidy jsou základní složkou buněčných membrán, protože mají hydrofilní hlavičku a hydrofobní řetězce. Steroidy, například cholesterol, mají odlišnou kruhovou strukturu a řadu biologických funkcí.",
+          "examples": "Úplná hydrolýza triacylglycerolu spotřebuje tři molekuly vody a poskytne glycerol a tři mastné kyseliny. Jde o štěpení tří esterových vazeb.",
+          "questions": [
+            {
+              "prompt": "Z čeho se skládá triacylglycerol?",
+              "options": [
+                "Z glycerolu a tří mastných kyselin",
+                "Z glukózy a tří aminokyselin",
+                "Z nukleotidů",
+                "Z aminů a fosfátů"
+              ],
+              "answer": 0,
+              "explanation": "Triacylglycerol je triester glycerolu a tří mastných kyselin.",
+              "topic": "Lipidy"
+            },
+            {
+              "prompt": "Které lipidy tvoří základ buněčných membrán?",
+              "options": [
+                "Alkany",
+                "Aminokyseliny",
+                "Disacharidy",
+                "Fosfolipidy"
+              ],
+              "answer": 3,
+              "explanation": "Fosfolipidy vytvářejí dvojvrstvu s hydrofilními hlavičkami a hydrofobními ocasy.",
+              "topic": "Lipidy"
+            },
+            {
+              "prompt": "Co obecně znamená, že je mastná kyselina nenasycená?",
+              "options": [
+                "Je vždy ve formě soli",
+                "Obsahuje pouze jednoduché vazby",
+                "Obsahuje alespoň jednu dvojnou vazbu C=C",
+                "Neobsahuje uhlík"
+              ],
+              "answer": 2,
+              "explanation": "Nenasycené mastné kyseliny mají jednu nebo více dvojných vazeb v uhlíkovém řetězci.",
+              "topic": "Lipidy"
+            }
+          ]
         },
         {
           "title": "Aminokyseliny a bílkoviny",
@@ -14499,8 +16209,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Chemické názvosloví převádí mezi názvem látky a jejím vzorcem. Oxidační číslo je formální účetní náboj atomu ve sloučenině; součet oxidačních čísel odpovídá celkovému náboji částice. U neutrální sloučeniny je součet nula. Při vyčíslování rovnic se upravují koeficienty před vzorci tak, aby byl počet atomů každého prvku na obou stranách stejný; vzorce látek se nemění.",
-          "examples": "Oxid železitý má železo v oxidačním čísle +III a kyslík −II. Nejmenší společný násobek 3 a 2 je 6, proto vzorec je Fe₂O₃. Kontrola: 2·(+3)+3·(−2)=0."
+          "theory": "Aminokyseliny obsahují aminoskupinu –NH₂ a karboxylovou skupinu –COOH; jejich postranní řetězec R určuje vlastnosti. V roztoku se často vyskytují jako zwitterionty. Aminokyseliny se spojují peptidovými vazbami do polypeptidů a bílkovin. Struktura bílkovin má několik úrovní; její změna (denaturace) může vést ke ztrátě biologické funkce.",
+          "examples": "Při spojení dvou aminokyselin vzniká dipeptid a odštěpí se jedna molekula vody. Vazba mezi karbonylovým uhlíkem jedné aminokyseliny a dusíkem druhé je peptidová.",
+          "questions": [
+            {
+              "prompt": "Které dvě funkční skupiny obsahuje běžná α-aminokyselina?",
+              "options": [
+                "Hydroxylovou a etherovou vždy",
+                "Aldehydovou a ketonovou",
+                "Halogenovou a nitrilovou",
+                "Aminovou a karboxylovou"
+              ],
+              "answer": 3,
+              "explanation": "Základní struktura aminokyseliny obsahuje –NH₂ a –COOH.",
+              "topic": "Aminokyseliny a bílkoviny"
+            },
+            {
+              "prompt": "Jaká vazba spojuje aminokyseliny v polypeptidu?",
+              "options": [
+                "Fosfodiesterová",
+                "Kovová",
+                "Peptidová",
+                "Glykosidická"
+              ],
+              "answer": 2,
+              "explanation": "Peptidová vazba je amidová vazba mezi aminokyselinami.",
+              "topic": "Aminokyseliny a bílkoviny"
+            },
+            {
+              "prompt": "Co je denaturace bílkoviny?",
+              "options": [
+                "Zvýšení počtu aminokyselin bez změny struktury",
+                "Změna její prostorové struktury, často se ztrátou funkce",
+                "Vždy rozklad na jednotlivé atomy",
+                "Přeměna na sacharid"
+              ],
+              "answer": 1,
+              "explanation": "Denaturace narušuje vyšší strukturu bílkoviny a často její biologickou aktivitu.",
+              "topic": "Aminokyseliny a bílkoviny"
+            }
+          ]
         },
         {
           "title": "Nukleové kyseliny",
@@ -14508,8 +16256,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Chemické názvosloví převádí mezi názvem látky a jejím vzorcem. Oxidační číslo je formální účetní náboj atomu ve sloučenině; součet oxidačních čísel odpovídá celkovému náboji částice. U neutrální sloučeniny je součet nula. Při vyčíslování rovnic se upravují koeficienty před vzorci tak, aby byl počet atomů každého prvku na obou stranách stejný; vzorce látek se nemění.",
-          "examples": "Oxid železitý má železo v oxidačním čísle +III a kyslík −II. Nejmenší společný násobek 3 a 2 je 6, proto vzorec je Fe₂O₃. Kontrola: 2·(+3)+3·(−2)=0."
+          "theory": "Nukleové kyseliny DNA a RNA jsou polymery nukleotidů. Každý nukleotid obsahuje dusíkatou bázi, pentózu a fosfát. DNA obvykle tvoří dvoušroubovici a uchovává genetickou informaci; RNA se účastní jejího přepisu a využití při syntéze bílkovin. V DNA jsou báze A, T, G, C; v RNA je místo thyminu uracil U. Báze se párují komplementárně: A–T (v RNA A–U) a G–C.",
+          "examples": "V úseku DNA s posloupností 5′-A T G C-3′ je komplementární řetězec 3′-T A C G-5′. Párování je A–T a G–C.",
+          "questions": [
+            {
+              "prompt": "Z jakých tří částí se skládá nukleotid?",
+              "options": [
+                "Glukóza, ethanol a voda",
+                "Pouze dusík a kyslík",
+                "Báze, pentóza a fosfát",
+                "Aminokyselina, glycerol a mastná kyselina"
+              ],
+              "answer": 2,
+              "explanation": "Nukleotid tvoří dusíkatá báze, pětiuhlíkatý cukr a fosfátová skupina.",
+              "topic": "Nukleové kyseliny"
+            },
+            {
+              "prompt": "Která báze se v RNA vyskytuje místo thyminu?",
+              "options": [
+                "Adenin",
+                "Uracil",
+                "Guanin",
+                "Cytosin"
+              ],
+              "answer": 1,
+              "explanation": "RNA používá uracil (U), zatímco DNA obvykle thymin (T).",
+              "topic": "Nukleové kyseliny"
+            },
+            {
+              "prompt": "Která báze se v DNA páruje s guaninem?",
+              "options": [
+                "Adenin",
+                "Thymin",
+                "Cytosin",
+                "Uracil"
+              ],
+              "answer": 2,
+              "explanation": "Guanin vytváří komplementární pár s cytosinem.",
+              "topic": "Nukleové kyseliny"
+            }
+          ]
         },
         {
           "title": "Enzymy a metabolismus – základy",
@@ -14517,8 +16303,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Biochemie zkoumá chemické látky živých organismů. Sacharidy slouží jako zdroj energie i stavební látky, lipidy ukládají energii a tvoří membrány, bílkoviny jsou polymery aminokyselin a plní strukturální i katalytické funkce. Nukleové kyseliny uchovávají a přenášejí genetickou informaci. Enzymy jsou biologické katalyzátory, jejichž činnost závisí na teplotě, pH a struktuře aktivního místa.",
-          "examples": "Škrob je polysacharid složený z jednotek glukózy. Při trávení se enzymaticky štěpí na menší sacharidy a nakonec na glukózu, kterou buňky využívají v buněčném dýchání. Enzym reakci urychluje, ale v celkové bilanci se nespotřebovává."
+          "theory": "Enzymy jsou biologické katalyzátory, většinou bílkoviny, které urychlují reakce snížením aktivační energie. Mají aktivní místo, na které se váže substrát; jejich činnost ovlivňuje teplota, pH a koncentrace substrátu. Metabolismus zahrnuje katabolické děje (rozklad látek a uvolňování energie) a anabolické děje (syntézu složitějších látek, která energii vyžaduje). ATP je významným přenašečem energie v buňce.",
+          "examples": "Enzym amyláza katalyzuje štěpení škrobu na menší sacharidy. Enzym reakci urychlí, ale sám se v celkové reakci nespotřebuje.",
+          "questions": [
+            {
+              "prompt": "Jaká je hlavní funkce enzymu?",
+              "options": [
+                "Změnit chemický prvek na jiný",
+                "Urychlit chemickou reakci snížením aktivační energie",
+                "Zvýšit aktivační energii",
+                "Být vždy konečným produktem"
+              ],
+              "answer": 1,
+              "explanation": "Enzym je katalyzátor, který usnadňuje průběh reakce.",
+              "topic": "Enzymy a metabolismus – základy"
+            },
+            {
+              "prompt": "Co je katabolismus?",
+              "options": [
+                "Rozklad složitějších látek na jednodušší",
+                "Syntéza všech bílkovin",
+                "Pouze ukládání genetické informace",
+                "Přenos světla"
+              ],
+              "answer": 0,
+              "explanation": "Katabolické děje rozkládají látky a často uvolňují energii.",
+              "topic": "Enzymy a metabolismus – základy"
+            },
+            {
+              "prompt": "Co může výrazně ovlivnit aktivitu enzymu?",
+              "options": [
+                "Pouze barva nádoby",
+                "Tvar laboratorního stolu",
+                "Počet protonů v jádře enzymu",
+                "Teplota a pH"
+              ],
+              "answer": 3,
+              "explanation": "Enzymy mají optimální teplotu a pH; odchylky mohou snižovat aktivitu nebo způsobit denaturaci.",
+              "topic": "Enzymy a metabolismus – základy"
+            }
+          ]
         },
         {
           "title": "Chemie léčiv, potravin a kosmetiky",
@@ -14526,8 +16350,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Biochemie zkoumá chemické látky živých organismů. Sacharidy slouží jako zdroj energie i stavební látky, lipidy ukládají energii a tvoří membrány, bílkoviny jsou polymery aminokyselin a plní strukturální i katalytické funkce. Nukleové kyseliny uchovávají a přenášejí genetickou informaci. Enzymy jsou biologické katalyzátory, jejichž činnost závisí na teplotě, pH a struktuře aktivního místa.",
-          "examples": "Škrob je polysacharid složený z jednotek glukózy. Při trávení se enzymaticky štěpí na menší sacharidy a nakonec na glukózu, kterou buňky využívají v buněčném dýchání. Enzym reakci urychluje, ale v celkové bilanci se nespotřebovává."
+          "theory": "Chemie každodenního života zkoumá složení, vlastnosti a bezpečné používání léčiv, potravin a kosmetiky. Účinná látka léčiva působí na biologický cíl; pomocné látky upravují například stabilitu a uvolňování. Potraviny obsahují živiny, vodu, minerální látky a přídatné látky. Kosmetika slouží k čištění, ochraně nebo úpravě vzhledu; její složky musí být posuzovány z hlediska bezpečnosti a koncentrace. Označení a dávkování je nutné dodržovat.",
+          "examples": "Ve složení potraviny je uvedena kyselina askorbová (vitamin C, E300). Jde o antioxidant, který může omezovat oxidační změny; samotné označení E neznamená, že je látka automaticky škodlivá.",
+          "questions": [
+            {
+              "prompt": "Co označuje účinná látka léčiva?",
+              "options": [
+                "Složku odpovědnou za hlavní farmakologický účinek",
+                "Pouze barvivo tablety",
+                "Obal léku",
+                "Vždy sladidlo"
+              ],
+              "answer": 0,
+              "explanation": "Účinná látka vyvolává zamýšlený biologický účinek léčiva.",
+              "topic": "Chemie léčiv, potravin a kosmetiky"
+            },
+            {
+              "prompt": "Co znamená, že je látka antioxidant?",
+              "options": [
+                "Vždy způsobuje korozi",
+                "Je vždy silná kyselina",
+                "Nemůže reagovat s ničím",
+                "Může zpomalovat oxidační procesy"
+              ],
+              "answer": 3,
+              "explanation": "Antioxidant omezuje oxidační reakce, například zachytáváním reaktivních částic.",
+              "topic": "Chemie léčiv, potravin a kosmetiky"
+            },
+            {
+              "prompt": "Co je správný přístup k používání léčiv?",
+              "options": [
+                "Kombinovat libovolná léčiva bez ověření",
+                "Užívat léčivo podle barvy obalu",
+                "Dodržovat příbalovou informaci a doporučené dávkování",
+                "Zvyšovat dávku podle vlastního odhadu"
+              ],
+              "answer": 2,
+              "explanation": "Bezpečné užívání vyžaduje dodržení pokynů a případnou konzultaci s odborníkem.",
+              "topic": "Chemie léčiv, potravin a kosmetiky"
+            }
+          ]
         }
       ]
     },
@@ -14541,8 +16403,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek – monomerů. Polymerace spojuje monomery bez odštěpení malé molekuly, polykondenzace obvykle probíhá za odštěpení nízkomolekulární látky. Termoplasty lze opakovaně zahřívat a tvarovat, reaktoplasty po vytvrzení vytvářejí prostorovou síť a znovu se netaví, elastomery se pružně deformují.",
-          "examples": "Polyethylen vzniká adiční polymerací ethenu: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ. Opakující se jednotka je −CH₂−CH₂−. Polyethylen se používá například na fólie a nádoby; jeho vlastnosti závisejí na struktuře a hustotě polymeru."
+          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek; monomer je malá molekula, z níž polymer vzniká. Polymery mohou být přírodní (celulóza, bílkoviny, přírodní kaučuk) nebo syntetické (polyethylen, PVC, nylon). Vlastnosti závisí na chemickém složení, délce řetězců, větvení a uspořádání řetězců. Polymerní materiály mohou být termoplasty, reaktoplasty nebo elastomery.",
+          "examples": "Ethen CH₂=CH₂ polymeruje na polyethylen: n CH₂=CH₂ → [–CH₂–CH₂–]ₙ. Opakující se jednotka polymeru odpovídá dvěma uhlíkům a čtyřem vodíkům.",
+          "questions": [
+            {
+              "prompt": "Co je monomer?",
+              "options": [
+                "Hotový dlouhý polymerní řetězec",
+                "Pouze kovový katalyzátor",
+                "Směs dvou rozpouštědel",
+                "Malá molekula schopná vytvářet polymer"
+              ],
+              "answer": 3,
+              "explanation": "Monomer je výchozí stavební jednotka polymeru.",
+              "topic": "Monomery a polymery"
+            },
+            {
+              "prompt": "Který z uvedených materiálů je přírodní polymer?",
+              "options": [
+                "PVC",
+                "Polystyren",
+                "Celulóza",
+                "Polyethylen"
+              ],
+              "answer": 2,
+              "explanation": "Celulóza je přírodní polysacharid tvořící buněčné stěny rostlin.",
+              "topic": "Monomery a polymery"
+            },
+            {
+              "prompt": "Z jakého monomeru vzniká polyethylen?",
+              "options": [
+                "Amoniak",
+                "Ethen",
+                "Ethanol",
+                "Kyselina ethanová"
+              ],
+              "answer": 1,
+              "explanation": "Polyethylen vzniká adiční polymerací ethenu.",
+              "topic": "Monomery a polymery"
+            }
+          ]
         },
         {
           "title": "Polymerace a polykondenzace",
@@ -14550,8 +16450,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek – monomerů. Polymerace spojuje monomery bez odštěpení malé molekuly, polykondenzace obvykle probíhá za odštěpení nízkomolekulární látky. Termoplasty lze opakovaně zahřívat a tvarovat, reaktoplasty po vytvrzení vytvářejí prostorovou síť a znovu se netaví, elastomery se pružně deformují.",
-          "examples": "Polyethylen vzniká adiční polymerací ethenu: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ. Opakující se jednotka je −CH₂−CH₂−. Polyethylen se používá například na fólie a nádoby; jeho vlastnosti závisejí na struktuře a hustotě polymeru."
+          "theory": "Polymerace je spojování monomerů do polymeru; při adiční polymeraci nenasycených monomerů se obvykle neodštěpuje malá molekula. Polykondenzace spojuje monomery s vhodnými funkčními skupinami a při vzniku vazeb se odštěpují malé molekuly, například voda nebo HCl. Příkladem polymerace je výroba polyethylenu z ethenu; polykondenzací vznikají například některé polyamidy a polyestery.",
+          "examples": "Při adiční polymeraci ethenu: n CH₂=CH₂ → [–CH₂–CH₂–]ₙ. Nevzniká vedlejší malá molekula; dvojná vazba se přemění na jednoduché vazby v řetězci.",
+          "questions": [
+            {
+              "prompt": "Co je typické pro adiční polymeraci ethenu?",
+              "options": [
+                "Vzniká pouze sůl",
+                "Monomer se nemění",
+                "Otevírá se dvojná vazba a nevzniká malá vedlejší molekula",
+                "Vždy se odštěpuje CO₂"
+              ],
+              "answer": 2,
+              "explanation": "Dvojná vazba se využije k propojení monomerů do řetězce.",
+              "topic": "Polymerace a polykondenzace"
+            },
+            {
+              "prompt": "Co se může odštěpovat při polykondenzaci?",
+              "options": [
+                "Vždy kyslík z každého uhlíku",
+                "Voda",
+                "Pouze železo",
+                "Elektrony jako samostatný produkt"
+              ],
+              "answer": 1,
+              "explanation": "Při polykondenzaci často vzniká malá molekula, například voda nebo HCl.",
+              "topic": "Polymerace a polykondenzace"
+            },
+            {
+              "prompt": "Který proces je příkladem adiční polymerace?",
+              "options": [
+                "Vznik polyethylenu z ethenu",
+                "Vznik vody neutralizací",
+                "Rozklad NaCl ve vodě",
+                "Oxidace železa"
+              ],
+              "answer": 0,
+              "explanation": "Ethen se spojuje do dlouhého řetězce polyethylenu bez odštěpení vedlejší molekuly.",
+              "topic": "Polymerace a polykondenzace"
+            }
+          ]
         },
         {
           "title": "Termoplasty a reaktoplasty",
@@ -14559,8 +16497,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek – monomerů. Polymerace spojuje monomery bez odštěpení malé molekuly, polykondenzace obvykle probíhá za odštěpení nízkomolekulární látky. Termoplasty lze opakovaně zahřívat a tvarovat, reaktoplasty po vytvrzení vytvářejí prostorovou síť a znovu se netaví, elastomery se pružně deformují.",
-          "examples": "Polyethylen vzniká adiční polymerací ethenu: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ. Opakující se jednotka je −CH₂−CH₂−. Polyethylen se používá například na fólie a nádoby; jeho vlastnosti závisejí na struktuře a hustotě polymeru."
+          "theory": "Termoplasty při zahřívání měknou a lze je opakovaně tvarovat; po ochlazení znovu tuhnou. Mají převážně lineární nebo rozvětvené řetězce bez husté trvalé prostorové sítě. Reaktoplasty se při vytvrzení chemicky zesíťují a po vytvrzení je nelze znovu roztavit a běžně přetvarovat; při nadměrném zahřátí se rozkládají. Příklady termoplastů jsou PE, PP a PVC; reaktoplastů epoxidové a fenolformaldehydové pryskyřice.",
+          "examples": "Polyethylen je termoplast: při zahřátí měkne a po ochlazení ztuhne. Vhodným postupem lze materiál opakovaně přetvarovat, pokud nedojde k jeho degradaci.",
+          "questions": [
+            {
+              "prompt": "Jak se chovají termoplasty při zahřátí?",
+              "options": [
+                "Rozpustí se na prvky",
+                "Měknou a lze je znovu tvarovat",
+                "Vždy okamžitě explodují",
+                "Vytvoří nevratnou síť a nikdy neměknou"
+              ],
+              "answer": 1,
+              "explanation": "Termoplasty lze opakovaně zahřívat a tvarovat.",
+              "topic": "Termoplasty a reaktoplasty"
+            },
+            {
+              "prompt": "Co je typické pro vytvrzený reaktoplast?",
+              "options": [
+                "Je hustě zesíťovaný a nelze jej znovu roztavit",
+                "Je vždy rozpustný ve vodě",
+                "Má pouze jednotlivé monomery",
+                "Je to kapalný kov"
+              ],
+              "answer": 0,
+              "explanation": "Prostorové zesíťování brání opětovnému tavení a přetvarování.",
+              "topic": "Termoplasty a reaktoplasty"
+            },
+            {
+              "prompt": "Který materiál je běžný termoplast?",
+              "options": [
+                "Vytvrzená epoxidová pryskyřice",
+                "Bakelit",
+                "Vulkanizovaná tvrdá pryskyřice",
+                "Polypropylen (PP)"
+              ],
+              "answer": 3,
+              "explanation": "Polypropylen je termoplast používaný například na obaly a nádoby.",
+              "topic": "Termoplasty a reaktoplasty"
+            }
+          ]
         },
         {
           "title": "Elastomery",
@@ -14568,8 +16544,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek – monomerů. Polymerace spojuje monomery bez odštěpení malé molekuly, polykondenzace obvykle probíhá za odštěpení nízkomolekulární látky. Termoplasty lze opakovaně zahřívat a tvarovat, reaktoplasty po vytvrzení vytvářejí prostorovou síť a znovu se netaví, elastomery se pružně deformují.",
-          "examples": "Polyethylen vzniká adiční polymerací ethenu: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ. Opakující se jednotka je −CH₂−CH₂−. Polyethylen se používá například na fólie a nádoby; jeho vlastnosti závisejí na struktuře a hustotě polymeru."
+          "theory": "Elastomery jsou polymery, které lze výrazně pružně deformovat a po odstranění síly se přibližně vracejí do původního tvaru. Jejich řetězce jsou pružné a mírně zesíťované; zesíťování brání trvalému posunu řetězců. Příkladem je přírodní kaučuk a syntetické elastomery. Vulkanizace kaučuku sírou vytváří příčné vazby, které zlepšují pružnost, pevnost a odolnost.",
+          "examples": "Při vulkanizaci přírodního kaučuku vznikají mezi polymerními řetězci sirné můstky. Materiál se tím stává odolnějším vůči trvalé deformaci a teplotním změnám.",
+          "questions": [
+            {
+              "prompt": "Jaká vlastnost je typická pro elastomery?",
+              "options": [
+                "Velká vratná pružná deformace",
+                "Křehkost při každém ohnutí",
+                "Elektrická supravodivost",
+                "Rozpustnost ve vodě"
+              ],
+              "answer": 0,
+              "explanation": "Elastomery se po deformaci obvykle vracejí blízko původního tvaru.",
+              "topic": "Elastomery"
+            },
+            {
+              "prompt": "Co způsobuje vulkanizace kaučuku?",
+              "options": [
+                "Rozštěpení všech řetězců na monomery",
+                "Přeměnu uhlíku na křemík",
+                "Odstranění veškeré síry z materiálu",
+                "Vznik příčných vazeb mezi řetězci"
+              ],
+              "answer": 3,
+              "explanation": "Sirné můstky propojují polymerní řetězce a upravují mechanické vlastnosti.",
+              "topic": "Elastomery"
+            },
+            {
+              "prompt": "Který materiál patří mezi elastomery?",
+              "options": [
+                "Hliník",
+                "Kuchyňská sůl",
+                "Pryž",
+                "Sklo"
+              ],
+              "answer": 2,
+              "explanation": "Pryž je typický elastomerní materiál.",
+              "topic": "Elastomery"
+            }
+          ]
         },
         {
           "title": "Vlastnosti a použití plastů",
@@ -14577,8 +16591,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Vlastnosti a použití plastů“ patří do kapitoly Polymery a plasty. Při studiu chemie rozlišuj makroskopický popis (co pozorujeme), částicový model (atomy, ionty a molekuly) a symbolický zápis (vzorce a rovnice). Všímej si nábojů, oxidačních čísel, skupenství a podmínek reakce. Chemické rovnice vždy vyčísluj tak, aby byl zachován počet atomů každého prvku i celkový náboj.",
-          "examples": "Ukázkový postup k tématu „Vlastnosti a použití plastů“: nejprve určete, jaké částice a látky se účastní, potom zapište jejich vzorce a potřebné údaje. Pokud jde o reakci, sestavte a vyčíslete rovnici. Při výpočtu převeďte hmotnosti na látková množství pomocí n=m/M a využijte poměr koeficientů. Nakonec zkontrolujte jednotky, zachování atomů a chemickou smysluplnost výsledku."
+          "theory": "Vlastnosti plastů závisí na typu polymeru, struktuře řetězců, přísadách a způsobu zpracování. Důležité jsou hustota, pevnost, pružnost, houževnatost, tepelná odolnost, chemická odolnost a elektrická izolace. Plastifikátory zvyšují ohebnost, stabilizátory omezují degradaci a barviva upravují vzhled. Výběr materiálu musí odpovídat použití, teplotě, zatížení a kontaktu s potravinami či chemikáliemi.",
+          "examples": "Pro izolaci elektrického vodiče se často volí polymer s nízkou elektrickou vodivostí a vhodnou tepelnou odolností, například PVC nebo polyethylen podle konkrétních požadavků.",
+          "questions": [
+            {
+              "prompt": "Proč se plasty často používají jako elektrické izolanty?",
+              "options": [
+                "Všechny obsahují volné elektrony jako měď",
+                "Jsou vždy magnetické",
+                "Vedou proud lépe než stříbro",
+                "Většina z nich má nízkou elektrickou vodivost"
+              ],
+              "answer": 3,
+              "explanation": "Polymerní materiály obvykle nemají volné nosiče náboje jako kovy.",
+              "topic": "Vlastnosti a použití plastů"
+            },
+            {
+              "prompt": "Jakou funkci má plastifikátor?",
+              "options": [
+                "Mění polymer na kov",
+                "Odstraňuje všechny monomery",
+                "Zvyšuje ohebnost a snižuje křehkost",
+                "Zvyšuje vždy elektrickou vodivost"
+              ],
+              "answer": 2,
+              "explanation": "Plastifikátor zvyšuje pohyblivost řetězců a tím pružnost materiálu.",
+              "topic": "Vlastnosti a použití plastů"
+            },
+            {
+              "prompt": "Co je důležité při výběru plastu pro konkrétní výrobek?",
+              "options": [
+                "Počet písmen v označení",
+                "Mechanické, tepelné a chemické vlastnosti",
+                "Pouze barva názvu polymeru",
+                "Pouze datum výroby monomeru"
+              ],
+              "answer": 1,
+              "explanation": "Materiál se volí podle prostředí a požadovaného zatížení a funkce.",
+              "topic": "Vlastnosti a použití plastů"
+            }
+          ]
         },
         {
           "title": "Recyklace a environmentální dopady",
@@ -14586,8 +16638,46 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Polymer je makromolekula složená z opakujících se stavebních jednotek – monomerů. Polymerace spojuje monomery bez odštěpení malé molekuly, polykondenzace obvykle probíhá za odštěpení nízkomolekulární látky. Termoplasty lze opakovaně zahřívat a tvarovat, reaktoplasty po vytvrzení vytvářejí prostorovou síť a znovu se netaví, elastomery se pružně deformují.",
-          "examples": "Polyethylen vzniká adiční polymerací ethenu: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ. Opakující se jednotka je −CH₂−CH₂−. Polyethylen se používá například na fólie a nádoby; jeho vlastnosti závisejí na struktuře a hustotě polymeru."
+          "theory": "Plasty jsou užitečné, ale jejich dlouhá životnost může vést k hromadění odpadu a vzniku mikroplastů. Mechanická recyklace zahrnuje třídění, čištění, drcení a nové zpracování; kvalita materiálu se může opakovaným zpracováním zhoršovat. Chemická recyklace rozkládá polymer na menší molekuly nebo suroviny, ale její energetická a ekonomická náročnost závisí na procesu. Předcházení odpadu, opakované použití a správné třídění jsou důležité.",
+          "examples": "Čistý a správně vytříděný PET lze mechanicky zpracovat na vločky a následně na recyklovaný materiál. Směs různých polymerů a znečištění kvalitu recyklátu zhoršují.",
+          "questions": [
+            {
+              "prompt": "Co je mechanická recyklace plastů?",
+              "options": [
+                "Pouze spalování bez využití energie",
+                "Rozpouštění všech plastů v pitné vodě",
+                "Fyzikální zpracování vytříděného plastu na nový materiál",
+                "Úplná přeměna plastu na prvky"
+              ],
+              "answer": 2,
+              "explanation": "Mechanická recyklace zahrnuje třídění, čištění, drcení a nové zpracování.",
+              "topic": "Recyklace a environmentální dopady"
+            },
+            {
+              "prompt": "Co jsou mikroplasty?",
+              "options": [
+                "Molekuly čisté vody",
+                "Velmi malé plastové částice",
+                "Pouze plastové nádoby větší než metr",
+                "Přírodní minerály"
+              ],
+              "answer": 1,
+              "explanation": "Mikroplasty jsou drobné plastové částice, které se mohou šířit v prostředí.",
+              "topic": "Recyklace a environmentální dopady"
+            },
+            {
+              "prompt": "Který postup nejlépe podporuje omezení plastového odpadu?",
+              "options": [
+                "Opakované použití a správné třídění",
+                "Míchání všech plastů do jedné nádoby",
+                "Odkládání odpadu do přírody",
+                "Zbytečné používání jednorázových obalů"
+              ],
+              "answer": 0,
+              "explanation": "Prevence odpadu, opakované použití a třídění snižují množství odpadu a usnadňují recyklaci.",
+              "topic": "Recyklace a environmentální dopady"
+            }
+          ]
         }
       ]
     }

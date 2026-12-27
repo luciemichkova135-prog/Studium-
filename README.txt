@@ -59,3 +59,6 @@ Aktualizace: Fyzika F11–F21 – doplněno 68 podtémat, výklady, ukázkové p
 
 
 Aktualizace: chemie CH1–CH10 (60 podtémat, 180 otázek, výklady a ukázkové příklady).
+
+
+Aktualizace: Chemie CH11–CH19. Doplněno 9 kapitol, 55 podtémat, výklady, ukázkové příklady a 165 testových otázek.
