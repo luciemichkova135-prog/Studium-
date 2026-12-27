@@ -1,4 +1,5 @@
 MOJE STUDIUM – PWA PRO ANDROID
+VERZE 17 – aktualizace samostatných prostorů EJU, MEXT a Cermat
 
 INSTALACE / AKTUALIZACE
 1. Rozbal ZIP.
@@ -80,3 +81,17 @@ ONLINE / OFFLINE PŘEPÍNÁNÍ (v14)
 - Automatický režim zkouší internet a při nedostupnosti použije uložené soubory.
 - Barevný režim (světlý, tmavý, pastelový) se ukládá samostatně a při přepnutí online/offline se nemění.
 - Studijní data i nastavení jsou uložena lokálně v prohlížeči. Přepnutí režimu není synchronizace mezi zařízeními.
+
+
+VERZE 15 – SAMOSTATNÉ STUDIJNÍ PROSTORY
+- V Nastavení lze přepínat mezi prostory EJU, MEXT a Cermat.
+- EJU zachovává dosavadní data uložená ve starší verzi aplikace.
+- MEXT má vlastní oddělené úložiště a začíná čistou výchozí osnovou matematiky, fyziky a chemie.
+- Cermat má vlastní oddělené úložiště a prázdné složky Čeština a Matematika; výchozí otázky EJU se do něj nekopírují.
+- Všechny prostory sdílejí funkce aplikace a vzhled, ale nikoli osobní poznámky, výsledky, historii, časovač, záložky ani vlastní úlohy.
+
+
+VERZE 16 – OPRAVA INICIALIZACE
+- Opravuje pořadí spouštění aplikace: inicializace proběhne až po načtení všech rozšíření a ovládacích prvků.
+- Po načtení se obnoví také obsah studijního centra, záložky, vzorce a označení aktivního studijního prostoru.
+- Aktualizována verze offline cache, aby se nová verze po online načtení nepoužívala společně se starou cache.

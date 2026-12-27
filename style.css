@@ -40,3 +40,8 @@
 #mistakeJournal select{margin-top:10px}
 #questionBank .saved-question small{display:block;margin:4px 0}
 @media(max-width:620px){.learning-grid,.exam-grid{grid-template-columns:1fr}.learning-grid>div,.exam-grid>div{padding:12px}}
+
+/* Studijní prostory */
+.subject-card.czech{border-color:rgba(181,107,56,.28)}
+.subject-card.czech .subject-icon{background:rgba(181,107,56,.12);color:#b56b38}
+.study-space-options .theme-choice.active{outline:2px solid var(--accent);outline-offset:1px}

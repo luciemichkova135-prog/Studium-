@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="cs">
 <head>
+<meta name="app-version" content="17">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2459c7"><meta name="description" content="Osobní offline studijní přehled matematiky, fyziky a chemie.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -8,7 +9,7 @@
 </head>
 <body>
 <script>try{const savedTheme=localStorage.getItem("mojeStudiumTheme");if(["dark","soft"].includes(savedTheme))document.body.classList.add(savedTheme);}catch(e){}</script>
-<header class="topbar"><button class="brand" id="brandHome"><span class="brandmark">✦</span><span><b>Moje studium</b><small>Uč se chytře. Dosáhni svých cílů.</small></span></button><span class="offline" id="offlineBadge">● Offline připraveno</span></header>
+<header class="topbar"><button class="brand" id="brandHome"><span class="brandmark">✦</span><span><b>Moje studium</b><small>Studijní prostor: <b id="activeSpaceLabel">EJU</b></small></span></button><span class="offline" id="offlineBadge">● Offline připraveno</span></header>
 <main id="app">
 <section id="homeView" class="view active">
   <div class="welcome"><div><p class="eyebrow">TVŮJ STUDIJNÍ PROSTOR</p><h1>Vítej zpět!</h1><p class="muted">Každý zvládnutý krok se počítá.</p></div><div class="hero-icon">🎓</div></div>
@@ -74,6 +75,7 @@
 </section>
 <section id="settingsView" class="view">
   <div class="page-heading"><p class="eyebrow">PŘIZPŮSOBENÍ</p><h1>Nastavení</h1><p class="muted">Aplikace ukládá data v tomto zařízení.</p></div>
+  <div class="panel"><h2>Studijní prostory</h2><p class="muted small">Přepínej mezi samostatnými prostory. Každý má vlastní postup, poznámky, historii, testy a další osobní data.</p><div class="theme-options study-space-options"><button data-study-space="EJU" class="theme-choice">🇯🇵 EJU</button><button data-study-space="MEXT" class="theme-choice">🎓 MEXT</button><button data-study-space="Cermat" class="theme-choice">🇨🇿 Cermat</button></div><p class="muted small">EJU zachovává dosavadní studijní data. MEXT začíná se stejnou výchozí osnovou matematiky, fyziky a chemie, ale s oddělenými prázdnými osobními daty. Cermat obsahuje stejné funkce aplikace, ale jen dvě prázdné složky: Čeština a Matematika.</p></div>
   <div class="panel"><h2>Vzhled aplikace</h2><div class="theme-options"><button data-theme="light" class="theme-choice active">☀️ Světlý</button><button data-theme="dark" class="theme-choice">🌙 Tmavý</button><button data-theme="soft" class="theme-choice">💜 Pastelový</button></div><p class="muted small">Vybraný vzhled se ukládá v tomto prohlížeči a zůstane stejný při přepínání online a offline režimu.</p></div>
   <div class="panel"><h2>Online / offline režim</h2><p class="muted small">Vyber, jak má aplikace načítat soubory. Online režim upřednostní aktuální soubory z internetu. Offline režim používá staženou kopii. Automatický režim zkusí internet a při výpadku přejde na uloženou kopii.</p><div class="theme-options"><button data-network-mode="auto" class="theme-choice">🔄 Automaticky</button><button data-network-mode="online" class="theme-choice">🌐 Online</button><button data-network-mode="offline" class="theme-choice">📴 Offline</button></div><p class="muted small" id="networkModeHelp">Režim se použije při dalším načítání souborů. Pro první použití offline režimu je potřeba aplikaci alespoň jednou načíst online.</p></div>
   <div class="panel"><h2>Data a záloha</h2><p class="muted small">Poznámky, úrovně i historie zůstávají v tomto prohlížeči. Pravidelně si můžeš stáhnout zálohu.</p><div class="action-row"><button class="primary" id="exportData">↓ Zálohovat data</button><label class="secondary file-label">↑ Obnovit data<input type="file" id="importData" accept="application/json"></label></div><button class="text-button danger" id="resetData">Obnovit aplikaci do výchozího stavu</button></div>
