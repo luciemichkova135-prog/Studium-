@@ -7,6 +7,7 @@
 <title>Moje studium</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
+<script>try{const savedTheme=localStorage.getItem("mojeStudiumTheme");if(["dark","soft"].includes(savedTheme))document.body.classList.add(savedTheme);}catch(e){}</script>
 <header class="topbar"><button class="brand" id="brandHome"><span class="brandmark">✦</span><span><b>Moje studium</b><small>Uč se chytře. Dosáhni svých cílů.</small></span></button><span class="offline" id="offlineBadge">● Offline připraveno</span></header>
 <main id="app">
 <section id="homeView" class="view active">
@@ -73,7 +74,8 @@
 </section>
 <section id="settingsView" class="view">
   <div class="page-heading"><p class="eyebrow">PŘIZPŮSOBENÍ</p><h1>Nastavení</h1><p class="muted">Aplikace ukládá data v tomto zařízení.</p></div>
-  <div class="panel"><h2>Vzhled aplikace</h2><div class="theme-options"><button data-theme="light" class="theme-choice active">☀️ Světlý</button><button data-theme="dark" class="theme-choice">🌙 Tmavý</button><button data-theme="soft" class="theme-choice">💜 Pastelový</button></div></div>
+  <div class="panel"><h2>Vzhled aplikace</h2><div class="theme-options"><button data-theme="light" class="theme-choice active">☀️ Světlý</button><button data-theme="dark" class="theme-choice">🌙 Tmavý</button><button data-theme="soft" class="theme-choice">💜 Pastelový</button></div><p class="muted small">Vybraný vzhled se ukládá v tomto prohlížeči a zůstane stejný při přepínání online a offline režimu.</p></div>
+  <div class="panel"><h2>Online / offline režim</h2><p class="muted small">Vyber, jak má aplikace načítat soubory. Online režim upřednostní aktuální soubory z internetu. Offline režim používá staženou kopii. Automatický režim zkusí internet a při výpadku přejde na uloženou kopii.</p><div class="theme-options"><button data-network-mode="auto" class="theme-choice">🔄 Automaticky</button><button data-network-mode="online" class="theme-choice">🌐 Online</button><button data-network-mode="offline" class="theme-choice">📴 Offline</button></div><p class="muted small" id="networkModeHelp">Režim se použije při dalším načítání souborů. Pro první použití offline režimu je potřeba aplikaci alespoň jednou načíst online.</p></div>
   <div class="panel"><h2>Data a záloha</h2><p class="muted small">Poznámky, úrovně i historie zůstávají v tomto prohlížeči. Pravidelně si můžeš stáhnout zálohu.</p><div class="action-row"><button class="primary" id="exportData">↓ Zálohovat data</button><label class="secondary file-label">↑ Obnovit data<input type="file" id="importData" accept="application/json"></label></div><button class="text-button danger" id="resetData">Obnovit aplikaci do výchozího stavu</button></div>
   <details class="panel storage-manager" id="storageManager">
     <summary><span><b>Správa úložiště</b><small class="muted">Zobrazit obsazené místo a mazat vybraná data</small></span><span class="storage-chevron">⌄</span></summary>
@@ -93,7 +95,7 @@
       </div>
     </div>
   </details>
-  <div class="panel"><h2>O aplikaci</h2><p class="muted small">Moje studium · osobní studijní přehled. Verze 1.0. Data se neodesílají na žádný server.</p><p class="muted small">Obsah je pracovní studijní osnova, nikoliv oficiální seznam požadavků EJU nebo MEXT. Konkrétní přijímací požadavky si ověř u příslušné univerzity a organizace.</p><div class="status-line">✓ Offline režim je připraven po prvním načtení aplikace.</div></div>
+  <div class="panel"><h2>O aplikaci</h2><p class="muted small">Moje studium · osobní studijní přehled. Verze 1.0. Data se neodesílají na žádný server.</p><p class="muted small">Obsah je pracovní studijní osnova, nikoliv oficiální seznam požadavků EJU nebo MEXT. Konkrétní přijímací požadavky si ověř u příslušné univerzity a organizace.</p><div class="status-line">✓ Aplikace může fungovat online i offline. Přepínání nemění uložené studijní údaje ani barevný režim.</div></div>
 </section>
 </main>
 <nav class="bottom-nav"><button class="nav-item active" data-view="homeView">⌂<span>Domů</span></button><button class="nav-item" data-view="statsView">▥<span>Statistiky</span></button><button class="nav-item" data-view="planView">▦<span>Plán</span></button><button class="nav-item" data-view="toolsView">✎<span>Nástroje</span></button><button class="nav-item" data-view="dictionaryView">文<span>Slovníček</span></button><button class="nav-item" data-view="settingsView">⚙<span>Nastavení</span></button></nav>

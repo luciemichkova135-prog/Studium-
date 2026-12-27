@@ -22,7 +22,7 @@ function save(){localStorage.setItem("mojeStudiumData",JSON.stringify({curriculu
 async function init(){const r=await fetch("curriculum.json");const fresh=await r.json();load();if(!curriculum)curriculum=fresh;else curriculum=mergeCurriculum(fresh,curriculum);
  // Nová klasifikace používá české známky 1–5; výchozí stav je 5 (zatím neověřeno).
  for(const subject of SUBJECTS)for(const chapter of curriculum[subject])for(const topic of chapter.topics){if(!Number.isInteger(topic.mastery)||topic.mastery<1||topic.mastery>5)topic.mastery=5;}
- save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});}
+ save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");refreshNetworkStatus();persistNetworkMode(currentNetworkMode());if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});}
 function mergeCurriculum(fresh,saved){for(const s of SUBJECTS){const old=saved[s]||[];fresh[s].forEach(ch=>{const oc=old.find(x=>x.id===ch.id);if(oc)ch.topics.forEach(t=>{const ot=oc.topics?.find(x=>x.title===t.title);if(ot){for(const key of ["mastery","note","lastStudied","history"]){if(Object.prototype.hasOwnProperty.call(ot,key))t[key]=ot[key];}}});});}return fresh;}
 function allTopics(){return SUBJECTS.flatMap(s=>curriculum[s].flatMap(c=>c.topics.map(t=>({...t,subject:s,chapter:c.id,chapterTitle:c.title}))));}
 function pct(items){return items.length?Math.round(items.reduce((a,t)=>a+(5-t.mastery),0)/(items.length*4)*100):0;}
@@ -224,7 +224,7 @@ function renderPlan(){
   return `<details class="semester" ${i===0?"open":""}><summary>${semester[0]}</summary><div class="semester-content plan-content">${rows}</div></details>`;
  }).join("");
 }
-function applyTheme(t){document.body.classList.remove("dark","soft");if(t==="dark")document.body.classList.add("dark");if(t==="soft")document.body.classList.add("soft");localStorage.setItem("mojeStudiumTheme",t);$$(".theme-choice").forEach(b=>b.classList.toggle("active",b.dataset.theme===t));}
+function applyTheme(t){if(!["light","dark","soft"].includes(t))t="light";document.body.classList.remove("dark","soft");if(t==="dark")document.body.classList.add("dark");if(t==="soft")document.body.classList.add("soft");localStorage.setItem("mojeStudiumTheme",t);$$("[data-theme]").forEach(b=>b.classList.toggle("active",b.dataset.theme===t));}
 $$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="statsView")renderStats();if(id==="homeView")renderHome();showView(id);});
 $$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
 $("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
@@ -232,11 +232,19 @@ $$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab
 $("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(currentTopic.mastery===1&&previous!==1){const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");if(go)startTopicQuiz();}};
 $("#studyDone").onclick=()=>{recordStudy();renderHome();};
 $("#brandHome").onclick=()=>{renderHome();showView("homeView");};
-$$(".theme-choice").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));
+$$("[data-theme]").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));
 $("#exportData").onclick=()=>{const blob=new Blob([JSON.stringify({curriculum,studyLog,exportedAt:new Date().toISOString()},null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="moje-studium-zaloha.json";a.click();URL.revokeObjectURL(a.href);toast("Záloha připravena");};
 $("#importData").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!d.curriculum)throw Error();curriculum=d.curriculum;studyLog=d.studyLog||[];save();renderHome();renderStats();toast("Záloha obnovena");}catch(err){toast("Soubor se nepodařilo načíst");}e.target.value="";};
 $("#resetData").onclick=()=>{if(confirm("Opravdu chceš smazat všechny své poznámky, úrovně a historii v tomto zařízení?")){localStorage.removeItem("mojeStudiumData");location.reload();}};
-window.addEventListener("online",()=>{$("#offlineBadge").textContent="● Online";});window.addEventListener("offline",()=>{$("#offlineBadge").textContent="● Offline";});
+
+const NETWORK_SETTINGS_CACHE="moje-studium-settings";
+const NETWORK_MODE_KEY="mojeStudiumNetworkMode";
+function currentNetworkMode(){const v=localStorage.getItem(NETWORK_MODE_KEY)||"auto";return ["auto","online","offline"].includes(v)?v:"auto";}
+async function persistNetworkMode(mode){localStorage.setItem(NETWORK_MODE_KEY,mode);try{if("caches" in window){const cache=await caches.open(NETWORK_SETTINGS_CACHE);await cache.put(new URL("__network_mode__",location.href).href,new Response(mode,{headers:{"Content-Type":"text/plain"}}));}}catch(e){}}
+function refreshNetworkStatus(){const mode=currentNetworkMode(),connected=navigator.onLine;const labels={auto:"Automaticky",online:"Online",offline:"Offline"};const badge=$("#offlineBadge");if(badge)badge.textContent=(connected?"● Online · ":"● Bez internetu · ")+labels[mode];$$("[data-network-mode]").forEach(b=>b.classList.toggle("active",b.dataset.networkMode===mode));const help=$("#networkModeHelp");if(help)help.textContent=mode==="offline"?"Offline režim: aplikace používá uložené soubory a nezkouší stahovat nové. Pro aktualizace přepni na Online.":mode==="online"?"Online režim: aplikace upřednostní aktuální soubory z internetu; při výpadku použije uloženou kopii.":"Automaticky: aplikace zkusí načíst aktuální soubory a při výpadku internetu použije uloženou kopii.";}
+$$("[data-network-mode]").forEach(b=>b.addEventListener("click",async()=>{await persistNetworkMode(b.dataset.networkMode);refreshNetworkStatus();toast("Režim změněn. Nastavení se použije při dalším načtení aplikace.");}));
+window.addEventListener("online",refreshNetworkStatus);window.addEventListener("offline",refreshNetworkStatus);
+
 
 // === Rozšíření: denní plán, časovač, milníky, opakování, mapa znalostí a jazyky ===
 let timerInterval=null;

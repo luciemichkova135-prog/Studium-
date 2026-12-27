@@ -72,3 +72,11 @@ VELKÁ AKTUALIZACE – KOMPLETNÍ BANKA OTÁZEK
 
 
 OPRAVA v13: Opraveno slučování uloženého pokroku s novým kurikulem. Starší lokálně uložená data již nepřepisují otázky, teorii ani příklady z aktualizace. Zachovává se mastery, poznámka, datum posledního studia a historie.
+
+ONLINE / OFFLINE PŘEPÍNÁNÍ (v14)
+- V Nastavení lze ručně zvolit Automaticky, Online nebo Offline.
+- Online režim upřednostňuje aktuální soubory ze stejného webu; při výpadku internetu použije uloženou kopii.
+- Offline režim používá pouze soubory uložené v offline cache. Aplikaci je nutné nejprve alespoň jednou načíst online.
+- Automatický režim zkouší internet a při nedostupnosti použije uložené soubory.
+- Barevný režim (světlý, tmavý, pastelový) se ukládá samostatně a při přepnutí online/offline se nemění.
+- Studijní data i nastavení jsou uložena lokálně v prohlížeči. Přepnutí režimu není synchronizace mezi zařízeními.
