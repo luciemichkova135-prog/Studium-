@@ -14623,8 +14623,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Komplexní číslo a+bi znázorňujeme bodem (a,b): vodorovná osa je reálná, svislá imaginární. Sčítání odpovídá vektorovému sčítání. Modul je vzdálenost od počátku a argument je úhel s kladnou reálnou osou, určený s ohledem na kvadrant.",
-          "examples": "Číslo z=−1+i odpovídá bodu (−1,1), leží ve II. kvadrantu a jeho modul je √2.",
+          "theory": "Komplexní číslo z=a+bi znázorňujeme bodem (a,b) v Gaussově rovině. Vodorovná osa představuje reálnou část, svislá imaginární část. Modul |z|=√(a²+b²) je vzdálenost bodu od počátku. Argument arg(z) je úhel mezi kladnou reálnou osou a polohovým vektorem; jeho hodnota závisí na zvoleném intervalu a je určena modulo 2π. Nulové komplexní číslo nemá určený argument.",
+          "examples": "Číslo z=−3+4i odpovídá bodu (−3,4), leží ve II. kvadrantu a má modul √(9+16)=5.",
           "questions": [
             {
               "prompt": "Ve kterém kvadrantu leží číslo z=−2−3i?",
@@ -14658,6 +14658,83 @@
               ],
               "answer": 1,
               "explanation": "Modul |5i|=√(0²+5²)=5."
+            },
+            {
+              "prompt": "Kterému bodu komplexní roviny odpovídá číslo z=−4+3i?",
+              "options": [
+                "(3,−4)",
+                "(−4,3)",
+                "(4,−3)",
+                "(−3,4)"
+              ],
+              "answer": 1,
+              "explanation": "Reálná část je −4 a imaginární část 3, tedy bod (−4,3)."
+            },
+            {
+              "prompt": "Ve kterém kvadrantu leží číslo z=5−2i?",
+              "options": [
+                "I.",
+                "II.",
+                "III.",
+                "IV."
+              ],
+              "answer": 3,
+              "explanation": "Reálná část je kladná a imaginární záporná, proto bod leží ve IV. kvadrantu."
+            },
+            {
+              "prompt": "Urči modul čísla z=−3+4i.",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "7"
+              ],
+              "answer": 2,
+              "explanation": "|z|=√((-3)²+4²)=√25=5."
+            },
+            {
+              "prompt": "Jaký argument má číslo z=i?",
+              "options": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2"
+              ],
+              "answer": 1,
+              "explanation": "Číslo i odpovídá bodu (0,1), který leží na kladné imaginární ose."
+            },
+            {
+              "prompt": "Které číslo odpovídá bodu (−2,0) v komplexní rovině?",
+              "options": [
+                "2i",
+                "−2",
+                "−2i",
+                "2"
+              ],
+              "answer": 1,
+              "explanation": "Bod (−2,0) má reálnou část −2 a imaginární část 0."
+            },
+            {
+              "prompt": "Jaká je vzdálenost bodů odpovídajících číslům z₁=1+i a z₂=4+5i?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "Rozdíl souřadnic je (3,4), vzdálenost je √(3²+4²)=5."
+            },
+            {
+              "prompt": "Jak se geometricky projeví sčítání dvou komplexních čísel?",
+              "options": [
+                "Násobením jejich modulů",
+                "Vektorovým součtem jejich bodových vektorů",
+                "Záměnou os",
+                "Změnou pouze imaginární části"
+              ],
+              "answer": 1,
+              "explanation": "Při sčítání se sčítají zvlášť reálné a imaginární části, což odpovídá vektorovému sčítání v rovině."
             }
           ]
         },
@@ -14667,8 +14744,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Nenulové komplexní číslo lze zapsat z=r(cosφ+i sinφ), kde r=|z|>0 a φ je argument. Při násobení se moduly násobí a argumenty sčítají; při dělení se moduly dělí a argumenty odčítají. Argument je určen modulo 2π.",
-          "examples": "Číslo 1+i má modul √2 a argument π/4, tedy z=√2(cos π/4+i sin π/4).",
+          "theory": "Každé nenulové komplexní číslo lze zapsat v goniometrickém tvaru z=r(cosφ+i sinφ), kde r=|z|>0 a φ je argument čísla. Při násobení se moduly násobí a argumenty sčítají; při dělení se moduly dělí a argumenty odčítají. Argument je určen modulo 2π, takže stejný směr popisuje nekonečně mnoho úhlů.",
+          "examples": "Číslo z=−1+i má modul √2 a argument 3π/4. Jeho goniometrický tvar je √2(cos(3π/4)+i sin(3π/4)).",
           "questions": [
             {
               "prompt": "Jaký modul má číslo 2(cosφ+i sinφ)?",
@@ -14702,6 +14779,83 @@
               ],
               "answer": 2,
               "explanation": "Číslo −1 leží na záporné reálné ose, argument je π (modulo 2π)."
+            },
+            {
+              "prompt": "Komplexní číslo má goniometrický tvar z=4(cosφ+i sinφ). Jaký je jeho modul?",
+              "options": [
+                "1",
+                "2",
+                "4",
+                "φ"
+              ],
+              "answer": 2,
+              "explanation": "Číslo r před závorkou je modul, zde r=4."
+            },
+            {
+              "prompt": "Jaký goniometrický tvar má číslo z=−2i s argumentem 3π/2?",
+              "options": [
+                "2(cos(3π/2)+i sin(3π/2))",
+                "2(cos(π/2)+i sin(π/2))",
+                "−2(cos(3π/2)+i sin(3π/2))",
+                "2(cosπ+i sinπ)"
+              ],
+              "answer": 0,
+              "explanation": "Modul je 2 a bod leží na záporné imaginární ose, jejíž argument v intervalu [0,2π) je 3π/2."
+            },
+            {
+              "prompt": "Při dělení nenulových komplexních čísel v goniometrickém tvaru se jejich argumenty",
+              "options": [
+                "sčítají",
+                "odčítají",
+                "násobí",
+                "nemění"
+              ],
+              "answer": 1,
+              "explanation": "Argument podílu je rozdíl argumentu čitatele a jmenovatele."
+            },
+            {
+              "prompt": "Jaký argument v intervalu [0,2π) má číslo −1−i?",
+              "options": [
+                "π/4",
+                "3π/4",
+                "5π/4",
+                "7π/4"
+              ],
+              "answer": 2,
+              "explanation": "Bod (−1,−1) leží ve III. kvadrantu, jeho argument je 5π/4."
+            },
+            {
+              "prompt": "Vypočti součin 2(cos 30°+i sin 30°) · 3(cos 40°+i sin 40°).",
+              "options": [
+                "5(cos 70°+i sin 70°)",
+                "6(cos 10°+i sin 10°)",
+                "6(cos 70°+i sin 70°)",
+                "6(cos 120°+i sin 120°)"
+              ],
+              "answer": 2,
+              "explanation": "Moduly se násobí: 2·3=6; argumenty se sčítají: 30°+40°=70°."
+            },
+            {
+              "prompt": "Jaký goniometrický tvar má kladné reálné číslo 5?",
+              "options": [
+                "5(cos 0+i sin 0)",
+                "5(cos π/2+i sin π/2)",
+                "5(cos π+i sin π)",
+                "5(cos 3π/2+i sin 3π/2)"
+              ],
+              "answer": 0,
+              "explanation": "Kladná reálná osa má argument 0 (případně 2kπ)."
+            },
+            {
+              "prompt": "Proč má nenulové komplexní číslo nekonečně mnoho argumentů?",
+              "options": [
+                "Protože argument může být libovolné reálné číslo",
+                "Protože se k jednomu argumentu přičítají násobky 2π",
+                "Protože má nekonečně mnoho modulů",
+                "Protože leží současně ve všech kvadrantech"
+              ],
+              "answer": 1,
+              "explanation": "Úhly lišící se o celé násobky 2π určují stejný směr, proto argument není jednoznačný."
             }
           ]
         },
@@ -14711,8 +14865,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Moivreova věta: [r(cosφ+i sinφ)]ⁿ=rⁿ(cos nφ+i sin nφ). n-té odmocniny nenulového čísla mají modul ⁿ√r a argumenty (φ+2kπ)/n pro k=0,…,n−1. V komplexní rovině tak vzniká n rovnoměrně rozmístěných kořenů.",
-          "examples": "(cosφ+i sinφ)³=cos3φ+i sin3φ. Třetí odmocniny z 1 mají argumenty 0, 2π/3 a 4π/3.",
+          "theory": "Pro z=r(cosφ+i sinφ) a celé n platí Moivreova věta zⁿ=rⁿ(cos(nφ)+i sin(nφ)). N-té odmocniny nenulového čísla mají modul n√r a argumenty (φ+2kπ)/n pro k=0,1,…,n−1. Existuje tedy právě n různých n-tých odmocnin; v komplexní rovině leží rovnoměrně na kružnici se středem v počátku.",
+          "examples": "Třetí odmocniny z čísla 1 mají modul 1 a argumenty 0, 2π/3 a 4π/3. Odpovídají třem vrcholům rovnostranného trojúhelníku na jednotkové kružnici.",
           "questions": [
             {
               "prompt": "Kolik různých komplexních n-tých odmocnin má nenulové komplexní číslo?",
@@ -14746,6 +14900,83 @@
               ],
               "answer": 1,
               "explanation": "Argumenty jsou (0+2kπ)/3 pro k=0,1,2."
+            },
+            {
+              "prompt": "Vypočti (cos 20°+i sin 20°)⁴.",
+              "options": [
+                "cos 40°+i sin 40°",
+                "cos 60°+i sin 60°",
+                "cos 80°+i sin 80°",
+                "cos 100°+i sin 100°"
+              ],
+              "answer": 2,
+              "explanation": "Podle Moivreovy věty se argument násobí čtyřmi: 4·20°=80°."
+            },
+            {
+              "prompt": "Jaký modul má každá třetí odmocnina komplexního čísla s modulem 64?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "Modul odmocniny je třetí odmocnina z 64, tedy 4."
+            },
+            {
+              "prompt": "Kolik různých komplexních řešení má rovnice z⁴=1?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "8"
+              ],
+              "answer": 2,
+              "explanation": "Rovnice z⁴=1 má právě čtyři různé komplexní kořeny."
+            },
+            {
+              "prompt": "Jaké jsou argumenty čtyř čtvrtých odmocnin z 1 v intervalu [0,2π)?",
+              "options": [
+                "0, π/2, π, 3π/2",
+                "0, π/4, π/2, 3π/4",
+                "π/4, 3π/4, 5π/4, 7π/4",
+                "0, π, 2π, 3π"
+              ],
+              "answer": 0,
+              "explanation": "Argumenty jsou (0+2kπ)/4 pro k=0,1,2,3."
+            },
+            {
+              "prompt": "Jaký výsledek dává Moivreova věta pro [2(cos 30°+i sin 30°)]³?",
+              "options": [
+                "8(cos 30°+i sin 30°)",
+                "6(cos 90°+i sin 90°)",
+                "8(cos 90°+i sin 90°)",
+                "8(cos 60°+i sin 60°)"
+              ],
+              "answer": 2,
+              "explanation": "Modul se umocní: 2³=8; argument se vynásobí třemi: 3·30°=90°."
+            },
+            {
+              "prompt": "Jaké komplexní číslo je jednou z druhých odmocnin čísla −9?",
+              "options": [
+                "3",
+                "−3",
+                "3i",
+                "−9i"
+              ],
+              "answer": 2,
+              "explanation": "Protože (3i)²=9i²=−9; druhou odmocninou je také −3i."
+            },
+            {
+              "prompt": "Jak jsou n-té odmocniny nenulového komplexního čísla rozmístěny v komplexní rovině?",
+              "options": [
+                "Vždy na reálné ose",
+                "Rovnoměrně po kružnici se středem v počátku",
+                "V jedné přímce procházející počátkem",
+                "Vždy v různých kvadrantech"
+              ],
+              "answer": 1,
+              "explanation": "Všechny odmocniny mají stejný modul a jejich argumenty se liší o 2π/n, takže leží rovnoměrně na kružnici."
             }
           ]
         }
@@ -15003,8 +15234,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kružnice se středem S(h,k) a poloměrem r má rovnici (x−h)²+(y−k)²=r². Střed je přímo čitelný z rovnice a poloměr je kladná odmocnina pravé strany. Obecnou rovnici lze úpravou na čtverec převést na středový tvar.",
-          "examples": "x²+y²−4x+2y−4=0 upravíme na (x−2)²+(y+1)²=9. Střed je (2,−1), poloměr 3.",
+          "theory": "Kružnice se středem S(h,k) a poloměrem r>0 má rovnici (x−h)²+(y−k)²=r². Obecnou rovnici x²+y²+Dx+Ey+F=0 lze doplněním na čtverec převést na středový tvar; střed je (−D/2,−E/2) a r²=(D²+E²)/4−F. Pokud r²>0 jde o reálnou kružnici, při r²=0 o jediný bod a při r²<0 nemá rovnice reálné body.",
+          "examples": "Rovnice x²+y²−6x+4y−12=0 se upraví na (x−3)²+(y+2)²=25. Střed je S(3,−2) a poloměr r=5.",
           "questions": [
             {
               "prompt": "Jaký střed a poloměr má kružnice (x−3)²+(y+2)²=16?",
@@ -15038,6 +15269,83 @@
               ],
               "answer": 0,
               "explanation": "r²=9, proto r=3."
+            },
+            {
+              "prompt": "Urči střed a poloměr kružnice x²+y²+4x−6y−12=0.",
+              "options": [
+                "S(−2,3), r=5",
+                "S(2,−3), r=5",
+                "S(−2,3), r=25",
+                "S(2,−3), r=25"
+              ],
+              "answer": 0,
+              "explanation": "Po doplnění na čtverec: (x+2)²+(y−3)²=25, tedy střed (−2,3) a poloměr 5."
+            },
+            {
+              "prompt": "Který bod leží na kružnici (x−1)²+(y+2)²=9?",
+              "options": [
+                "(1,1)",
+                "(4,−2)",
+                "(1,−2)",
+                "(−1,−2)"
+              ],
+              "answer": 0,
+              "explanation": "Pro bod (1,1) je (1−1)²+(1+2)²=0+9=9."
+            },
+            {
+              "prompt": "Jaká je rovnice kružnice se středem S(2,−1) a poloměrem 3?",
+              "options": [
+                "(x+2)²+(y−1)²=9",
+                "(x−2)²+(y+1)²=9",
+                "(x−2)²+(y−1)²=3",
+                "(x+2)²+(y+1)²=3"
+              ],
+              "answer": 1,
+              "explanation": "Středový tvar je (x−h)²+(y−k)²=r², tedy (x−2)²+(y+1)²=9."
+            },
+            {
+              "prompt": "Jaký poloměr má kružnice x²+y²−8x+2y+8=0?",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "8"
+              ],
+              "answer": 0,
+              "explanation": "Po úpravě (x−4)²+(y+1)²=9, takže r=3."
+            },
+            {
+              "prompt": "Jaká je vzájemná poloha bodu P(0,0) a kružnice x²+y²=16?",
+              "options": [
+                "Bod leží na kružnici",
+                "Bod leží uvnitř kruhu",
+                "Bod leží vně kruhu",
+                "Nelze určit"
+              ],
+              "answer": 1,
+              "explanation": "Vzdálenost bodu od středu je 0, což je menší než poloměr 4; bod leží uvnitř kruhu."
+            },
+            {
+              "prompt": "Která rovnice představuje kružnici se středem v počátku a poloměrem 7?",
+              "options": [
+                "x²+y²=7",
+                "x²+y²=14",
+                "x²+y²=49",
+                "x+y=49"
+              ],
+              "answer": 2,
+              "explanation": "Pro střed v počátku platí x²+y²=r²=49."
+            },
+            {
+              "prompt": "Co vznikne po doplnění na čtverec u rovnice kružnice v obecném tvaru x²+y²+Dx+Ey+F=0?",
+              "options": [
+                "Středový tvar kružnice",
+                "Rovnice přímky",
+                "Rovnice paraboly",
+                "Vždy elipsa"
+              ],
+              "answer": 0,
+              "explanation": "Doplněním na čtverec získáme (x−h)²+(y−k)²=r², pokud r²>0."
             }
           ]
         },
@@ -15047,8 +15355,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Elipsa se středem v počátku a hlavní osou na ose x má rovnici x²/a²+y²/b²=1, kde a≥b>0. Vrcholy na ose x jsou (±a,0), na ose y (0,±b); ohnisková vzdálenost c splňuje c²=a²−b². Součet vzdáleností od ohnisek je konstantní 2a.",
-          "examples": "U x²/25+y²/9=1 je a=5, b=3 a c=√(25−9)=4; ohniska jsou (−4,0) a (4,0).",
+          "theory": "Elipsa je množina bodů, pro které je součet vzdáleností od dvou ohnisek konstantní. Pro elipsu se středem v počátku a hlavní osou na ose x platí x²/a²+y²/b²=1, kde a≥b>0. Vrcholy jsou (±a,0) a (0,±b); ohniska jsou (±c,0), kde c²=a²−b². Je-li hlavní osa na ose y, vymění se role jmenovatelů u x² a y².",
+          "examples": "U elipsy x²/36+y²/20=1 je a=6, b=√20=2√5 a c=√(36−20)=4. Ohniska jsou (−4,0) a (4,0).",
           "questions": [
             {
               "prompt": "U elipsy x²/16+y²/9=1 jaká je délka hlavní poloosy?",
@@ -15082,6 +15390,83 @@
               ],
               "answer": 2,
               "explanation": "Na ose y jsou vrcholy (0,±b), b=√4=2."
+            },
+            {
+              "prompt": "Urči délky poloos elipsy x²/49+y²/25=1.",
+              "options": [
+                "a=7, b=5",
+                "a=5, b=7",
+                "a=49, b=25",
+                "a=7, b=25"
+              ],
+              "answer": 0,
+              "explanation": "Poloosy jsou odmocniny jmenovatelů: √49=7 a √25=5."
+            },
+            {
+              "prompt": "Jaká je ohnisková vzdálenost c elipsy s poloosami a=13 a b=5?",
+              "options": [
+                "8",
+                "10",
+                "12",
+                "18"
+              ],
+              "answer": 2,
+              "explanation": "c=√(a²−b²)=√(169−25)=√144=12."
+            },
+            {
+              "prompt": "Kde leží ohniska elipsy x²/25+y²/9=1?",
+              "options": [
+                "(0,±4)",
+                "(±4,0)",
+                "(±5,0)",
+                "(0,±3)"
+              ],
+              "answer": 1,
+              "explanation": "c=√(25−9)=4; hlavní osa je na ose x, proto ohniska jsou (±4,0)."
+            },
+            {
+              "prompt": "Jaká je délka hlavní osy elipsy x²/16+y²/4=1?",
+              "options": [
+                "2",
+                "4",
+                "8",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "Hlavní poloosa je a=4, délka hlavní osy je 2a=8."
+            },
+            {
+              "prompt": "Která rovnice popisuje elipsu se středem v počátku, hlavní poloosou 6 na ose y a vedlejší poloosou 2 na ose x?",
+              "options": [
+                "x²/36+y²/4=1",
+                "x²/4+y²/36=1",
+                "x²/6+y²/2=1",
+                "x²/2+y²/6=1"
+              ],
+              "answer": 1,
+              "explanation": "Poloosa 2 patří k x a poloosa 6 k y, proto x²/4+y²/36=1."
+            },
+            {
+              "prompt": "Jaký je součet vzdáleností libovolného bodu elipsy od obou ohnisek, má-li hlavní poloosu a=8?",
+              "options": [
+                "4",
+                "8",
+                "16",
+                "64"
+              ],
+              "answer": 2,
+              "explanation": "Základní vlastnost elipsy říká, že součet vzdáleností od ohnisek je 2a=16."
+            },
+            {
+              "prompt": "Jaký vztah platí mezi poloosami a ohniskovou vzdáleností elipsy s hlavní poloosou a?",
+              "options": [
+                "c²=a²+b²",
+                "c²=a²−b²",
+                "c=a+b",
+                "c²=b²−a² vždy"
+              ],
+              "answer": 1,
+              "explanation": "Pro elipsu platí c²=a²−b², kde a je hlavní a b vedlejší poloosa."
             }
           ]
         },
@@ -15091,8 +15476,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Hyperbola se středem v počátku a příčnou osou na ose x má rovnici x²/a²−y²/b²=1. Vrcholy jsou (±a,0), ohniska (±c,0), kde c²=a²+b². Asymptoty jsou y=±(b/a)x. Pro příčnou osu na y se role x a y zamění.",
-          "examples": "U x²/9−y²/16=1 je a=3, b=4, c=5 a asymptoty y=±(4/3)x.",
+          "theory": "Hyperbola je množina bodů, pro které je absolutní hodnota rozdílu vzdáleností od dvou ohnisek konstantní. Pro střed v počátku a příčnou osu na ose x má rovnici x²/a²−y²/b²=1; vrcholy jsou (±a,0), ohniska (±c,0), kde c²=a²+b², a asymptoty y=±(b/a)x. Při příčné ose na ose y se kladný a záporný člen v rovnici prohodí. Posunutá hyperbola má střed (h,k) a souřadnice se odpovídajícím způsobem posunou.",
+          "examples": "U hyperboly x²/9−y²/16=1 je a=3, b=4 a c=√(9+16)=5. Asymptoty jsou y=±(4/3)x a vrcholy (−3,0), (3,0).",
           "questions": [
             {
               "prompt": "U hyperboly x²/25−y²/9=1 jaké je a?",
@@ -15126,6 +15511,83 @@
               ],
               "answer": 0,
               "explanation": "a=2, b=3, proto asymptoty y=±(b/a)x=±(3/2)x."
+            },
+            {
+              "prompt": "Jaká je rovnice hyperboly se středem v počátku, příčnou osou na ose x, a=4 a b=3?",
+              "options": [
+                "x²/16−y²/9=1",
+                "x²/9−y²/16=1",
+                "x²/16+y²/9=1",
+                "y²/16−x²/9=1"
+              ],
+              "answer": 0,
+              "explanation": "Pro příčnou osu na x platí x²/a²−y²/b²=1. Dosazením a=4 a b=3 dostaneme x²/16−y²/9=1."
+            },
+            {
+              "prompt": "Jaká je ohnisková vzdálenost c hyperboly s a=5 a b=12?",
+              "options": [
+                "7",
+                "13",
+                "17",
+                "60"
+              ],
+              "answer": 1,
+              "explanation": "Pro hyperbolu platí c²=a²+b². Tedy c=√(25+144)=√169=13."
+            },
+            {
+              "prompt": "Které body jsou vrcholy hyperboly x²/16−y²/9=1?",
+              "options": [
+                "(0,±4)",
+                "(±3,0)",
+                "(±4,0)",
+                "(0,±3)"
+              ],
+              "answer": 2,
+              "explanation": "Příčná osa je na ose x a a=4, proto vrcholy leží v bodech (−4,0) a (4,0)."
+            },
+            {
+              "prompt": "Jaké asymptoty má hyperbola x²/9−y²/4=1?",
+              "options": [
+                "y=±(2/3)x",
+                "y=±(3/2)x",
+                "y=±2x",
+                "y=±3x"
+              ],
+              "answer": 0,
+              "explanation": "Zde a=3 a b=2, takže asymptoty jsou y=±(b/a)x=±(2/3)x."
+            },
+            {
+              "prompt": "Která rovnice popisuje hyperbolu s příčnou osou na ose y?",
+              "options": [
+                "x²/a²−y²/b²=1",
+                "x²/a²+y²/b²=1",
+                "y²/a²−x²/b²=1",
+                "y²/a²+x²/b²=0"
+              ],
+              "answer": 2,
+              "explanation": "Při příčné ose na ose y je kladný člen u y²: y²/a²−x²/b²=1."
+            },
+            {
+              "prompt": "Jaký je rozdíl mezi vztahem pro ohniskovou vzdálenost elipsy a hyperboly?",
+              "options": [
+                "U obou platí c²=a²−b²",
+                "U elipsy c²=a²−b², u hyperboly c²=a²+b²",
+                "U elipsy c²=a²+b², u hyperboly c²=a²−b²",
+                "U obou platí c=a+b"
+              ],
+              "answer": 1,
+              "explanation": "U elipsy je c²=a²−b², zatímco u hyperboly c²=a²+b²."
+            },
+            {
+              "prompt": "Co lze říci o asymptotách hyperboly?",
+              "options": [
+                "Hyperbola se k nim neomezeně přibližuje",
+                "Vždy je protíná ve vrcholech",
+                "Jsou to její ohniska",
+                "Vždy jsou rovnoběžné"
+              ],
+              "answer": 0,
+              "explanation": "Asymptoty jsou přímky, ke kterým se větve hyperboly při vzdalování od středu přibližují."
             }
           ]
         },
@@ -15135,8 +15597,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Parabola je množina bodů stejně vzdálených od ohniska a řídicí přímky. Základní rovnice y²=2px má vrchol v počátku, osu na ose x, ohnisko (p/2,0) a řídicí přímku x=−p/2. V běžném zápisu y²=4ax je ohnisko (a,0) a řídicí přímka x=−a.",
-          "examples": "Parabola y²=8x má 4a=8, a=2; ohnisko je (2,0), řídicí přímka x=−2.",
+          "theory": "Parabola je množina bodů stejně vzdálených od pevného ohniska a řídicí přímky. Pro vrchol v počátku a osu na ose x lze použít tvar y²=4ax: ohnisko je (a,0) a řídicí přímka x=−a. Je-li a kladné, parabola je otevřená doprava; je-li záporné, doleva. Pro osu na ose y se obdobně používá x²=4ay. Ve vrcholovém tvaru y=a(x−h)²+k je vrchol (h,k).",
+          "examples": "Parabola y²=8x má 4a=8, tedy a=2. Její ohnisko je (2,0), řídicí přímka x=−2 a vrchol (0,0).",
           "questions": [
             {
               "prompt": "Jaké ohnisko má parabola y²=12x?",
@@ -15170,6 +15632,83 @@
               ],
               "answer": 1,
               "explanation": "4a=16, a=4, řídicí přímka je x=−a=−4."
+            },
+            {
+              "prompt": "Jaké ohnisko má parabola y²=20x?",
+              "options": [
+                "(5,0)",
+                "(10,0)",
+                "(0,5)",
+                "(−5,0)"
+              ],
+              "answer": 0,
+              "explanation": "Porovnáme s y²=4ax: 4a=20, tedy a=5. Ohnisko je (a,0)=(5,0)."
+            },
+            {
+              "prompt": "Jaká je řídicí přímka paraboly y²=4x?",
+              "options": [
+                "x=4",
+                "x=−1",
+                "y=−1",
+                "x=1"
+              ],
+              "answer": 1,
+              "explanation": "Z rovnice vychází a=1; řídicí přímka je x=−a, tedy x=−1."
+            },
+            {
+              "prompt": "Kterým směrem je otevřená parabola y²=−12x?",
+              "options": [
+                "Doprava",
+                "Doleva",
+                "Nahoru",
+                "Dolů"
+              ],
+              "answer": 1,
+              "explanation": "Záporný koeficient u x znamená, že parabola s osou na ose x je otevřená doleva."
+            },
+            {
+              "prompt": "Jaké souřadnice má vrchol paraboly y=(x+3)²−2?",
+              "options": [
+                "(3,−2)",
+                "(−3,2)",
+                "(−3,−2)",
+                "(2,−3)"
+              ],
+              "answer": 2,
+              "explanation": "Ve vrcholovém tvaru y=(x−h)²+k je vrchol (h,k). Zde h=−3 a k=−2."
+            },
+            {
+              "prompt": "Která rovnice představuje parabolu s vrcholem v počátku otevřenou nahoru?",
+              "options": [
+                "x²=−4y",
+                "x²=4y",
+                "y²=4x",
+                "y²=−4x"
+              ],
+              "answer": 1,
+              "explanation": "Rovnice x²=4ay pro a>0 popisuje parabolu otevřenou nahoru."
+            },
+            {
+              "prompt": "Jaká je hodnota parametru a v rovnici x²=−16y?",
+              "options": [
+                "−16",
+                "−4",
+                "4",
+                "16"
+              ],
+              "answer": 1,
+              "explanation": "Porovnáním s x²=4ay dostaneme 4a=−16, tedy a=−4."
+            },
+            {
+              "prompt": "Jaká základní vlastnost charakterizuje parabolu?",
+              "options": [
+                "Součet vzdáleností od dvou ohnisek je konstantní",
+                "Každý její bod má stejnou vzdálenost od ohniska a řídicí přímky",
+                "Všechny její body jsou stejně vzdálené od středu",
+                "Má dvě asymptoty"
+              ],
+              "answer": 1,
+              "explanation": "Parabola je množina bodů, které mají stejnou vzdálenost od pevného ohniska a řídicí přímky."
             }
           ]
         },
@@ -15179,8 +15718,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Tečna je přímka, která má s kuželosečkou v bodě dotyku společný bod a stejný směr jako její lokální průběh. U kružnice je tečna v bodě kolmá na poloměr vedený do bodu dotyku. U grafu y=f(x) je tečna v x₀ dána rovnicí y=f(x₀)+f′(x₀)(x−x₀), pokud derivace existuje.",
-          "examples": "Kružnice x²+y²=25 má v bodě (3,4) tečnu 3x+4y=25, protože normálou je poloměr (3,4).",
+          "theory": "Tečna je přímka, která má v bodě dotyku stejný okamžitý směr jako křivka. U kružnice je tečna v bodě dotyku kolmá na poloměr vedený do tohoto bodu. Pro kružnici x²+y²=r² a bod (x₀,y₀) na kružnici platí xx₀+yy₀=r². U grafu derivovatelné funkce y=f(x) je tečna v x₀ dána rovnicí y=f(x₀)+f′(x₀)(x−x₀); derivace udává její směrnici. Normála je přímka kolmá na tečnu.",
+          "examples": "Kružnice x²+y²=25 má v bodě (3,4) tečnu 3x+4y=25. U funkce f(x)=x² v bodě x₀=2 je f(2)=4 a f′(2)=4, takže tečna je y=4+4(x−2)=4x−4.",
           "questions": [
             {
               "prompt": "Jaká je tečna ke kružnici x²+y²=25 v bodě (5,0)?",
@@ -15214,6 +15753,83 @@
               ],
               "answer": 1,
               "explanation": "Rovnice tečny používá bod (x₀,f(x₀)) a směrnici f′(x₀)."
+            },
+            {
+              "prompt": "Jaká je tečna ke kružnici x²+y²=25 v bodě (0,5)?",
+              "options": [
+                "x=5",
+                "y=5",
+                "x=0",
+                "y=0"
+              ],
+              "answer": 1,
+              "explanation": "Poloměr do bodu (0,5) je svislý, tečna je na něj kolmá, tedy vodorovná přímka y=5."
+            },
+            {
+              "prompt": "Jaká je rovnice tečny ke kružnici x²+y²=25 v bodě (3,4)?",
+              "options": [
+                "3x+4y=25",
+                "4x+3y=25",
+                "3x−4y=25",
+                "x+y=25"
+              ],
+              "answer": 0,
+              "explanation": "Tečna ke kružnici se středem v počátku v bodě (x₀,y₀) má rovnici xx₀+yy₀=r². Dostaneme 3x+4y=25."
+            },
+            {
+              "prompt": "Urči směrnici tečny ke grafu f(x)=x³ v bodě x=2.",
+              "options": [
+                "4",
+                "6",
+                "8",
+                "12"
+              ],
+              "answer": 3,
+              "explanation": "Derivace je f′(x)=3x², takže f′(2)=3·4=12. Správná hodnota je 12."
+            },
+            {
+              "prompt": "Jaký bod dotyku má tečna ke grafu f(x)=x² pro x₀=−2?",
+              "options": [
+                "(−2,4)",
+                "(2,−4)",
+                "(−2,−4)",
+                "(4,−2)"
+              ],
+              "answer": 0,
+              "explanation": "Souřadnice bodu dotyku jsou (x₀,f(x₀))=(−2,4)."
+            },
+            {
+              "prompt": "Jaká je rovnice tečny ke grafu f(x)=x² v bodě x₀=1?",
+              "options": [
+                "y=2x−1",
+                "y=x+1",
+                "y=−2x+3",
+                "y=2x+1"
+              ],
+              "answer": 0,
+              "explanation": "f(1)=1 a f′(1)=2. Proto y=1+2(x−1)=2x−1."
+            },
+            {
+              "prompt": "Co je normála ke kuželosečce v bodě dotyku?",
+              "options": [
+                "Přímka rovnoběžná s tečnou",
+                "Přímka kolmá na tečnu v bodě dotyku",
+                "Osa souměrnosti každé kuželosečky",
+                "Vždy přímka procházející počátkem"
+              ],
+              "answer": 1,
+              "explanation": "Normála je přímka kolmá na tečnu v bodě dotyku."
+            },
+            {
+              "prompt": "Kdy lze použít vzorec y=f(x₀)+f′(x₀)(x−x₀) pro tečnu grafu?",
+              "options": [
+                "Když je funkce v x₀ derivovatelná",
+                "Pouze když x₀=0",
+                "Pouze pro lineární funkce",
+                "Když f(x₀)=0"
+              ],
+              "answer": 0,
+              "explanation": "Vzorec vyžaduje existenci derivace v bodě x₀; její hodnota udává směrnici tečny."
             }
           ]
         },
@@ -15223,8 +15839,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Bod v rovině lze popsat polárními souřadnicemi (r,φ), kde r je vzdálenost od počátku a φ úhel od kladné osy x. Převod na kartézské souřadnice: x=r cosφ, y=r sinφ. Pro r≥0 je φ určeno modulo 2π; záporné r lze převést změnou úhlu o π.",
-          "examples": "Pro r=2 a φ=60° je x=1 a y=√3.",
+          "theory": "Polární souřadnice bodu jsou (r,φ), kde r je vzdálenost bodu od počátku a φ je úhel měřený od kladné poloosy x. Převod na kartézské souřadnice je x=r cosφ a y=r sinφ. Pro r>0 určují úhly φ a φ+2kπ stejný bod. Počátek má r=0 a úhel u něj není jednoznačný. Záporné r lze nahradit kladným r a změnou úhlu o π.",
+          "examples": "Pro r=2 a φ=60° je x=2cos60°=1 a y=2sin60°=√3, tedy kartézský bod (1,√3).",
           "questions": [
             {
               "prompt": "Převeď r=2, φ=0° na kartézské souřadnice.",
@@ -15258,6 +15874,83 @@
               ],
               "answer": 1,
               "explanation": "r je radiální vzdálenost bodu od počátku."
+            },
+            {
+              "prompt": "Převeď polární souřadnice r=3, φ=180° na kartézské.",
+              "options": [
+                "(3,0)",
+                "(0,3)",
+                "(−3,0)",
+                "(0,−3)"
+              ],
+              "answer": 2,
+              "explanation": "x=3cos180°=−3 a y=3sin180°=0."
+            },
+            {
+              "prompt": "Jaké polární souřadnice může mít bod (0,−2), pokud r je nezáporné?",
+              "options": [
+                "r=2, φ=90°",
+                "r=2, φ=270°",
+                "r=−2, φ=90°",
+                "r=−2, φ=0°"
+              ],
+              "answer": 1,
+              "explanation": "Bod leží 2 jednotky od počátku na záporné ose y, tedy φ=270° (neboli −90°)."
+            },
+            {
+              "prompt": "Jaké kartézské souřadnice odpovídají r=2 a φ=45°?",
+              "options": [
+                "(√2,√2)",
+                "(2,2)",
+                "(1,√3)",
+                "(√3,1)"
+              ],
+              "answer": 0,
+              "explanation": "x=2cos45°=√2 a y=2sin45°=√2."
+            },
+            {
+              "prompt": "Která polární souřadnice určuje směr bodu od počátku?",
+              "options": [
+                "r",
+                "φ",
+                "x",
+                "y"
+              ],
+              "answer": 1,
+              "explanation": "Úhel φ určuje směr; r určuje vzdálenost od počátku."
+            },
+            {
+              "prompt": "Které polární souřadnice odpovídají počátku roviny?",
+              "options": [
+                "r=1, φ=0",
+                "r=0, φ=libovolné",
+                "r=−1, φ=0",
+                "r=0, φ=0 pouze"
+              ],
+              "answer": 1,
+              "explanation": "V počátku je vzdálenost r=0; úhel pak nemá geometricky jednoznačný význam."
+            },
+            {
+              "prompt": "Který zápis popisuje stejný bod jako (r,φ) pro r>0?",
+              "options": [
+                "(r,φ+2π)",
+                "(r+1,φ)",
+                "(−r,φ)",
+                "(r,φ/2) vždy"
+              ],
+              "answer": 0,
+              "explanation": "Přičtení celého otočení 2π nemění směr ani vzdálenost, a tedy ani bod."
+            },
+            {
+              "prompt": "Jak lze vyjádřit polární souřadnice z kartézských souřadnic (x,y)?",
+              "options": [
+                "r=x+y, φ=x/y",
+                "r=√(x²+y²), úhel φ určí poloha bodu",
+                "r=x²+y², φ=0",
+                "r=xy, φ=x−y"
+              ],
+              "answer": 1,
+              "explanation": "Vzdálenost od počátku je √(x²+y²); úhel určíme podle kvadrantu, například pomocí arctan s korekcí kvadrantu."
             }
           ]
         }
@@ -15515,8 +16208,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Definiční obor D(f) obsahuje všechna x, pro která je předpis funkce smysluplný. Obor hodnot H(f) tvoří všechny skutečně nabývané hodnoty f(x). U zlomku nesmí být jmenovatel nula; pod sudou odmocninou musí být nezáporné číslo; argument logaritmu musí být kladný.",
-          "examples": "Pro f(x)=√(x−2) je definiční obor ⟨2;∞) a obor hodnot ⟨0;∞).",
+          "theory": "Definiční obor D(f) je množina všech vstupních hodnot x, pro které má předpis funkce smysl. Obor hodnot H(f) je množina všech výstupních hodnot f(x), kterých funkce skutečně nabývá. U zlomku nesmí být jmenovatel nulový; pod sudou odmocninou musí být nezáporný výraz; argument logaritmu musí být kladný. Obor hodnot určujeme z vlastností funkce nebo jejího grafu, nikoli pouze z předpisu pro x.",
+          "examples": "Pro f(x)=√(x−2) musí platit x−2≥0, takže D(f)=[2,∞). Protože druhá odmocnina je nezáporná a může růst bez omezení, H(f)=[0,∞).",
           "questions": [
             {
               "prompt": "Urči definiční obor f(x)=1/(x−3).",
@@ -15550,6 +16243,83 @@
               ],
               "answer": 2,
               "explanation": "Druhá mocnina je vždy nezáporná a nuly dosáhne pro x=0."
+            },
+            {
+              "prompt": "Urči definiční obor f(x)=√(x+4).",
+              "options": [
+                "x≥−4",
+                "x≤−4",
+                "x≠−4",
+                "všechna reálná x"
+              ],
+              "answer": 0,
+              "explanation": "Musí platit x+4≥0, tedy x≥−4."
+            },
+            {
+              "prompt": "Urči definiční obor f(x)=ln(x−2).",
+              "options": [
+                "x≥2",
+                "x>2",
+                "x<2",
+                "x≠2"
+              ],
+              "answer": 1,
+              "explanation": "Argument logaritmu musí být kladný: x−2>0, tedy x>2."
+            },
+            {
+              "prompt": "Jaký je obor hodnot funkce f(x)=−x² pro x∈ℝ?",
+              "options": [
+                "⟨0;∞)",
+                "(−∞;0⟩",
+                "ℝ",
+                "(0;∞)"
+              ],
+              "answer": 1,
+              "explanation": "Hodnoty −x² jsou vždy nekladné a maximum 0 nastává pro x=0."
+            },
+            {
+              "prompt": "Jaký je definiční obor funkce f(x)=1/(x²−9)?",
+              "options": [
+                "ℝ",
+                "ℝ\\{−3,3}",
+                "ℝ\\{3}",
+                "ℝ\\{−9,9}"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel nesmí být nula: x²−9=(x−3)(x+3), proto x nesmí být 3 ani −3."
+            },
+            {
+              "prompt": "Jaký je obor hodnot funkce f(x)=|x|?",
+              "options": [
+                "ℝ",
+                "(−∞;0]",
+                "⟨0;∞)",
+                "⟨−1;1⟩"
+              ],
+              "answer": 2,
+              "explanation": "Absolutní hodnota je nezáporná, nabývá nuly a může být libovolně velká."
+            },
+            {
+              "prompt": "Co znamená definiční obor funkce?",
+              "options": [
+                "Množinu všech hodnot, kterých funkce dosahuje",
+                "Množinu všech přípustných vstupních hodnot x",
+                "Průsečík grafu s osou y",
+                "Množinu nul funkce"
+              ],
+              "answer": 1,
+              "explanation": "Definiční obor obsahuje všechny vstupní hodnoty, pro které je funkce definována."
+            },
+            {
+              "prompt": "Co znamená obor hodnot funkce?",
+              "options": [
+                "Množinu všech skutečně dosažených výstupních hodnot",
+                "Množinu všech reálných čísel bez omezení",
+                "Množinu všech přípustných x",
+                "Pouze kladné hodnoty funkce"
+              ],
+              "answer": 0,
+              "explanation": "Obor hodnot tvoří všechny hodnoty f(x), kterých funkce dosáhne pro x ze svého definičního oboru."
             }
           ]
         },
@@ -15559,8 +16329,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Složená funkce f∘g je dána (f∘g)(x)=f(g(x)); nejprve se aplikuje g, potom f. Inverzní funkce f⁻¹ vrací původní vstup a existuje jako funkce, je-li f prostá (případně po omezení definičního oboru). Grafy f a f⁻¹ jsou souměrné podle přímky y=x.",
-          "examples": "Pro f(x)=2x+3 je inverzní funkce f⁻¹(x)=(x−3)/2. Složení f(g(x)) pro g(x)=x² je 2x²+3.",
+          "theory": "Složení funkcí f∘g je definováno předpisem (f∘g)(x)=f(g(x)): nejprve se vypočítá g(x) a jeho výsledek se vloží do f. Definiční obor složení tvoří taková x z D(g), pro která g(x) náleží do D(f). Inverzní funkce f⁻¹ vrací původní vstup; jako funkce existuje tehdy, je-li f prostá (případně po vhodném omezení definičního oboru). Platí f⁻¹(f(x))=x na příslušném oboru a grafy f a f⁻¹ jsou souměrné podle y=x.",
+          "examples": "Pro f(x)=2x+3 a g(x)=x² je (f∘g)(x)=2x²+3. Inverzní funkce k f(x)=2x+3 vznikne záměnou x a y a vyjádřením y: f⁻¹(x)=(x−3)/2.",
           "questions": [
             {
               "prompt": "Je-li f(x)=2x+1 a g(x)=x², kolik je (f∘g)(3)?",
@@ -15594,6 +16364,83 @@
               ],
               "answer": 2,
               "explanation": "x² nabývá stejné hodnoty pro x i −x, proto není prostá na ℝ."
+            },
+            {
+              "prompt": "Je dáno f(x)=x² a g(x)=x+1. Kolik je (f∘g)(2)?",
+              "options": [
+                "5",
+                "8",
+                "9",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "Nejprve g(2)=3, potom f(3)=3²=9."
+            },
+            {
+              "prompt": "Pro f(x)=3x−6 urči inverzní funkci.",
+              "options": [
+                "f⁻¹(x)=3x+6",
+                "f⁻¹(x)=(x+6)/3",
+                "f⁻¹(x)=(x−6)/3",
+                "f⁻¹(x)=6−3x"
+              ],
+              "answer": 1,
+              "explanation": "Z rovnice y=3x−6 vyjádříme x=(y+6)/3; po záměně proměnných dostaneme f⁻¹(x)=(x+6)/3."
+            },
+            {
+              "prompt": "Jaká je hodnota (g∘f)(x), jestliže f(x)=2x a g(x)=x−5?",
+              "options": [
+                "2x−5",
+                "2x−10",
+                "2x+5",
+                "x−10"
+              ],
+              "answer": 0,
+              "explanation": "Nejprve f(x)=2x a potom g(2x)=2x−5."
+            },
+            {
+              "prompt": "Která funkce je inverzní sama k sobě na ℝ?",
+              "options": [
+                "f(x)=x+2",
+                "f(x)=2x",
+                "f(x)=−x",
+                "f(x)=x²"
+              ],
+              "answer": 2,
+              "explanation": "Pro f(x)=−x platí f(f(x))=−(−x)=x, takže její inverzní funkcí je opět ona sama."
+            },
+            {
+              "prompt": "Jaký je definiční obor složené funkce f(g(x))?",
+              "options": [
+                "Vždy celý ℝ",
+                "Všechny x z D(g), pro které g(x) patří do D(f)",
+                "Vždy průnik D(f) a D(g)",
+                "Pouze hodnoty, kde f(x)=g(x)"
+              ],
+              "answer": 1,
+              "explanation": "Vstup musí být přípustný pro g a výstup g(x) musí patřit do definičního oboru funkce f."
+            },
+            {
+              "prompt": "Je-li f prostá a f(4)=7, kolik je f⁻¹(7)?",
+              "options": [
+                "4",
+                "7",
+                "11",
+                "Nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "Inverzní funkce vrací původní vstup: z f(4)=7 plyne f⁻¹(7)=4."
+            },
+            {
+              "prompt": "Jaký geometrický vztah mají grafy prosté funkce a její inverzní funkce?",
+              "options": [
+                "Jsou rovnoběžné",
+                "Jsou souměrné podle osy x",
+                "Jsou souměrné podle přímky y=x",
+                "Vždy se protínají v počátku"
+              ],
+              "answer": 2,
+              "explanation": "Záměna vstupní a výstupní hodnoty odpovídá osové souměrnosti podle přímky y=x."
             }
           ]
         },
@@ -15603,8 +16450,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Graf y=f(x)+d se posune svisle o d; y=f(x−c) vodorovně doprava o c. Násobení f(x) koeficientem a mění svislé měřítko (při a<0 také převrací graf podle osy x). Funkce f(ax) mění vodorovné měřítko; pro a>1 dochází ke zúžení.",
-          "examples": "Graf y=(x−2)²+3 vznikne z y=x² posunem o 2 doprava a o 3 nahoru.",
+          "theory": "Základní transformace grafů mění polohu, orientaci nebo měřítko grafu. Předpis f(x)+d posouvá graf svisle o d; f(x−c) jej posouvá vodorovně doprava o c. Násobení funkční hodnoty koeficientem a mění svislé měřítko; pro a<0 se graf navíc převrátí podle osy x. Záměna x za −x znamená souměrnost podle osy y. Předpis f(ax) mění vodorovné měřítko; při |a|>1 se graf vodorovně stlačí.",
+          "examples": "Graf y=(x−2)²+3 vznikne z grafu y=x² posunem o 2 doprava a o 3 nahoru. Graf y=−2f(x) vznikne převrácením podle osy x a zdvojnásobením svislých vzdáleností od osy x.",
           "questions": [
             {
               "prompt": "Jak vznikne graf y=f(x)+5 z grafu y=f(x)?",
@@ -15638,6 +16485,83 @@
               ],
               "answer": 1,
               "explanation": "Výraz x−3 uvnitř argumentu posouvá graf doprava o 3."
+            },
+            {
+              "prompt": "Graf y=f(x)+4 vznikne z grafu y=f(x) jakou transformací?",
+              "options": [
+                "Posunem o 4 nahoru",
+                "Posunem o 4 doprava",
+                "Posunem o 4 dolů",
+                "Posunem o 4 doleva"
+              ],
+              "answer": 0,
+              "explanation": "Přičtení 4 k funkční hodnotě zvýší každou y-ovou souřadnici o 4."
+            },
+            {
+              "prompt": "Graf y=f(x+2) je oproti grafu y=f(x) posunut:",
+              "options": [
+                "Doprava o 2",
+                "Doleva o 2",
+                "Nahoru o 2",
+                "Dolů o 2"
+              ],
+              "answer": 1,
+              "explanation": "Změna x na x+2 posouvá graf vodorovně doleva o 2."
+            },
+            {
+              "prompt": "Co provede transformace y=2f(x)?",
+              "options": [
+                "Vodorovně roztáhne graf dvakrát",
+                "Svisle roztáhne všechny vzdálenosti od osy x dvakrát",
+                "Posune graf nahoru o 2",
+                "Převrátí graf podle osy y"
+              ],
+              "answer": 1,
+              "explanation": "Každá funkční hodnota se násobí dvěma, takže se svislé vzdálenosti od osy x zdvojnásobí."
+            },
+            {
+              "prompt": "Jak vznikne graf y=f(−x) z grafu y=f(x)?",
+              "options": [
+                "Souměrností podle osy x",
+                "Souměrností podle osy y",
+                "Posunem doleva",
+                "Změnou měřítka na ose y"
+              ],
+              "answer": 1,
+              "explanation": "Znaménko argumentu obrátí každou x-ovou souřadnici, což je souměrnost podle osy y."
+            },
+            {
+              "prompt": "Je-li f(x)=x², jaký předpis má graf posunutý o 3 doprava a o 2 dolů?",
+              "options": [
+                "y=(x+3)²+2",
+                "y=(x−3)²−2",
+                "y=(x−2)²−3",
+                "y=(x+3)²−2"
+              ],
+              "answer": 1,
+              "explanation": "Posun doprava o 3 znamená x−3 v argumentu; posun dolů o 2 znamená odečíst 2."
+            },
+            {
+              "prompt": "Co způsobí předpis y=−f(x)+1?",
+              "options": [
+                "Zrcadlení podle osy x a následný posun o 1 nahoru",
+                "Zrcadlení podle osy y a posun doprava",
+                "Pouze posun dolů o 1",
+                "Vodorovné roztažení"
+              ],
+              "answer": 0,
+              "explanation": "Záporné znaménko převrátí graf podle osy x a +1 jej poté posune nahoru."
+            },
+            {
+              "prompt": "Pro f(x)=x² je graf y=f(2x) oproti y=f(x):",
+              "options": [
+                "Vodorovně dvakrát širší",
+                "Vodorovně dvakrát užší",
+                "Posunutý doprava o 2",
+                "Svisle dvakrát vyšší"
+              ],
+              "answer": 1,
+              "explanation": "Aby argument 2x dosáhl stejné hodnoty jako původní x, stačí poloviční x; graf je vodorovně stlačen na polovinu."
             }
           ]
         },
@@ -15647,8 +16571,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Funkce zadaná po částech používá různé předpisy na různých intervalech. Při výpočtu f(x) nejprve určíme, do které části dané x patří, a až potom dosadíme. Na hranicích intervalů je třeba sledovat, zda jsou krajní body zahrnuty a zda funkce zůstává spojitá.",
-          "examples": "Je-li f(x)=x pro x<0 a f(x)=x² pro x≥0, pak f(−2)=−2 a f(3)=9.",
+          "theory": "Funkce zadaná po částech používá různé předpisy na různých intervalech. Při výpočtu nejprve určíme, která podmínka platí pro zadané x, a teprve potom dosadíme do odpovídajícího předpisu. Zvláštní pozornost vyžadují hranice intervalů: symbol < nebo > krajní bod vylučuje, zatímco ≤ nebo ≥ jej zahrnuje. Spojitost v bodě vyžaduje shodu levé a pravé limity s hodnotou funkce v tomto bodě.",
+          "examples": "Je-li f(x)=x pro x<0 a f(x)=x² pro x≥0, pak f(−2)=−2 a f(3)=9. V bodě 0 se obě části rovnají nule, takže funkce je v tomto bodě spojitá.",
           "questions": [
             {
               "prompt": "Je dáno f(x)=2x pro x<1 a f(x)=x+3 pro x≥1. Kolik je f(2)?",
@@ -15682,6 +16606,83 @@
               ],
               "answer": 1,
               "explanation": "Nula splňuje podmínku x≥0, proto se použije druhá část."
+            },
+            {
+              "prompt": "Je dáno f(x)=x+2 pro x<0 a f(x)=x² pro x≥0. Kolik je f(−3)?",
+              "options": [
+                "−1",
+                "1",
+                "9",
+                "11"
+              ],
+              "answer": 0,
+              "explanation": "Protože −3<0, použijeme první předpis: f(−3)=−3+2=−1."
+            },
+            {
+              "prompt": "Je dáno f(x)=2x pro x≤1 a f(x)=x+4 pro x>1. Kolik je f(1)?",
+              "options": [
+                "2",
+                "5",
+                "4",
+                "1"
+              ],
+              "answer": 0,
+              "explanation": "Hodnota x=1 patří do první části, protože ta obsahuje i rovnost; f(1)=2."
+            },
+            {
+              "prompt": "Funkce je f(x)=x² pro x<2 a f(x)=3x−2 pro x≥2. Kolik je f(2)?",
+              "options": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Pro x=2 platí druhá podmínka, takže f(2)=3·2−2=4."
+            },
+            {
+              "prompt": "Kdy je funkce zadaná po částech spojitá v bodě x=1?",
+              "options": [
+                "Když se levá limita, pravá limita a hodnota funkce rovnají",
+                "Když má v bodě dvě různé hodnoty",
+                "Vždy, pokud jsou předpisy polynomy",
+                "Když v bodě není definována"
+              ],
+              "answer": 0,
+              "explanation": "Spojitost vyžaduje existenci obou jednostranných limit, jejich rovnost a rovnost s hodnotou funkce v bodě."
+            },
+            {
+              "prompt": "Je dáno f(x)=x+1 pro x<2 a f(x)=5 pro x≥2. Jaká je hodnota f(2)?",
+              "options": [
+                "3",
+                "2",
+                "5",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "Bod x=2 patří do druhé části, proto f(2)=5."
+            },
+            {
+              "prompt": "Jaký je definiční obor funkce f(x)=1 pro x<0 a f(x)=x² pro x≥0?",
+              "options": [
+                "(−∞,0)",
+                "[0,∞)",
+                "ℝ",
+                "ℝ\\{0}"
+              ],
+              "answer": 2,
+              "explanation": "První předpis pokrývá všechna záporná x a druhý všechna nezáporná x; dohromady jde o ℝ."
+            },
+            {
+              "prompt": "Jak se obvykle znázorňuje krajní bod intervalu, který do dané části nepatří?",
+              "options": [
+                "Plným bodem",
+                "Prázdným kolečkem",
+                "Šipkou",
+                "Dvojitou čarou"
+              ],
+              "answer": 1,
+              "explanation": "Prázdné kolečko označuje, že krajní bod do příslušného intervalu nepatří."
             }
           ]
         },
@@ -15691,8 +16692,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Parametrické vyjádření popisuje souřadnice pomocí parametru t, například x=x(t), y=y(t). Parametr lze někdy odstranit a získat kartézskou rovnici křivky. Parametr může představovat čas, ale nemusí; jeho obor hodnot určuje, kterou část křivky popisujeme.",
-          "examples": "x=2t, y=3t+1. Z první rovnice t=x/2, tedy y=3x/2+1.",
+          "theory": "Parametrické vyjádření křivky popisuje souřadnice pomocí parametru t: x=x(t), y=y(t). Pro konkrétní hodnotu parametru získáme jeden bod křivky. Někdy lze parametr odstranit a získat kartézskou rovnici; jindy je parametrický zápis výhodnější, například při popisu pohybu. Obor hodnot parametru určuje, kterou část křivky popisujeme.",
+          "examples": "Pro x=2t a y=3t+1 vyjádříme t=x/2 a dosadíme do druhé rovnice. Dostaneme y=3x/2+1, tedy přímku.",
           "questions": [
             {
               "prompt": "Je dáno x=2t, y=t−1. Jaký bod odpovídá t=3?",
@@ -15726,6 +16727,83 @@
               ],
               "answer": 1,
               "explanation": "Pro t=0 vyjde x=1 a y=2."
+            },
+            {
+              "prompt": "Je dáno x=3t−1 a y=2t. Jaký bod odpovídá t=2?",
+              "options": [
+                "(5,4)",
+                "(6,4)",
+                "(5,2)",
+                "(4,5)"
+              ],
+              "answer": 0,
+              "explanation": "Dosazením t=2 dostaneme x=3·2−1=5 a y=2·2=4."
+            },
+            {
+              "prompt": "Parametrické rovnice x=2t+1, y=4t−3 popisují jakou přímku?",
+              "options": [
+                "y=2x−5",
+                "y=2x+5",
+                "y=x−2",
+                "y=4x−3"
+              ],
+              "answer": 0,
+              "explanation": "Z x=2t+1 plyne t=(x−1)/2. Po dosazení do y získáme y=2(x−1)−3=2x−5."
+            },
+            {
+              "prompt": "Je dáno x=cos t, y=sin t. Jakou křivku popisují pro všechna reálná t?",
+              "options": [
+                "Parabolu",
+                "Jednotkovou kružnici",
+                "Přímku",
+                "Hyperbolu"
+              ],
+              "answer": 1,
+              "explanation": "Platí x²+y²=cos²t+sin²t=1, což je jednotková kružnice."
+            },
+            {
+              "prompt": "U parametrizace x=t², y=t³ jaké hodnoty mají souřadnice pro t=−2?",
+              "options": [
+                "(4,−8)",
+                "(−4,8)",
+                "(4,8)",
+                "(−4,−8)"
+              ],
+              "answer": 0,
+              "explanation": "x=(−2)²=4 a y=(−2)³=−8."
+            },
+            {
+              "prompt": "Co se stane s popsanou částí křivky, omezíme-li parametr t pouze na interval [0,1]?",
+              "options": [
+                "Vždy se změní na přímku",
+                "Popisuje se jen část odpovídající hodnotám parametru z [0,1]",
+                "Křivka zmizí",
+                "Změní se automaticky její rovnice"
+              ],
+              "answer": 1,
+              "explanation": "Obor parametru určuje, které body parametrizované křivky se skutečně projdou nebo zobrazí."
+            },
+            {
+              "prompt": "Jak lze z parametrických rovnic x=2t, y=3t odstranit parametr t?",
+              "options": [
+                "Dosadit t=x/2 a získat y=3x/2",
+                "Dosadit t=2x a získat y=6x",
+                "Vynásobit rovnice a získat xy=6",
+                "Parametr odstranit nelze"
+              ],
+              "answer": 0,
+              "explanation": "Z první rovnice je t=x/2; po dosazení do y=3t vyjde y=3x/2."
+            },
+            {
+              "prompt": "Jakou roli může mít parametr t v modelu pohybu?",
+              "options": [
+                "Může představovat čas",
+                "Musí být vždy úhel",
+                "Vždy je roven souřadnici x",
+                "Nemůže mít fyzikální význam"
+              ],
+              "answer": 0,
+              "explanation": "V parametrickém popisu pohybu mohou x(t) a y(t) udávat polohu tělesa v čase t."
             }
           ]
         },
@@ -15735,8 +16813,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Svislá asymptota x=a může nastat, když se f(x) při přibližování k a neomezeně zvětšuje nebo zmenšuje. Vodorovná asymptota y=L odpovídá limitě f(x)→L pro x→±∞. Šikmá asymptota má tvar y=mx+b. Asymptota nemusí být grafem nikdy protnuta; může ji však i protnout.",
-          "examples": "f(x)=1/x má svislou asymptotu x=0 a vodorovnou asymptotu y=0.",
+          "theory": "Asymptota je přímka, ke které se graf funkce v určitém limitním směru přibližuje. Svislá asymptota x=a může nastat, když se f(x) při x→a z jedné či obou stran neomezeně zvětšuje v absolutní hodnotě. Vodorovná asymptota y=L odpovídá limitě f(x)→L pro x→∞ nebo x→−∞. Šikmá asymptota má tvar y=mx+b a rozdíl f(x)−(mx+b) směřuje v daném limitním směru k nule. Graf může vodorovnou nebo šikmou asymptotu v konečném bodě i protnout.",
+          "examples": "Funkce f(x)=1/x má svislou asymptotu x=0 a vodorovnou asymptotu y=0. Funkce f(x)=2x+1+1/x má pro x→∞ šikmou asymptotu y=2x+1.",
           "questions": [
             {
               "prompt": "Jaké asymptoty má f(x)=1/(x−2)?",
@@ -15770,6 +16848,83 @@
               ],
               "answer": 1,
               "explanation": "Asymptota popisuje limitní chování; průsečík v konečné hodnotě není zakázán."
+            },
+            {
+              "prompt": "Jaká je svislá asymptota funkce f(x)=2/(x+3)?",
+              "options": [
+                "x=2",
+                "x=−3",
+                "y=−3",
+                "x=3"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel je nulový pro x=−3 a funkce se při přibližování k této hodnotě neomezeně zvětšuje v absolutní hodnotě."
+            },
+            {
+              "prompt": "Jaká je vodorovná asymptota funkce f(x)=5−2/x?",
+              "options": [
+                "y=0",
+                "y=−2",
+                "y=5",
+                "x=5"
+              ],
+              "answer": 2,
+              "explanation": "Pro x→±∞ člen −2/x směřuje k nule, takže f(x) směřuje k 5."
+            },
+            {
+              "prompt": "Jaká je šikmá asymptota funkce f(x)=2x+1+1/x pro x→∞?",
+              "options": [
+                "y=2x+1",
+                "y=2x",
+                "y=1/x",
+                "y=2x+2"
+              ],
+              "answer": 0,
+              "explanation": "Rozdíl mezi funkcí a přímkou y=2x+1 je 1/x, který pro x→∞ směřuje k nule."
+            },
+            {
+              "prompt": "Které tvrzení o vodorovné asymptotě je správné?",
+              "options": [
+                "Graf ji nikdy nemůže protnout",
+                "Graf ji může v některém bodě protnout",
+                "Vždy prochází počátkem",
+                "Je vždy svislá"
+              ],
+              "answer": 1,
+              "explanation": "Asymptota popisuje chování grafu v limitě; průsečík v konečné části grafu není vyloučen."
+            },
+            {
+              "prompt": "Jak se chová funkce f(x)=1/x² pro x→∞?",
+              "options": [
+                "Roste k nekonečnu",
+                "Klesá k nule",
+                "Směřuje k 1",
+                "Nemá limitu"
+              ],
+              "answer": 1,
+              "explanation": "S rostoucím kladným x se x² zvětšuje a převrácená hodnota se blíží nule."
+            },
+            {
+              "prompt": "Která přímka je vodorovnou asymptotou funkce f(x)=(3x+1)/(x+2)?",
+              "options": [
+                "y=0",
+                "y=1",
+                "y=2",
+                "y=3"
+              ],
+              "answer": 3,
+              "explanation": "U podílu polynomů stejného stupně je limita v nekonečnu rovna podílu vedoucích koeficientů, tedy 3/1=3."
+            },
+            {
+              "prompt": "Co znamená, že přímka y=L je vodorovnou asymptotou pro x→∞?",
+              "options": [
+                "Funkce je všude rovna L",
+                "Rozdíl f(x)−L směřuje k nule pro x→∞",
+                "Graf se přímky musí dotknout",
+                "Funkce má v x=L nulovou hodnotu"
+              ],
+              "answer": 1,
+              "explanation": "Definice vodorovné asymptoty vyjadřuje, že limita funkce v nekonečnu je L."
             }
           ]
         }
@@ -16027,8 +17182,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita posloupnosti aₙ=L znamená, že se členy od určitého indexu libovolně přibližují k L. Například 1/n→0. Posloupnost může také divergovat, například (−1)ⁿ osciluje. Pro podíly polynomů v n se často porovnávají nejvyšší mocniny.",
-          "examples": "lim(n→∞)(3n+1)/(n+2)=3, protože po vydělení n dostaneme (3+1/n)/(1+2/n)→3.",
+          "theory": "Limita posloupnosti aₙ=L znamená, že pro každé kladné ε existuje index N takový, že pro všechna n>N platí |aₙ−L|<ε. Intuitivně se tedy členy od určitého místa libovolně přibližují k L. Posloupnost může konvergovat, nebo divergovat (například oscilovat či růst bez omezení). U podílů polynomů v n se často porovnávají nejvyšší mocniny a vedoucí koeficienty.",
+          "examples": "Pro aₙ=(3n+1)/(n+2) vydělíme čitatele i jmenovatele n: (3+1/n)/(1+2/n). Protože 1/n→0, limita je 3.",
           "questions": [
             {
               "prompt": "Jaká je limita posloupnosti aₙ=1/n pro n→∞?",
@@ -16062,6 +17217,83 @@
               ],
               "answer": 3,
               "explanation": "Členy střídají hodnoty 1 a −1 a nepřibližují se k jediné hodnotě."
+            },
+            {
+              "prompt": "Jaká je limita posloupnosti aₙ=(4n−1)/(2n+3) pro n→∞?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 2,
+              "explanation": "Vydělíme čitatele i jmenovatele n. Podíl se blíží poměru vedoucích koeficientů 4/2=2."
+            },
+            {
+              "prompt": "Jaká je limita posloupnosti aₙ=1/n² pro n→∞?",
+              "options": [
+                "−∞",
+                "0",
+                "1",
+                "+∞"
+              ],
+              "answer": 1,
+              "explanation": "S rostoucím n roste n² bez omezení, takže jeho převrácená hodnota se blíží nule."
+            },
+            {
+              "prompt": "Posloupnost aₙ=7+1/n má limitu:",
+              "options": [
+                "0",
+                "1",
+                "7",
+                "+∞"
+              ],
+              "answer": 2,
+              "explanation": "Člen 1/n směřuje k nule, proto aₙ směřuje k 7."
+            },
+            {
+              "prompt": "Je posloupnost aₙ=n² neomezená?",
+              "options": [
+                "Ano, roste k +∞",
+                "Ne, konverguje k 0",
+                "Konverguje k 1",
+                "Střídá dvě hodnoty"
+              ],
+              "answer": 0,
+              "explanation": "S rostoucím přirozeným n roste n² bez omezení."
+            },
+            {
+              "prompt": "Jaká je limita posloupnosti aₙ=(5n²+2)/(n²−3) pro n→∞?",
+              "options": [
+                "0",
+                "1",
+                "5",
+                "+∞"
+              ],
+              "answer": 2,
+              "explanation": "U podílu polynomů stejného stupně je limita poměr vedoucích koeficientů 5/1=5."
+            },
+            {
+              "prompt": "Které tvrzení o konvergentní posloupnosti je správné?",
+              "options": [
+                "Má vždy limitu 0",
+                "Její členy se od určitého místa libovolně přibližují k jedné konečné hodnotě",
+                "Musí být rostoucí",
+                "Musí mít všechny členy různé"
+              ],
+              "answer": 1,
+              "explanation": "Konvergence znamená, že členy posloupnosti se od určitého indexu dostávají libovolně blízko k její limitě."
+            },
+            {
+              "prompt": "Jaká je limita posloupnosti aₙ=(−1)ⁿ/n pro n→∞?",
+              "options": [
+                "1",
+                "−1",
+                "0",
+                "Neexistuje"
+              ],
+              "answer": 2,
+              "explanation": "Absolutní hodnota členu je 1/n a směřuje k nule; střídání znamének tomu nebrání."
             }
           ]
         },
@@ -16071,8 +17303,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Limita f(x) pro x→a popisuje hodnotu, ke které se f(x) blíží, když se x blíží k a, nezávisle na případné hodnotě f(a). Limity lze počítat algebraickými pravidly; při neurčitém tvaru 0/0 je třeba výraz upravit, rozložit nebo použít jiné metody.",
-          "examples": "lim(x→2)(x²−4)/(x−2)=lim(x→2)(x+2)=4 pro x≠2.",
+          "theory": "Limita lim(x→a)f(x)=L popisuje hodnotu, ke které se f(x) blíží, když se x blíží k a. Nezávisí nutně na tom, zda je f(a) definována nebo jakou má hodnotu. Pro spojité výrazy lze často dosadit přímo; při neurčitém tvaru 0/0 je třeba výraz upravit, například rozložit na součin a zkrátit společný nenulový faktor v okolí bodu.",
+          "examples": "lim(x→2)(x²−4)/(x−2) upravíme rozkladem x²−4=(x−2)(x+2). Pro x≠2 se výraz rovná x+2, a limita je tedy 4.",
           "questions": [
             {
               "prompt": "Vypočti lim(x→3)(2x+1).",
@@ -16106,6 +17338,83 @@
               ],
               "answer": 1,
               "explanation": "Limita popisuje chování funkce v okolí bodu, ne nutně její hodnotu v bodě."
+            },
+            {
+              "prompt": "Vypočti lim(x→2)(3x²−1).",
+              "options": [
+                "5",
+                "9",
+                "11",
+                "12"
+              ],
+              "answer": 2,
+              "explanation": "Polynom je spojitý, proto dosadíme x=2: 3·4−1=11."
+            },
+            {
+              "prompt": "Vypočti lim(x→1)(x²−1)/(x−1).",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "neexistuje"
+              ],
+              "answer": 2,
+              "explanation": "Rozložíme x²−1=(x−1)(x+1), zkrátíme a dostaneme limitu 1+1=2."
+            },
+            {
+              "prompt": "Vypočti lim(x→0)(sin x)/x, kde x je v radiánech.",
+              "options": [
+                "0",
+                "1",
+                "−1",
+                "neexistuje"
+              ],
+              "answer": 1,
+              "explanation": "Jde o základní goniometrickou limitu: lim(x→0) sin(x)/x=1."
+            },
+            {
+              "prompt": "Jaká je limita lim(x→3)(x²+2x)/(x+1)?",
+              "options": [
+                "3",
+                "9/4",
+                "15/4",
+                "15"
+              ],
+              "answer": 2,
+              "explanation": "Dosadíme: (9+6)/(3+1)=15/4."
+            },
+            {
+              "prompt": "Vypočti lim(x→−2)(x²+3x+2)/(x+2).",
+              "options": [
+                "−1",
+                "0",
+                "1",
+                "2"
+              ],
+              "answer": 0,
+              "explanation": "Čitatel rozložíme na (x+1)(x+2), po zkrácení limita je x+1, tedy −1."
+            },
+            {
+              "prompt": "Který výraz vznikne po úpravě (x²−9)/(x−3) pro x≠3?",
+              "options": [
+                "x−3",
+                "x+3",
+                "x²+3",
+                "1/(x+3)"
+              ],
+              "answer": 1,
+              "explanation": "Rozdíl čtverců x²−9=(x−3)(x+3); po zkrácení zůstane x+3."
+            },
+            {
+              "prompt": "Musí být funkce definována v bodě a, aby existovala lim(x→a)f(x)?",
+              "options": [
+                "Ano, vždy",
+                "Ne, limita může existovat i když f(a) není definována",
+                "Ano, a funkční hodnota musí být 0",
+                "Ne, limita existuje pouze při nespojitosti"
+              ],
+              "answer": 1,
+              "explanation": "Limita popisuje chování v okolí bodu, nikoli nutně hodnotu funkce přímo v bodě."
             }
           ]
         },
@@ -16115,8 +17424,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Levá limita x→a− sleduje hodnoty zleva, pravá limita x→a+ zprava. Oboustranná limita existuje právě tehdy, když obě jednostranné limity existují a jsou stejné. U skokových funkcí nebo svislých asymptot se mohou lišit.",
-          "examples": "Pro f(x)=1/x v bodě 0 platí limita zleva −∞ a zprava +∞, oboustranná limita jako konečné číslo neexistuje.",
+          "theory": "Levá limita lim(x→a−)f(x) sleduje chování funkce při přibližování k a hodnotami menšími než a; pravá limita lim(x→a+)f(x) sleduje hodnoty větší než a. Konečná oboustranná limita existuje právě tehdy, když obě jednostranné limity existují a jsou stejné. Jednostranné limity mohou být také nevlastní, například ±∞.",
+          "examples": "Pro f(x)=1/x platí lim(x→0−)1/x=−∞ a lim(x→0+)1/x=+∞. Proto oboustranná limita v nule neexistuje.",
           "questions": [
             {
               "prompt": "Funkce má v bodě a levou limitu 2 a pravou limitu 5. Existuje oboustranná limita?",
@@ -16150,6 +17459,83 @@
               ],
               "answer": 1,
               "explanation": "Nutné a postačující je, aby obě jednostranné limity existovaly a byly stejné."
+            },
+            {
+              "prompt": "Jaká je limita zprava lim(x→0+) 1/x?",
+              "options": [
+                "−∞",
+                "0",
+                "+∞",
+                "1"
+              ],
+              "answer": 2,
+              "explanation": "Pro kladná x blízká nule je 1/x kladné a roste bez omezení."
+            },
+            {
+              "prompt": "Jaká je limita zleva lim(x→2−) 1/(x−2)?",
+              "options": [
+                "−∞",
+                "+∞",
+                "0",
+                "2"
+              ],
+              "answer": 0,
+              "explanation": "Pro x<2 je jmenovatel záporný a jeho velikost se blíží nule, takže podíl směřuje k −∞."
+            },
+            {
+              "prompt": "Funkce je f(x)=0 pro x<1 a f(x)=3 pro x≥1. Jaká je levá limita v bodě 1?",
+              "options": [
+                "0",
+                "1",
+                "3",
+                "neexistuje"
+              ],
+              "answer": 0,
+              "explanation": "Zleva od 1 platí první předpis f(x)=0."
+            },
+            {
+              "prompt": "U stejné funkce f(x)=0 pro x<1 a f(x)=3 pro x≥1 je pravá limita v bodě 1:",
+              "options": [
+                "0",
+                "1",
+                "3",
+                "neexistuje"
+              ],
+              "answer": 2,
+              "explanation": "Zprava od 1 platí druhý předpis f(x)=3."
+            },
+            {
+              "prompt": "Existuje oboustranná limita funkce z předchozích dvou otázek v bodě 1?",
+              "options": [
+                "Ano, je 0",
+                "Ano, je 3",
+                "Ano, je 1,5",
+                "Ne, jednostranné limity se liší"
+              ],
+              "answer": 3,
+              "explanation": "Levá limita je 0 a pravá 3; protože nejsou stejné, oboustranná limita neexistuje."
+            },
+            {
+              "prompt": "Jak značíme limitu zleva v bodě a?",
+              "options": [
+                "x→a+",
+                "x→a−",
+                "x=a+",
+                "x≠a"
+              ],
+              "answer": 1,
+              "explanation": "Znaménko minus u a označuje přibližování k a z hodnot menších než a."
+            },
+            {
+              "prompt": "Pokud lim(x→a−)f(x)=4 a lim(x→a+)f(x)=4, co můžeme říci?",
+              "options": [
+                "Oboustranná limita existuje a je 4",
+                "Oboustranná limita neexistuje",
+                "Funkce musí být v a rovna 4",
+                "Funkce je určitě derivovatelná"
+              ],
+              "answer": 0,
+              "explanation": "Stejné konečné jednostranné limity zaručují existenci oboustranné limity rovné 4."
             }
           ]
         },
@@ -16159,8 +17545,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Funkce je spojitá v bodě a, pokud je definována v a, limita lim(x→a)f(x) existuje a rovná se f(a). Polynom je spojitý na ℝ; racionální funkce je spojitá všude, kde má nenulový jmenovatel. Spojitost na intervalu znamená spojitost v každém jeho bodě (s jednostrannými limity na krajích).",
-          "examples": "Funkce f(x)=x² je spojitá v x=2, protože limita i funkční hodnota jsou 4.",
+          "theory": "Funkce f je spojitá v bodě a, pokud je v a definována, existuje konečná limita lim(x→a)f(x) a tato limita se rovná f(a). Každý polynom je spojitý na ℝ; racionální funkce je spojitá všude, kde její jmenovatel není nulový. Spojitost nevyžaduje existenci derivace: například absolutní hodnota je spojitá v nule, ale v tomto bodě není derivovatelná.",
+          "examples": "Funkce f(x)=x² je spojitá v x=2, protože lim(x→2)x²=4 a zároveň f(2)=4.",
           "questions": [
             {
               "prompt": "Je polynom f(x)=x³−2x spojitý na ℝ?",
@@ -16194,6 +17580,83 @@
               ],
               "answer": 1,
               "explanation": "Spojitost vyžaduje existenci limity a její rovnost s funkční hodnotou."
+            },
+            {
+              "prompt": "Je funkce f(x)=x²+4x spojitá v bodě x=−1?",
+              "options": [
+                "Ano",
+                "Ne",
+                "Pouze zprava",
+                "Nelze určit"
+              ],
+              "answer": 0,
+              "explanation": "Každý polynom je spojitý na celé reálné ose, tedy i v −1."
+            },
+            {
+              "prompt": "Jaká je hodnota f(2), pokud f(x)=x² a chceme ověřit spojitost v bodě 2?",
+              "options": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Dosazením x=2 získáme f(2)=2²=4."
+            },
+            {
+              "prompt": "Funkce je spojitá v bodě a, jestliže:",
+              "options": [
+                "Má v bodě derivaci rovnou 1",
+                "Je definována v a a limita v a se rovná f(a)",
+                "Je rostoucí v okolí a",
+                "Má v bodě nulovou hodnotu"
+              ],
+              "answer": 1,
+              "explanation": "Spojitost v bodě vyžaduje definovanou hodnotu a, existenci limity a její rovnost s f(a)."
+            },
+            {
+              "prompt": "Je funkce f(x)=|x| spojitá v bodě x=0?",
+              "options": [
+                "Ano",
+                "Ne, má tam skok",
+                "Ne, není definována",
+                "Pouze zprava"
+              ],
+              "answer": 0,
+              "explanation": "Zleva i zprava se |x| blíží nule a f(0)=0, takže je v nule spojitá."
+            },
+            {
+              "prompt": "Může být funkce spojitá v bodě, kde není derivovatelná?",
+              "options": [
+                "Ano",
+                "Ne, nikdy",
+                "Pouze pokud je konstantní",
+                "Pouze pro x>0"
+              ],
+              "answer": 0,
+              "explanation": "Spojitost je slabší podmínka než derivovatelnost; například f(x)=|x| je spojitá v nule, ale nemá tam derivaci."
+            },
+            {
+              "prompt": "Kde je racionální funkce f(x)=1/(x²−4) spojitá?",
+              "options": [
+                "Na celé ℝ",
+                "Všude kromě x=−2 a x=2",
+                "Jen pro x=0",
+                "Nikde"
+              ],
+              "answer": 1,
+              "explanation": "Racionální funkce je spojitá tam, kde je definována; jmenovatel je nulový pro x=±2."
+            },
+            {
+              "prompt": "Co lze říci o součtu dvou funkcí spojitých v bodě a?",
+              "options": [
+                "Je v bodě a také spojitý",
+                "Nikdy není spojitý",
+                "Je spojitý pouze pokud jsou obě nulové",
+                "Jeho limita neexistuje"
+              ],
+              "answer": 0,
+              "explanation": "Součet funkcí spojitých v bodě je v tomto bodě spojitý."
             }
           ]
         },
@@ -16203,8 +17666,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Nevlastní limita může být +∞ nebo −∞ a popisuje neomezený růst či pokles funkce. Pokud lim(x→a)f(x)=±∞, často je x=a svislou asymptotou. Limity v ±∞ popisují chování pro velké absolutní hodnoty x a mohou určit vodorovné či šikmé asymptoty.",
-          "examples": "lim(x→0+)1/x=+∞ a lim(x→0−)1/x=−∞; přímka x=0 je svislou asymptotou.",
+          "theory": "Nevlastní limita +∞ nebo −∞ popisuje neomezený růst či pokles funkčních hodnot. Pokud f(x) směřuje k ±∞ při x→a, může být přímka x=a svislou asymptotou (je třeba posoudit příslušné jednostranné chování). Vodorovná asymptota y=L odpovídá konečné limitě f(x)→L pro x→+∞ nebo x→−∞. Šikmá asymptota y=mx+b splňuje, že rozdíl f(x)−(mx+b) směřuje v daném směru k nule.",
+          "examples": "Pro f(x)=1/(x−2) je x=2 svislou asymptotou a y=0 vodorovnou asymptotou, protože f(x)→0 pro x→±∞.",
           "questions": [
             {
               "prompt": "Jaká je limita lim(x→∞) 5/x?",
@@ -16238,6 +17701,83 @@
               ],
               "answer": 2,
               "explanation": "Vydělíme x²: 3+1/x²→3."
+            },
+            {
+              "prompt": "Jaká je limita lim(x→0+) 1/x²?",
+              "options": [
+                "−∞",
+                "0",
+                "+∞",
+                "1"
+              ],
+              "answer": 2,
+              "explanation": "Pro x blížící se k nule z kladné strany je x² kladné a velmi malé, takže převrácená hodnota roste k +∞."
+            },
+            {
+              "prompt": "Jaká je limita lim(x→−∞) 1/x?",
+              "options": [
+                "−∞",
+                "0",
+                "+∞",
+                "1"
+              ],
+              "answer": 1,
+              "explanation": "Převrácená hodnota záporných čísel s rostoucí absolutní hodnotou se blíží nule zdola."
+            },
+            {
+              "prompt": "Která přímka je svislou asymptotou funkce f(x)=3/(2x−6)?",
+              "options": [
+                "x=−3",
+                "x=3",
+                "y=3",
+                "x=6"
+              ],
+              "answer": 1,
+              "explanation": "Jmenovatel je nulový, když 2x−6=0, tedy x=3."
+            },
+            {
+              "prompt": "Jaká je vodorovná asymptota funkce f(x)=(2x+5)/(x−1)?",
+              "options": [
+                "y=0",
+                "y=1",
+                "y=2",
+                "y=5"
+              ],
+              "answer": 2,
+              "explanation": "Čitatel i jmenovatel mají stupeň 1, limita v nekonečnu je poměr vedoucích koeficientů 2/1=2."
+            },
+            {
+              "prompt": "Jaká je limita lim(x→∞)(4x³−x)/(2x³+7)?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "+∞"
+              ],
+              "answer": 2,
+              "explanation": "U podílu polynomů stejného stupně je limita poměr vedoucích koeficientů 4/2=2."
+            },
+            {
+              "prompt": "Pokud lim(x→a)f(x)=+∞, co to znamená?",
+              "options": [
+                "Hodnoty f(x) se při x blížícím se k a zvětšují bez omezení",
+                "Funkce má v a hodnotu +∞",
+                "Funkce je v a spojitá",
+                "Limita neexistuje ani nevlastně"
+              ],
+              "answer": 0,
+              "explanation": "Nevlastní limita +∞ popisuje neomezený růst funkčních hodnot v okolí bodu a."
+            },
+            {
+              "prompt": "Jaká je šikmá asymptota funkce f(x)=−x+4+2/x pro x→∞?",
+              "options": [
+                "y=−x+4",
+                "y=−x+2",
+                "y=4",
+                "y=2/x"
+              ],
+              "answer": 0,
+              "explanation": "Rozdíl f(x)−(−x+4)=2/x směřuje k nule, proto je asymptotou přímka y=−x+4."
             }
           ]
         },
@@ -16282,6 +17822,83 @@
               ],
               "answer": 2,
               "explanation": "Harmonická řada diverguje, ačkoli její obecný člen jde k nule."
+            },
+            {
+              "prompt": "Co jsou částečné součty nekonečné řady?",
+              "options": [
+                "Součty prvních n členů řady",
+                "Jednotlivé členy posloupnosti",
+                "Pouze poslední člen řady",
+                "Součiny prvních n členů"
+              ],
+              "answer": 0,
+              "explanation": "n-tý částečný součet je součet prvních n členů: sₙ=a₁+a₂+…+aₙ."
+            },
+            {
+              "prompt": "Kdy geometrická řada a₁+a₁q+a₁q²+… konverguje?",
+              "options": [
+                "Pro |q|>1",
+                "Pro |q|<1",
+                "Pro q=2",
+                "Pro každé q"
+              ],
+              "answer": 1,
+              "explanation": "Geometrická řada konverguje právě tehdy, když absolutní hodnota kvocientu |q| je menší než 1."
+            },
+            {
+              "prompt": "Jaký je součet geometrické řady 2+1+1/2+1/4+…?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "Nekonečno"
+              ],
+              "answer": 2,
+              "explanation": "První člen je 2 a kvocient q=1/2, takže součet je a₁/(1−q)=2/(1−1/2)=4."
+            },
+            {
+              "prompt": "Co lze usoudit, když členy řady aₙ nesměřují k nule?",
+              "options": [
+                "Řada určitě konverguje",
+                "Řada určitě diverguje",
+                "Řada má součet 0",
+                "Nelze nic usoudit"
+              ],
+              "answer": 1,
+              "explanation": "Podmínka aₙ→0 je pro konvergenci nutná. Pokud neplatí, řada musí divergovat."
+            },
+            {
+              "prompt": "Konverguje geometrická řada 1+2+4+8+…?",
+              "options": [
+                "Ano, k 1",
+                "Ano, k 8",
+                "Ne, diverguje",
+                "Jen po přičtení nuly"
+              ],
+              "answer": 2,
+              "explanation": "Její kvocient q=2, tedy |q|>1; členy ani nesměřují k nule."
+            },
+            {
+              "prompt": "Jaký je součet nekonečné geometrické řady s a₁=6 a q=1/3?",
+              "options": [
+                "6",
+                "8",
+                "9",
+                "18"
+              ],
+              "answer": 2,
+              "explanation": "Protože |q|<1, součet je a₁/(1−q)=6/(2/3)=9."
+            },
+            {
+              "prompt": "Proč samotná podmínka aₙ→0 nezaručuje konvergenci řady Σaₙ?",
+              "options": [
+                "Protože existují divergentní řady s členy směřujícími k nule",
+                "Protože členy musí být záporné",
+                "Protože každá řada má konečně mnoho členů",
+                "Protože limita aₙ musí být 1"
+              ],
+              "answer": 0,
+              "explanation": "Harmonická řada Σ1/n je příkladem řady, jejíž členy směřují k nule, ale řada diverguje."
             }
           ]
         }
@@ -16574,6 +18191,83 @@
               ],
               "answer": 1,
               "explanation": "Derivace polohy je s′(t)=5, tedy konstantní rychlost 5."
+            },
+            {
+              "prompt": "Jaký je význam derivace polohy s(t) podle času?",
+              "options": [
+                "Okamžitá rychlost",
+                "Okamžité zrychlení",
+                "Ujetá dráha vždy",
+                "Časový interval"
+              ],
+              "answer": 0,
+              "explanation": "První derivace polohy podle času vyjadřuje okamžitou rychlost."
+            },
+            {
+              "prompt": "Je-li s(t)=t³, jaká je rychlost v čase t=2?",
+              "options": [
+                "6",
+                "8",
+                "12",
+                "16"
+              ],
+              "answer": 2,
+              "explanation": "Rychlost je s′(t)=3t², tedy s′(2)=3·4=12."
+            },
+            {
+              "prompt": "Co vyjadřuje limita [f(a+h)−f(a)]/h pro h→0?",
+              "options": [
+                "Integrál funkce",
+                "Derivaci f′(a)",
+                "Hodnotu f(a)",
+                "Průměrnou hodnotu funkce"
+              ],
+              "answer": 1,
+              "explanation": "Tato limita je definiční vztah pro derivaci funkce v bodě a."
+            },
+            {
+              "prompt": "Jak souvisí derivace se směrnicí tečny ke grafu?",
+              "options": [
+                "Derivace je směrnice tečny",
+                "Derivace je délka tečny",
+                "Derivace je obsah trojúhelníku pod tečnou",
+                "Derivace je vždy souřadnice y"
+              ],
+              "answer": 0,
+              "explanation": "Derivace v bodě udává směrnici tečny ke grafu funkce v tomto bodě."
+            },
+            {
+              "prompt": "Je-li s(t)=4t², jaká je okamžitá rychlost v čase t=3?",
+              "options": [
+                "12",
+                "18",
+                "24",
+                "36"
+              ],
+              "answer": 2,
+              "explanation": "Derivace je v(t)=s′(t)=8t; pro t=3 je rychlost 24."
+            },
+            {
+              "prompt": "Co vyjadřuje druhá derivace polohy podle času?",
+              "options": [
+                "Polohu",
+                "Rychlost",
+                "Zrychlení",
+                "Průměrnou dráhu"
+              ],
+              "answer": 2,
+              "explanation": "Druhá derivace polohy je derivací rychlosti, tedy okamžité zrychlení."
+            },
+            {
+              "prompt": "Jaká je derivace konstantní funkce f(x)=7?",
+              "options": [
+                "7",
+                "1",
+                "0",
+                "x"
+              ],
+              "answer": 2,
+              "explanation": "Konstantní funkce se nemění, její okamžitá rychlost změny je proto nulová."
             }
           ]
         },
@@ -16618,6 +18312,83 @@
               ],
               "answer": 2,
               "explanation": "Základní vzorec je (ln x)′=1/x."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=7x³?",
+              "options": [
+                "7x²",
+                "21x²",
+                "21x³",
+                "3x²"
+              ],
+              "answer": 1,
+              "explanation": "Konstantní násobek zachováme a použijeme mocninné pravidlo: 7·3x²=21x²."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=√x pro x>0?",
+              "options": [
+                "√x",
+                "1/(2√x)",
+                "2√x",
+                "1/x"
+              ],
+              "answer": 1,
+              "explanation": "√x=x^(1/2), derivace je (1/2)x^(−1/2)=1/(2√x)."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=eˣ?",
+              "options": [
+                "xeˣ",
+                "eˣ",
+                "1/eˣ",
+                "ln x"
+              ],
+              "answer": 1,
+              "explanation": "Exponenciální funkce eˣ je svou vlastní derivací."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=2ˣ?",
+              "options": [
+                "2ˣ",
+                "2ˣ ln 2",
+                "2x",
+                "ln 2"
+              ],
+              "answer": 1,
+              "explanation": "Pro aˣ platí (aˣ)′=aˣ ln a; pro a=2 dostaneme 2ˣ ln 2."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=sin x?",
+              "options": [
+                "−cos x",
+                "cos x",
+                "−sin x",
+                "sin x"
+              ],
+              "answer": 1,
+              "explanation": "Základní vzorec říká (sin x)′=cos x."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=1/x pro x≠0?",
+              "options": [
+                "1/x²",
+                "−1/x²",
+                "−1/x",
+                "x"
+              ],
+              "answer": 1,
+              "explanation": "Přepíšeme 1/x=x^(−1); derivace je −x^(−2)=−1/x²."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=ln(3x) pro x>0?",
+              "options": [
+                "1/(3x)",
+                "3/x",
+                "1/x",
+                "ln 3"
+              ],
+              "answer": 2,
+              "explanation": "Řetězové pravidlo dává (ln(3x))′=(1/(3x))·3=1/x."
             }
           ]
         },
@@ -16662,6 +18433,83 @@
               ],
               "answer": 1,
               "explanation": "Pravidlo součinu je (fg)′=f′g+fg′."
+            },
+            {
+              "prompt": "Derivuj f(x)=5x⁴−3x².",
+              "options": [
+                "20x³−6x",
+                "5x³−3x",
+                "20x⁴−6x²",
+                "5x⁴−6x"
+              ],
+              "answer": 0,
+              "explanation": "Derivujeme jednotlivé členy: (5x⁴)′=20x³ a (−3x²)′=−6x."
+            },
+            {
+              "prompt": "Derivuj f(x)=(x²+1)(x+2).",
+              "options": [
+                "3x²+4x+1",
+                "2x(x+2)+x²+1",
+                "2x+x+2",
+                "x²+2"
+              ],
+              "answer": 1,
+              "explanation": "Pravidlo součinu: (x²+1)′(x+2)+(x²+1)(x+2)′=2x(x+2)+x²+1."
+            },
+            {
+              "prompt": "Jaký je vzorec pro derivaci podílu f/g?",
+              "options": [
+                "(f′g+fg′)/g²",
+                "(f′g−fg′)/g²",
+                "f′/g′",
+                "f′g−fg′"
+              ],
+              "answer": 1,
+              "explanation": "Pravidlo podílu je (f/g)′=(f′g−fg′)/g², pokud g není nulové."
+            },
+            {
+              "prompt": "Derivuj f(x)=x²+4.",
+              "options": [
+                "2x+4",
+                "2x",
+                "x²",
+                "2"
+              ],
+              "answer": 1,
+              "explanation": "Derivace součtu je součet derivací; derivace konstanty 4 je nula."
+            },
+            {
+              "prompt": "Derivuj f(x)=x²·sin x.",
+              "options": [
+                "2x cos x",
+                "2x sin x+x² cos x",
+                "x² cos x",
+                "2x sin x"
+              ],
+              "answer": 1,
+              "explanation": "Použijeme pravidlo součinu: 2x·sin x+x²·cos x."
+            },
+            {
+              "prompt": "Derivuj f(x)=(x+1)/x pro x≠0.",
+              "options": [
+                "1/x²",
+                "−1/x²",
+                "1",
+                "0"
+              ],
+              "answer": 1,
+              "explanation": "Výraz lze upravit na 1+1/x; jeho derivace je 0−1/x²."
+            },
+            {
+              "prompt": "Je-li c konstanta, jaká je derivace c·f(x)?",
+              "options": [
+                "c·f′(x)",
+                "f′(x)+c",
+                "c′·f′(x)",
+                "f(x)/c"
+              ],
+              "answer": 0,
+              "explanation": "Konstantní násobek lze vytknout: (c f)′=c f′."
             }
           ]
         },
@@ -16706,6 +18554,83 @@
               ],
               "answer": 1,
               "explanation": "Vnější derivace je e^(x²), násobíme derivací x², tedy 2x."
+            },
+            {
+              "prompt": "Derivuj f(x)=(x²+1)⁵.",
+              "options": [
+                "5(x²+1)⁴",
+                "10x(x²+1)⁴",
+                "5x(x²+1)⁴",
+                "10(x²+1)⁵"
+              ],
+              "answer": 1,
+              "explanation": "Vnější derivace je 5(x²+1)⁴ a násobíme derivací vnitřní funkce 2x."
+            },
+            {
+              "prompt": "Derivuj f(x)=cos(3x).",
+              "options": [
+                "sin(3x)",
+                "−sin(3x)",
+                "−3sin(3x)",
+                "3cos(3x)"
+              ],
+              "answer": 2,
+              "explanation": "Derivace cos(u) je −sin(u)·u′; pro u=3x je u′=3."
+            },
+            {
+              "prompt": "Derivuj f(x)=√(2x+1).",
+              "options": [
+                "1/√(2x+1)",
+                "1/[2√(2x+1)]",
+                "2√(2x+1)",
+                "√2"
+              ],
+              "answer": 0,
+              "explanation": "Derivace (2x+1)^(1/2) je (1/2)(2x+1)^(−1/2)·2=1/√(2x+1)."
+            },
+            {
+              "prompt": "Derivuj f(x)=ln(x²+1).",
+              "options": [
+                "1/(x²+1)",
+                "2x/(x²+1)",
+                "2x ln(x²+1)",
+                "ln(2x)"
+              ],
+              "answer": 1,
+              "explanation": "Derivace ln(u) je u′/u; zde u=x²+1 a u′=2x."
+            },
+            {
+              "prompt": "Derivuj f(x)=e^(4x).",
+              "options": [
+                "e^(4x)",
+                "4e^(4x)",
+                "4xe^(4x)",
+                "e^(4x)/4"
+              ],
+              "answer": 1,
+              "explanation": "Derivace e^u je e^u·u′; pro u=4x je u′=4."
+            },
+            {
+              "prompt": "Derivuj f(x)=(5−x)³.",
+              "options": [
+                "3(5−x)²",
+                "−3(5−x)²",
+                "−(5−x)²",
+                "3(5−x)³"
+              ],
+              "answer": 1,
+              "explanation": "Řetězové pravidlo: 3(5−x)²·(−1)=−3(5−x)²."
+            },
+            {
+              "prompt": "Který postup správně popisuje řetězové pravidlo?",
+              "options": [
+                "Derivujeme pouze vnitřní funkci",
+                "Derivujeme vnější funkci a násobíme derivací vnitřní funkce",
+                "Sečteme vnější a vnitřní funkci",
+                "Vždy nejprve roznásobíme všechny závorky"
+              ],
+              "answer": 1,
+              "explanation": "Pro f(g(x)) platí f′(g(x))·g′(x): derivace vnější funkce vynásobená derivací vnitřní."
             }
           ]
         },
