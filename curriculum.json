@@ -18675,6 +18675,83 @@
               ],
               "answer": 1,
               "explanation": "Funkce nejprve roste a poté klesá, proto jde o lokální maximum."
+            },
+            {
+              "prompt": "Co platí o funkci, jestliže f′(x)>0 na celém intervalu?",
+              "options": [
+                "Je na intervalu rostoucí",
+                "Je na intervalu klesající",
+                "Je konstantní",
+                "Nemá definiční obor"
+              ],
+              "answer": 0,
+              "explanation": "Kladná derivace na intervalu znamená, že funkce je na tomto intervalu rostoucí."
+            },
+            {
+              "prompt": "Funkce má v bodě a derivaci f′(a)=0. Co z toho plyne?",
+              "options": [
+                "V bodě a má vždy maximum",
+                "V bodě a má vždy minimum",
+                "Bod a je kandidátem na lokální extrém, ale nemusí jím být",
+                "Funkce je všude konstantní"
+              ],
+              "answer": 2,
+              "explanation": "Nulová derivace je nutná podmínka vnitřního extrému u diferencovatelné funkce, ale sama o sobě extrém nezaručuje."
+            },
+            {
+              "prompt": "Jaký extrém má funkce f(x)=−x² v bodě x=0?",
+              "options": [
+                "Lokální minimum",
+                "Lokální maximum",
+                "Nemá extrém",
+                "Inflexní bod"
+              ],
+              "answer": 1,
+              "explanation": "Parabola je otevřená dolů a její nejvyšší bod je (0,0), proto má maximum."
+            },
+            {
+              "prompt": "Derivace mění znaménko z − na +. Jak se funkce chová?",
+              "options": [
+                "Nejprve klesá, potom roste",
+                "Nejprve roste, potom klesá",
+                "Je konstantní",
+                "Roste na obou stranách"
+              ],
+              "answer": 0,
+              "explanation": "Záporná derivace znamená klesání a kladná růst; změna − na + tedy odpovídá minimu."
+            },
+            {
+              "prompt": "Který bod může být kritickým bodem funkce?",
+              "options": [
+                "Pouze bod, kde f(x)=0",
+                "Bod, kde f′(x)=0 nebo derivace neexistuje, pokud je funkce definována",
+                "Každý bod, kde x>0",
+                "Pouze kraj intervalu"
+              ],
+              "answer": 1,
+              "explanation": "Kritické body hledáme v definičním oboru tam, kde je derivace nulová nebo neexistuje."
+            },
+            {
+              "prompt": "Jaká je derivace f(x)=x³ a co říká o monotónnosti?",
+              "options": [
+                "3x²; funkce je rostoucí na ℝ",
+                "3x; funkce klesá na ℝ",
+                "x²; funkce je konstantní",
+                "3x²; funkce klesá na ℝ"
+              ],
+              "answer": 0,
+              "explanation": "f′(x)=3x²≥0 a funkce x³ je rostoucí na celé reálné ose."
+            },
+            {
+              "prompt": "Má funkce f(x)=x³ v bodě x=0 lokální extrém?",
+              "options": [
+                "Ano, maximum",
+                "Ano, minimum",
+                "Ne, v bodě pouze mění zakřivení",
+                "Funkce tam není definována"
+              ],
+              "answer": 2,
+              "explanation": "Derivace 3x² je na obou stranách nezáporná a nemění znaménko; funkce přes nulu dále roste."
             }
           ]
         },
@@ -18719,6 +18796,83 @@
               ],
               "answer": 0,
               "explanation": "Vnitřní lokální extrém může nastat v kritickém bodě, zejména kde f′=0."
+            },
+            {
+              "prompt": "Jaký je první krok při vyšetřování průběhu funkce?",
+              "options": [
+                "Určit definiční obor",
+                "Vypočítat integrál",
+                "Najít všechny prvočísla",
+                "Vždy nakreslit kružnici"
+              ],
+              "answer": 0,
+              "explanation": "Definiční obor určuje, pro které hodnoty x má smysl další vyšetřování funkce."
+            },
+            {
+              "prompt": "Která informace se obvykle získává z první derivace?",
+              "options": [
+                "Intervaly růstu a poklesu",
+                "Průsečík s osou y bez dosazení",
+                "Obor hodnot vždy přesně",
+                "Obsah pod grafem"
+              ],
+              "answer": 0,
+              "explanation": "Znaménko první derivace určuje monotónnost a pomáhá hledat lokální extrémy."
+            },
+            {
+              "prompt": "Obdélník má obvod 16. Jaké rozměry mají největší obsah?",
+              "options": [
+                "2×6",
+                "3×5",
+                "4×4",
+                "1×7"
+              ],
+              "answer": 2,
+              "explanation": "Při pevném obvodu má obdélník největší obsah, když je čtvercem; strana je 16/4=4."
+            },
+            {
+              "prompt": "Pro A(x)=x(12−x), kde 0<x<12, v jakém x je maximum?",
+              "options": [
+                "x=3",
+                "x=6",
+                "x=9",
+                "x=12"
+              ],
+              "answer": 1,
+              "explanation": "A(x)=12x−x², A′(x)=12−2x. Z A′=0 vyjde x=6; druhá derivace je −2, tedy maximum."
+            },
+            {
+              "prompt": "Co je inflexní bod v běžném vyšetřování průběhu funkce?",
+              "options": [
+                "Bod, ve kterém funkce mění směr růstu",
+                "Bod, ve kterém se mění zakřivení grafu",
+                "Každý průsečík s osou x",
+                "Bod, kde je funkční hodnota nulová"
+              ],
+              "answer": 1,
+              "explanation": "V inflexním bodě se mění charakter zakřivení grafu, například z konvexního na konkávní."
+            },
+            {
+              "prompt": "K čemu slouží limita při vyšetřování průběhu funkce?",
+              "options": [
+                "K určení chování u krajů definičního oboru a u asymptot",
+                "Pouze k výpočtu derivace",
+                "K určení prvočísel",
+                "K nahrazení definičního oboru"
+              ],
+              "answer": 0,
+              "explanation": "Limity popisují chování funkce při přibližování k bodům a v nekonečnu; pomáhají určit asymptoty."
+            },
+            {
+              "prompt": "Proč se při optimalizaci kontrolují také krajní body přípustného intervalu?",
+              "options": [
+                "Protože absolutní maximum nebo minimum může ležet na kraji intervalu",
+                "Protože derivace v krajních bodech vždy existuje",
+                "Protože krajní body jsou vždy extrémy",
+                "Aby se nemusela počítat derivace"
+              ],
+              "answer": 0,
+              "explanation": "Na uzavřeném intervalu může absolutní extrém nastat v kritickém bodě uvnitř i na jeho krajích."
             }
           ]
         }
@@ -19011,6 +19165,83 @@
               ],
               "answer": 0,
               "explanation": "F′(x)=−sin x, což se rovná zadané funkci."
+            },
+            {
+              "prompt": "Najdi jednu primitivní funkci k f(x)=4x³.",
+              "options": [
+                "x⁴",
+                "12x²",
+                "4x⁴",
+                "x³"
+              ],
+              "answer": 0,
+              "explanation": "Derivace x⁴ je 4x³, takže x⁴ je primitivní funkcí."
+            },
+            {
+              "prompt": "Která funkce je primitivní k f(x)=cos x?",
+              "options": [
+                "−sin x",
+                "sin x",
+                "−cos x",
+                "cos x"
+              ],
+              "answer": 1,
+              "explanation": "Derivace sin x je cos x."
+            },
+            {
+              "prompt": "Jsou F(x)=x²+2 a G(x)=x²−5 obě primitivní k f(x)=2x?",
+              "options": [
+                "Ano, liší se konstantou",
+                "Ne, pouze F",
+                "Ne, pouze G",
+                "Ne, protože mají různé derivace"
+              ],
+              "answer": 0,
+              "explanation": "Obě derivace jsou 2x; primitivní funkce se mohou lišit o libovolnou konstantu."
+            },
+            {
+              "prompt": "Jak ověříme, že F je primitivní funkcí k f?",
+              "options": [
+                "Vypočítáme F′ a ověříme, že se rovná f",
+                "Vypočítáme F+f",
+                "Dosadíme pouze x=0",
+                "Vypočítáme druhou derivaci f"
+              ],
+              "answer": 0,
+              "explanation": "Podle definice musí platit F′(x)=f(x) na daném intervalu."
+            },
+            {
+              "prompt": "Která je primitivní funkce k f(x)=3?",
+              "options": [
+                "3x+C",
+                "3+C",
+                "x³+C",
+                "0"
+              ],
+              "answer": 0,
+              "explanation": "Derivace 3x+C je 3."
+            },
+            {
+              "prompt": "Která funkce je primitivní k f(x)=1/x² pro x>0?",
+              "options": [
+                "ln x+C",
+                "−1/x+C",
+                "1/x+C",
+                "2x+C"
+              ],
+              "answer": 1,
+              "explanation": "Přepíšeme f(x)=x⁻². Primitivní funkce je x⁻¹/(−1)=−1/x+C."
+            },
+            {
+              "prompt": "Proč se dvě primitivní funkce téže funkce na intervalu liší jen konstantou?",
+              "options": [
+                "Protože jejich rozdíl má derivaci nula, a je tedy konstantní",
+                "Protože obě musí procházet počátkem",
+                "Protože obě mají stejný definiční obor jako ℝ",
+                "Protože jejich součet je vždy nula"
+              ],
+              "answer": 0,
+              "explanation": "Derivace rozdílu primitivních funkcí je 0; funkce s nulovou derivací na intervalu je konstantní."
             }
           ]
         },
@@ -19055,6 +19286,83 @@
               ],
               "answer": 0,
               "explanation": "Integrujeme po částech: ∫2x dx=x² a ∫3 dx=3x."
+            },
+            {
+              "prompt": "Vypočti ∫6x⁵ dx.",
+              "options": [
+                "x⁶+C",
+                "6x⁶+C",
+                "30x⁴+C",
+                "x⁵+C"
+              ],
+              "answer": 0,
+              "explanation": "Použijeme mocninné pravidlo: 6·x⁶/6=x⁶+C."
+            },
+            {
+              "prompt": "Vypočti ∫(3x²−2x) dx.",
+              "options": [
+                "x³−x²+C",
+                "6x−2+C",
+                "3x³−2x²+C",
+                "x³−2x+C"
+              ],
+              "answer": 0,
+              "explanation": "Integrujeme po členech: ∫3x²dx=x³ a ∫−2x dx=−x²."
+            },
+            {
+              "prompt": "Jaký je neurčitý integrál ∫1/x dx?",
+              "options": [
+                "1/x²+C",
+                "ln|x|+C",
+                "eˣ+C",
+                "x+C"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkcí k 1/x je ln|x| na intervalech, které neobsahují nulu."
+            },
+            {
+              "prompt": "Vypočti ∫eˣ dx.",
+              "options": [
+                "xeˣ+C",
+                "eˣ+C",
+                "eˣ/x+C",
+                "ln x+C"
+              ],
+              "answer": 1,
+              "explanation": "Derivace eˣ je eˣ, proto je eˣ také její primitivní funkcí."
+            },
+            {
+              "prompt": "Jaký je ∫(2cos x−sin x) dx?",
+              "options": [
+                "2sin x+cos x+C",
+                "2sin x−cos x+C",
+                "−2sin x+cos x+C",
+                "2cos x+sin x+C"
+              ],
+              "answer": 0,
+              "explanation": "Integrál 2cos x je 2sin x a integrál −sin x je cos x."
+            },
+            {
+              "prompt": "Proč neurčitý integrál obsahuje +C?",
+              "options": [
+                "Protože derivace konstanty je nula",
+                "Protože integrál musí být kladný",
+                "Protože C je vždy rovno 1",
+                "Protože se integruje jen konstanta"
+              ],
+              "answer": 0,
+              "explanation": "Všechny funkce F(x)+C mají stejnou derivaci, neboť derivace konstanty je nulová."
+            },
+            {
+              "prompt": "Vypočti ∫(4x+1) dx.",
+              "options": [
+                "2x²+x+C",
+                "4x²+x+C",
+                "2x+1+C",
+                "4+C"
+              ],
+              "answer": 0,
+              "explanation": "Integrujeme po členech: ∫4x dx=2x² a ∫1 dx=x."
             }
           ]
         },
@@ -19099,6 +19407,83 @@
               ],
               "answer": 0,
               "explanation": "Určitý integrál započítává plochy pod osou x záporně."
+            },
+            {
+              "prompt": "Vypočti ∫₀³ 2 dx.",
+              "options": [
+                "2",
+                "3",
+                "6",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "Integrál konstanty 2 na intervalu délky 3 je 2·3=6."
+            },
+            {
+              "prompt": "Vypočti ∫₁³ x dx.",
+              "options": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkce je x²/2. Dosadíme: 9/2−1/2=4."
+            },
+            {
+              "prompt": "Jaký je výsledek ∫₀² (2x+1) dx?",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              "answer": 2,
+              "explanation": "Primitivní funkce je x²+x. Na mezích: (4+2)−0=6."
+            },
+            {
+              "prompt": "Co říká Newtonova–Leibnizova formule?",
+              "options": [
+                "Určitý integrál je F(b)−F(a), kde F′=f",
+                "Určitý integrál je vždy f(b)+f(a)",
+                "Derivace je F(a)−F(b)",
+                "Integrál je vždy nulový"
+              ],
+              "answer": 0,
+              "explanation": "Najdeme primitivní funkci F a odečteme její hodnotu v dolní mezi od hodnoty v horní mezi."
+            },
+            {
+              "prompt": "Jaký je ∫₀² (−1) dx?",
+              "options": [
+                "−2",
+                "−1",
+                "0",
+                "2"
+              ],
+              "answer": 0,
+              "explanation": "Integrál konstanty −1 na intervalu délky 2 je −1·2=−2."
+            },
+            {
+              "prompt": "Pokud je f(x)≥0 na [a,b], co vyjadřuje ∫ₐᵇ f(x)dx?",
+              "options": [
+                "Obsah oblasti mezi grafem, osou x a svislými přímkami x=a, x=b",
+                "Vždy délku intervalu",
+                "Derivaci f v bodě b",
+                "Počet nul funkce"
+              ],
+              "answer": 0,
+              "explanation": "Při nezáporné funkci odpovídá určitý integrál geometrickému obsahu pod grafem na daném intervalu."
+            },
+            {
+              "prompt": "Jak se změní ∫ᵇₐ f(x)dx při prohození mezí?",
+              "options": [
+                "Zůstane stejné",
+                "Změní znaménko",
+                "Vždy se změní na nulu",
+                "Vynásobí se dvěma"
+              ],
+              "answer": 1,
+              "explanation": "Platí ∫ᵇₐ f(x)dx=−∫ₐᵇ f(x)dx."
             }
           ]
         },
@@ -19143,6 +19528,83 @@
               ],
               "answer": 2,
               "explanation": "Primitivní funkce je 4x; 4·3−4·0=12."
+            },
+            {
+              "prompt": "Vypočti ∫₂⁴ 3x² dx.",
+              "options": [
+                "48",
+                "56",
+                "60",
+                "64"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkcí je x³. Dosadíme 4³−2³=64−8=56."
+            },
+            {
+              "prompt": "Vypočti ∫₀² (x+1) dx.",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 2,
+              "explanation": "Primitivní funkcí je x²/2+x. Hodnota v 2 je 2+2=4 a v 0 je 0."
+            },
+            {
+              "prompt": "Je-li F′(x)=f(x), čemu se rovná ∫ₐᵇ f(x) dx?",
+              "options": [
+                "F(a)+F(b)",
+                "F(a)−F(b)",
+                "F(b)−F(a)",
+                "f(b)−f(a)"
+              ],
+              "answer": 2,
+              "explanation": "Newtonova–Leibnizova formule stanoví rozdíl hodnot primitivní funkce: horní mez minus dolní mez."
+            },
+            {
+              "prompt": "Vypočti ∫₁³ 5 dx.",
+              "options": [
+                "5",
+                "10",
+                "12",
+                "15"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkcí konstanty 5 je 5x. Dosadíme 5·3−5·1=15−5=10."
+            },
+            {
+              "prompt": "Vypočti ∫₀¹ 6x dx.",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "Primitivní funkcí je 3x². Dosadíme 3·1²−3·0²=3."
+            },
+            {
+              "prompt": "Proč se při výpočtu určitého integrálu odečítá hodnota v dolní mezi?",
+              "options": [
+                "Abychom získali změnu primitivní funkce na intervalu",
+                "Aby integrál byl vždy kladný",
+                "Protože dolní mez musí být nula",
+                "Abychom odstranili proměnnou x"
+              ],
+              "answer": 0,
+              "explanation": "Určitý integrál vyjadřuje rozdíl hodnot primitivní funkce na koncích intervalu."
+            },
+            {
+              "prompt": "Vypočti ∫₋₁¹ 2x dx.",
+              "options": [
+                "−2",
+                "0",
+                "1",
+                "2"
+              ],
+              "answer": 1,
+              "explanation": "Primitivní funkcí je x². Dosadíme 1²−(−1)²=1−1=0."
             }
           ]
         },
@@ -19187,6 +19649,83 @@
               ],
               "answer": 1,
               "explanation": "Geometrický obsah je nezáporný, proto je nutné záporné části obrátit na kladné."
+            },
+            {
+              "prompt": "Jaký je obsah pod grafem y=3x na intervalu ⟨0,2⟩?",
+              "options": [
+                "3",
+                "5",
+                "6",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "Obsah je ∫₀²3x dx=[3x²/2]₀²=6."
+            },
+            {
+              "prompt": "Funkce je na celém intervalu pod osou x. Jaký vztah má geometrický obsah k určitému integrálu?",
+              "options": [
+                "Je záporný",
+                "Je roven absolutní hodnotě určitého integrálu",
+                "Je vždy nulový",
+                "Je roven derivaci funkce"
+              ],
+              "answer": 1,
+              "explanation": "Určitý integrál je v tomto případě záporný, ale geometrický obsah je nezáporný, tedy jeho absolutní hodnota."
+            },
+            {
+              "prompt": "Graf y=x−1 protíná osu x v bodě x=1. Kde je funkce záporná?",
+              "options": [
+                "Pro x<1",
+                "Pro x>1",
+                "Jen v x=1",
+                "Nikde"
+              ],
+              "answer": 0,
+              "explanation": "Pro x<1 platí x−1<0, takže graf leží pod osou x."
+            },
+            {
+              "prompt": "Jaký je geometrický obsah mezi grafem y=x−1 a osou x na intervalu ⟨0,2⟩?",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Na ⟨0,1⟩ je obsah trojúhelníku 1/2 a na ⟨1,2⟩ také 1/2. Celkem 1."
+            },
+            {
+              "prompt": "Jaký obsah má oblast pod konstantním grafem y=4 od x=1 do x=5?",
+              "options": [
+                "4",
+                "10",
+                "16",
+                "20"
+              ],
+              "answer": 2,
+              "explanation": "Jde o obdélník se šířkou 5−1=4 a výškou 4. Obsah je 16."
+            },
+            {
+              "prompt": "Který integrál vyjadřuje geometrický obsah mezi grafem f a osou x na ⟨a,b⟩?",
+              "options": [
+                "∫ₐᵇ f′(x) dx",
+                "∫ₐᵇ |f(x)| dx",
+                "f(b)−f(a)",
+                "∫ₐᵇ x f(x) dx"
+              ],
+              "answer": 1,
+              "explanation": "Absolutní hodnota zajistí, že části grafu pod osou x přispívají kladným obsahem."
+            },
+            {
+              "prompt": "Je-li f(x)≥0 na ⟨a,b⟩, jaký je obsah oblasti pod grafem?",
+              "options": [
+                "−∫ₐᵇf(x)dx",
+                "∫ₐᵇf(x)dx",
+                "f(a)+f(b)",
+                "∫ₐᵇf′(x)dx"
+              ],
+              "answer": 1,
+              "explanation": "Pokud graf neleží pod osou x, určitý integrál přímo udává geometrický obsah."
             }
           ]
         },
@@ -19231,6 +19770,83 @@
               ],
               "answer": 2,
               "explanation": "W=∫₀³2x dx=[x²]₀³=9 J."
+            },
+            {
+              "prompt": "Rychlost je v(t)=2t m/s. Jakou dráhu těleso urazí od t=0 do t=3 s, pokud se pohybuje stále stejným směrem?",
+              "options": [
+                "3 m",
+                "6 m",
+                "9 m",
+                "12 m"
+              ],
+              "answer": 2,
+              "explanation": "Dráha je ∫₀³2t dt=[t²]₀³=9 m."
+            },
+            {
+              "prompt": "Průřez tělesa má konstantní plochu 7 cm² a délku 4 cm. Jaký je objem?",
+              "options": [
+                "11 cm³",
+                "14 cm³",
+                "21 cm³",
+                "28 cm³"
+              ],
+              "answer": 3,
+              "explanation": "Objem je plocha průřezu krát délka: 7·4=28 cm³."
+            },
+            {
+              "prompt": "Síla 5 N působí ve směru pohybu po dráze 3 m. Jaká je vykonaná práce?",
+              "options": [
+                "8 J",
+                "15 J",
+                "2 J",
+                "30 J"
+              ],
+              "answer": 1,
+              "explanation": "Při konstantní síle ve směru pohybu platí W=F·s=5·3=15 J."
+            },
+            {
+              "prompt": "Co vyjadřuje určitý integrál rychlosti podle času?",
+              "options": [
+                "Změnu polohy (orientované posunutí)",
+                "Zrychlení",
+                "Hmotnost",
+                "Okamžitou rychlost"
+              ],
+              "answer": 0,
+              "explanation": "Integrál v(t) dt udává změnu polohy. Dráhu získáme přímo tehdy, když se směr pohybu nemění."
+            },
+            {
+              "prompt": "Při rotaci grafu y=f(x) kolem osy x používáme metodu disků. Jaký je obsah kruhového průřezu?",
+              "options": [
+                "2πf(x)",
+                "πf(x)",
+                "π[f(x)]²",
+                "[f(x)]²/π"
+              ],
+              "answer": 2,
+              "explanation": "Poloměrem disku je |f(x)|, takže obsah průřezu je πr²=π[f(x)]²."
+            },
+            {
+              "prompt": "Objem vzniklý rotací y=2 kolem osy x na intervalu ⟨0,3⟩ je:",
+              "options": [
+                "6π",
+                "9π",
+                "12π",
+                "18π"
+              ],
+              "answer": 2,
+              "explanation": "V=π∫₀³2² dx=π·4·3=12π."
+            },
+            {
+              "prompt": "Jaká je jednotka práce v soustavě SI?",
+              "options": [
+                "newton (N)",
+                "joule (J)",
+                "watt (W)",
+                "pascal (Pa)"
+              ],
+              "answer": 1,
+              "explanation": "Práce se měří v joulech; 1 J = 1 N·m."
             }
           ]
         }
@@ -19525,6 +20141,83 @@
               ],
               "answer": 2,
               "explanation": "Číselná hodnota bez jednotky není úplným zápisem měření."
+            },
+            {
+              "prompt": "Která z následujících veličin je základní veličinou SI?",
+              "options": [
+                "Síla",
+                "Tlak",
+                "Teplota",
+                "Energie"
+              ],
+              "answer": 2,
+              "explanation": "Termodynamická teplota je základní veličina SI a její jednotkou je kelvin."
+            },
+            {
+              "prompt": "Jaká je základní jednotka látkového množství?",
+              "options": [
+                "gram",
+                "mol",
+                "kandela",
+                "kelvin"
+              ],
+              "answer": 1,
+              "explanation": "Látkové množství je základní veličina SI a měří se v molech (mol)."
+            },
+            {
+              "prompt": "Která jednotka odpovídá elektrickému napětí?",
+              "options": [
+                "ampér",
+                "watt",
+                "volt",
+                "ohm"
+              ],
+              "answer": 2,
+              "explanation": "Elektrické napětí se měří ve voltech (V)."
+            },
+            {
+              "prompt": "Jak lze vyjádřit joule v základních jednotkách SI?",
+              "options": [
+                "kg·m²/s²",
+                "kg·m/s²",
+                "kg/s",
+                "m/s"
+              ],
+              "answer": 0,
+              "explanation": "Joule je newton krát metr: kg·m/s² · m = kg·m²/s²."
+            },
+            {
+              "prompt": "Která veličina má jednotku pascal (Pa)?",
+              "options": [
+                "Výkon",
+                "Tlak",
+                "Energie",
+                "Elektrický náboj"
+              ],
+              "answer": 1,
+              "explanation": "Pascal je jednotka tlaku; 1 Pa = 1 N/m²."
+            },
+            {
+              "prompt": "Kolik základních jednotek má soustava SI?",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "answer": 2,
+              "explanation": "Soustava SI má sedm základních jednotek."
+            },
+            {
+              "prompt": "Jaká jednotka SI se používá pro svítivost?",
+              "options": [
+                "kandela (cd)",
+                "lumen (lm)",
+                "lux (lx)",
+                "watt (W)"
+              ],
+              "answer": 0,
+              "explanation": "Základní jednotkou svítivosti v SI je kandela (cd)."
             }
           ]
         },
@@ -19545,7 +20238,7 @@
                 "360 m",
                 "36 000 m"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "1 km = 1 000 m, tedy 3,6 · 1 000 = 3 600 m."
             },
             {
@@ -19567,8 +20260,85 @@
                 "150 m/s",
                 "15 m/s"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "54 · 1 000 / 3 600 = 15 m/s."
+            },
+            {
+              "prompt": "Převeď 250 cm na metry.",
+              "options": [
+                "0,25 m",
+                "2,5 m",
+                "25 m",
+                "2500 m"
+              ],
+              "answer": 1,
+              "explanation": "100 cm = 1 m, proto 250 cm = 250/100 = 2,5 m."
+            },
+            {
+              "prompt": "Kolik metrů čtverečních je 3 m²?",
+              "options": [
+                "300 cm²",
+                "3 000 cm²",
+                "30 000 cm²",
+                "30 cm²"
+              ],
+              "answer": 2,
+              "explanation": "1 m² = 10 000 cm², proto 3 m² = 30 000 cm²."
+            },
+            {
+              "prompt": "Převeď 72 km/h na m/s.",
+              "options": [
+                "10 m/s",
+                "15 m/s",
+                "20 m/s",
+                "25 m/s"
+              ],
+              "answer": 2,
+              "explanation": "72 km/h = 72·1000/3600 m/s = 20 m/s."
+            },
+            {
+              "prompt": "Kolik sekund je 1,5 hodiny?",
+              "options": [
+                "900 s",
+                "1 500 s",
+                "5 400 s",
+                "6 000 s"
+              ],
+              "answer": 2,
+              "explanation": "1,5 h · 3600 s/h = 5400 s."
+            },
+            {
+              "prompt": "Převeď 0,004 kg na gramy.",
+              "options": [
+                "0,4 g",
+                "4 g",
+                "40 g",
+                "400 g"
+              ],
+              "answer": 1,
+              "explanation": "1 kg = 1000 g, tedy 0,004·1000 = 4 g."
+            },
+            {
+              "prompt": "Kolik cm³ je 0,002 m³?",
+              "options": [
+                "20 cm³",
+                "200 cm³",
+                "2 000 cm³",
+                "20 000 cm³"
+              ],
+              "answer": 2,
+              "explanation": "1 m³ = 1 000 000 cm³, takže 0,002 m³ = 2000 cm³."
+            },
+            {
+              "prompt": "Převeď 500 mA na ampéry.",
+              "options": [
+                "0,05 A",
+                "0,5 A",
+                "5 A",
+                "50 A"
+              ],
+              "answer": 1,
+              "explanation": "1 A = 1000 mA, proto 500 mA = 500/1000 = 0,5 A."
             }
           ]
         },
@@ -19600,7 +20370,7 @@
                 "7 km",
                 "1 km"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Kolmé složky se skládají Pythagorovou větou: √(3² + 4²) = 5 km."
             },
             {
@@ -19613,6 +20383,83 @@
               ],
               "answer": 0,
               "explanation": "Zvolíme východ jako kladný směr: 8 − 3 = 5 km."
+            },
+            {
+              "prompt": "Která z veličin je skalární?",
+              "options": [
+                "síla",
+                "rychlost",
+                "hmotnost",
+                "posunutí"
+              ],
+              "answer": 2,
+              "explanation": "Hmotnost má pouze velikost, nikoli směr, a je proto skalární veličinou."
+            },
+            {
+              "prompt": "Dva vektory míří stejným směrem a mají velikosti 4 N a 6 N. Jaká je velikost jejich součtu?",
+              "options": [
+                "2 N",
+                "10 N",
+                "24 N",
+                "6 N"
+              ],
+              "answer": 1,
+              "explanation": "Při stejném směru se velikosti sčítají: 4 + 6 = 10 N."
+            },
+            {
+              "prompt": "Dva stejně velké vektory míří přesně opačnými směry. Jaký je jejich výsledný vektor?",
+              "options": [
+                "Dvojnásobný",
+                "Stejně velký jako jeden z nich",
+                "Nulový",
+                "Nelze určit"
+              ],
+              "answer": 2,
+              "explanation": "Vektory stejné velikosti a opačného směru se navzájem vyruší."
+            },
+            {
+              "prompt": "Která informace je nutná k úplnému určení vektoru?",
+              "options": [
+                "Pouze jeho jednotka",
+                "Velikost a směr",
+                "Pouze počáteční bod",
+                "Pouze velikost"
+              ],
+              "answer": 1,
+              "explanation": "Vektor je určen velikostí, směrem a orientací; samotná velikost nestačí."
+            },
+            {
+              "prompt": "Síla 3 N působí na východ a síla 4 N na sever. Jaká je velikost výslednice?",
+              "options": [
+                "1 N",
+                "5 N",
+                "7 N",
+                "12 N"
+              ],
+              "answer": 1,
+              "explanation": "Síly jsou kolmé, proto velikost výslednice je √(3²+4²)=5 N."
+            },
+            {
+              "prompt": "Jaký je rozdíl mezi rychlostí jako vektorovou veličinou a velikostí rychlosti?",
+              "options": [
+                "Žádný",
+                "Vektorová rychlost má směr, velikost rychlosti je skalár",
+                "Velikost rychlosti má směr",
+                "Vektorová rychlost se měří v sekundách"
+              ],
+              "answer": 1,
+              "explanation": "Vektor rychlosti zahrnuje směr pohybu; jeho velikost udává pouze číselnou hodnotu rychlosti."
+            },
+            {
+              "prompt": "Při sčítání vektorů metodou rovnoběžníku představuje výsledný vektor:",
+              "options": [
+                "úhlopříčka vycházející ze společného počátku",
+                "delší stranu rovnoběžníku",
+                "vždy kolmici na oba vektory",
+                "součet jejich jednotek"
+              ],
+              "answer": 0,
+              "explanation": "Výsledný vektor je úhlopříčka rovnoběžníku vedená ze společného počátku obou vektorů."
             }
           ]
         },
@@ -19633,7 +20480,7 @@
                 "36,6 cm",
                 "12,2 cm"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "(12,1 + 12,3 + 12,2)/3 = 12,2 cm."
             },
             {
@@ -19655,8 +20502,85 @@
                 "24,000 mm",
                 "24,37 mm"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Zápis na celé milimetry odpovídá rozlišení stupnice; desetiny milimetru by nebyly přímo odečitatelné."
+            },
+            {
+              "prompt": "Co vyjadřuje nejistota měření?",
+              "options": [
+                "Zaručenou chybu přístroje",
+                "Odhad intervalu, v němž se může nacházet měřená hodnota",
+                "Počet opakování",
+                "Jednotku veličiny"
+              ],
+              "answer": 1,
+              "explanation": "Nejistota vyjadřuje omezenou přesnost měření a pomáhá popsat rozmezí možných hodnot."
+            },
+            {
+              "prompt": "Čtyři měření délky jsou 5,0 cm; 5,2 cm; 5,1 cm; 5,1 cm. Jaký je průměr?",
+              "options": [
+                "5,0 cm",
+                "5,1 cm",
+                "5,2 cm",
+                "20,4 cm"
+              ],
+              "answer": 1,
+              "explanation": "Průměr je (5,0+5,2+5,1+5,1)/4 = 20,4/4 = 5,1 cm."
+            },
+            {
+              "prompt": "Který příklad nejlépe odpovídá náhodné chybě?",
+              "options": [
+                "Pravidelně špatně vynulované měřidlo",
+                "Opakovaná měření kolísají nepředvídatelně",
+                "Pravítko má po celé délce chybnou stupnici",
+                "Váha vždy ukazuje o 0,5 kg více"
+              ],
+              "answer": 1,
+              "explanation": "Náhodné chyby způsobují nepředvídatelné odchylky jednotlivých měření."
+            },
+            {
+              "prompt": "Proč opakujeme měření stejné veličiny?",
+              "options": [
+                "Abychom změnili její jednotku",
+                "Abychom odstranili všechny chyby",
+                "Abychom mohli posoudit rozptyl a případně určit průměr",
+                "Aby výsledek byl vždy větší"
+              ],
+              "answer": 2,
+              "explanation": "Opakování pomáhá odhalit kolísání měření a při náhodných chybách zpřesnit odhad průměrem."
+            },
+            {
+              "prompt": "Měřidlo má rozlišení 1 mm. Co lze přímo odečíst bez další metody?",
+              "options": [
+                "Pouze celé milimetry",
+                "Libovolný počet desetinných míst",
+                "Vždy přesnost 0,001 mm",
+                "Pouze centimetry"
+              ],
+              "answer": 0,
+              "explanation": "Nejmenší dílek stupnice je 1 mm, takže přímý odečet je omezen rozlišením měřidla."
+            },
+            {
+              "prompt": "Co je typickým zdrojem systematické chyby?",
+              "options": [
+                "Náhodná změna okolní teploty při každém pokusu",
+                "Špatná kalibrace přístroje",
+                "Náhodný šum při odečtu",
+                "Rozdílná reakční doba při každém měření"
+              ],
+              "answer": 1,
+              "explanation": "Špatná kalibrace může posouvat všechna měření stejným směrem."
+            },
+            {
+              "prompt": "Výsledek měření je zapsán jako (8,4 ± 0,2) cm. Jaká je uvedená absolutní nejistota?",
+              "options": [
+                "8,4 cm",
+                "0,2 cm",
+                "8,6 cm",
+                "0,02 cm"
+              ],
+              "answer": 1,
+              "explanation": "Číslo za symbolem ± udává absolutní nejistotu, zde 0,2 cm."
             }
           ]
         },
@@ -19688,7 +20612,7 @@
                 "9",
                 "8,6"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Součin je 8,55. Číslo 2,5 má dvě významné číslice, proto zaokrouhlíme na 8,6."
             },
             {
@@ -19701,6 +20625,83 @@
               ],
               "answer": 2,
               "explanation": "Součet je 13,54; nejméně přesný sčítanec má jedno desetinné místo, proto 13,5."
+            },
+            {
+              "prompt": "Kolik významných číslic má číslo 0,00620?",
+              "options": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 1,
+              "explanation": "Poziční nuly před šestkou se nepočítají; významné jsou 6, 2 a koncová desetinná 0."
+            },
+            {
+              "prompt": "Zaokrouhli 7,846 na tři významné číslice.",
+              "options": [
+                "7,84",
+                "7,85",
+                "7,8",
+                "7,846"
+              ],
+              "answer": 1,
+              "explanation": "První tři významné číslice jsou 7, 8 a 4; následující číslice 6 zaokrouhlení zvýší na 7,85."
+            },
+            {
+              "prompt": "Kolik významných číslic má číslo 300,0?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 3,
+              "explanation": "Desetinný zápis s koncovou nulou ukazuje, že jsou významné všechny čtyři číslice."
+            },
+            {
+              "prompt": "Při sčítání měřených hodnot rozhoduje o zaokrouhlení především:",
+              "options": [
+                "počet významných číslic",
+                "počet desetinných míst",
+                "největší činitel",
+                "jednotka výsledku"
+              ],
+              "answer": 1,
+              "explanation": "U sčítání a odčítání se výsledek zaokrouhluje podle nejmenšího počtu desetinných míst v zadání."
+            },
+            {
+              "prompt": "Vypočti 4,2 · 1,35 a zaokrouhli podle pravidel významných číslic.",
+              "options": [
+                "5,67",
+                "5,7",
+                "5,670",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Součin je 5,67. Číslo 4,2 má dvě významné číslice, proto výsledek zapíšeme na dvě: 5,7."
+            },
+            {
+              "prompt": "Kolik významných číslic má číslo 0,050?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Nuly před pětkou jsou poziční; číslice 5 a koncová desetinná nula jsou významné."
+            },
+            {
+              "prompt": "Zaokrouhli 125,67 na jedno desetinné místo.",
+              "options": [
+                "125,6",
+                "125,7",
+                "126,0",
+                "125,67"
+              ],
+              "answer": 1,
+              "explanation": "Na místě setin je 7, proto desetiny zaokrouhlíme nahoru: 125,7."
             }
           ]
         },
@@ -19721,7 +20722,7 @@
                 "délka · čas",
                 "čas / délka"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Rychlost v = s/t, tedy rozměr L·T⁻¹."
             },
             {
@@ -19743,8 +20744,85 @@
                 "tlak",
                 "síla"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "kg · m/s² je jednotka newton, tedy rozměr síly."
+            },
+            {
+              "prompt": "Jakou jednotku má zrychlení v soustavě SI?",
+              "options": [
+                "m/s",
+                "m/s²",
+                "kg·m/s",
+                "N·m"
+              ],
+              "answer": 1,
+              "explanation": "Zrychlení je změna rychlosti za čas: (m/s)/s = m/s²."
+            },
+            {
+              "prompt": "Která rovnice je rozměrově správná pro kinetickou energii?",
+              "options": [
+                "E = m·v",
+                "E = m·v²",
+                "E = ½m·v²",
+                "E = m/v²"
+              ],
+              "answer": 2,
+              "explanation": "kg·(m/s)² má jednotku kg·m²/s², tedy joule. Číselný faktor 1/2 je bezrozměrný."
+            },
+            {
+              "prompt": "Jakou jednotku má tlak vyjádřený pomocí základních jednotek SI?",
+              "options": [
+                "kg·m⁻¹·s⁻²",
+                "kg·m·s⁻²",
+                "kg·m²·s⁻²",
+                "kg·s⁻¹"
+              ],
+              "answer": 0,
+              "explanation": "Tlak je síla dělená plochou: N/m² = kg·m⁻¹·s⁻²."
+            },
+            {
+              "prompt": "Proč nelze ve fyzikální rovnici přímo sčítat 3 metry a 2 sekundy?",
+              "options": [
+                "Protože čísla jsou různá",
+                "Protože veličiny mají různé rozměry",
+                "Protože sekunda není jednotka SI",
+                "Protože metr je základní jednotka"
+              ],
+              "answer": 1,
+              "explanation": "Sčítat lze pouze veličiny stejného rozměru; délka a čas jsou různé druhy veličin."
+            },
+            {
+              "prompt": "Jaký rozměr má výkon, jestliže P = W/t?",
+              "options": [
+                "energie krát čas",
+                "energie dělená časem",
+                "síla krát čas",
+                "délka dělená časem"
+              ],
+              "answer": 1,
+              "explanation": "Výkon je práce za čas, jeho jednotka je J/s neboli watt."
+            },
+            {
+              "prompt": "Kterou chybu může odhalit rozměrová analýza?",
+              "options": [
+                "Chybné znaménko v každém případě",
+                "Nesprávné jednotky na dvou stranách rovnice",
+                "Přesnou hodnotu bezrozměrné konstanty",
+                "Všechny matematické chyby"
+              ],
+              "answer": 1,
+              "explanation": "Rozměrová analýza ověří shodu rozměrů, ale neurčí například bezrozměrnou konstantu nebo všechna znaménka."
+            },
+            {
+              "prompt": "Jaký rozměr má hustota ρ = m/V?",
+              "options": [
+                "M·L⁻³",
+                "M·L³",
+                "L·T⁻¹",
+                "M·T⁻²"
+              ],
+              "answer": 0,
+              "explanation": "Hustota je hmotnost dělená objemem; objem má rozměr L³, proto ρ má rozměr M·L⁻³."
             }
           ]
         }
@@ -19982,8 +21060,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Ukázková úloha: Běžec oběhne ovál dlouhý 400 m a skončí v místě startu. Jaké je jeho posunutí?\nŘešení: Počáteční a konečná poloha jsou stejné, proto je výsledné posunutí nulové.\nSprávný výsledek: 0 m.",
+          "theory": "Poloha určuje, kde se těleso nachází vzhledem ke zvolené vztažné soustavě. Trajektorie je čára, po které se těleso pohybuje; dráha je délka části této trajektorie. Posunutí je vektor od počáteční polohy ke konečné poloze a nezávisí na tvaru uražené cesty. Dráha je skalární veličina a nikdy není záporná, zatímco posunutí má velikost i směr. Při návratu do výchozí polohy je posunutí nulové, i když těleso urazilo nenulovou dráhu.",
+          "examples": "Ukázková úloha: Turista ujde 3 km na východ a poté 4 km na sever. Jak velká je jeho dráha a jak velké je jeho posunutí?\nŘešení: Dráha je součet délek úseků, tedy 3 + 4 = 7 km. Úseky jsou kolmé, proto velikost posunutí vypočteme Pythagorovou větou: √(3² + 4²) = 5 km.\nSprávný výsledek: dráha 7 km, velikost posunutí 5 km.",
           "questions": [
             {
               "prompt": "Běžec oběhne ovál dlouhý 400 m a skončí v místě startu. Jaké je jeho posunutí?",
@@ -19993,7 +21071,7 @@
                 "400 m",
                 "200 m"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Počáteční a konečná poloha jsou stejné, proto je výsledné posunutí nulové."
             },
             {
@@ -20015,8 +21093,85 @@
                 "Dráha je vektor a posunutí skalár.",
                 "Dráha závisí na celé trase, posunutí jen na počáteční a konečné poloze."
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Dráha je délka trajektorie; posunutí je vektor mezi počáteční a konečnou polohou."
+            },
+            {
+              "prompt": "Jak se nazývá čára, po které se těleso při pohybu pohybuje?",
+              "options": [
+                "posunutí",
+                "trajektorie",
+                "rychlost",
+                "vztažná soustava"
+              ],
+              "answer": 1,
+              "explanation": "Trajektorie je geometrická čára, kterou těleso při pohybu opisuje."
+            },
+            {
+              "prompt": "Těleso se přesune z polohy x=2 m do polohy x=9 m na přímce. Jaké je jeho posunutí?",
+              "options": [
+                "2 m",
+                "7 m",
+                "9 m",
+                "11 m"
+              ],
+              "answer": 1,
+              "explanation": "Posunutí je konečná poloha minus počáteční: 9−2=7 m v kladném směru osy."
+            },
+            {
+              "prompt": "Cyklista ujede 5 km po okruhu a vrátí se na start. Jaká je jeho dráha?",
+              "options": [
+                "0 km",
+                "2,5 km",
+                "5 km",
+                "10 km"
+              ],
+              "answer": 2,
+              "explanation": "Dráha je celková délka projeté trasy, tedy 5 km."
+            },
+            {
+              "prompt": "Cyklista ujede 5 km po okruhu a vrátí se na start. Jaké je jeho posunutí?",
+              "options": [
+                "0 km",
+                "5 km",
+                "10 km",
+                "Záleží jen na rychlosti"
+              ],
+              "answer": 0,
+              "explanation": "Počáteční a konečná poloha jsou stejné, takže vektor posunutí je nulový."
+            },
+            {
+              "prompt": "Která veličina závisí na celé projeté trase?",
+              "options": [
+                "posunutí",
+                "dráha",
+                "počáteční poloha",
+                "konečná poloha"
+              ],
+              "answer": 1,
+              "explanation": "Dráha je délka celé trajektorie; posunutí závisí pouze na počáteční a konečné poloze."
+            },
+            {
+              "prompt": "Těleso se posunulo o 6 m na západ. Jaký údaj popisuje směr jeho posunutí?",
+              "options": [
+                "6 m",
+                "západ",
+                "6 sekund",
+                "6 m/s"
+              ],
+              "answer": 1,
+              "explanation": "Posunutí je vektor, a proto kromě velikosti 6 m obsahuje také směr – západ."
+            },
+            {
+              "prompt": "Může být velikost posunutí větší než uražená dráha?",
+              "options": [
+                "Ano, vždy",
+                "Ano, při zatáčení",
+                "Ne, velikost posunutí nikdy nepřekročí dráhu",
+                "Pouze při pohybu zrychleném"
+              ],
+              "answer": 2,
+              "explanation": "Nejkratší vzdálenost mezi počáteční a konečnou polohou nemůže být delší než skutečně uražená cesta."
             }
           ]
         },
@@ -20026,8 +21181,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Ukázková úloha: Cyklista ujede 18 km za 1,5 h. Jaká je jeho průměrná rychlost?\nŘešení: v̄ = s/t = 18/1,5 = 12 km/h.\nSprávný výsledek: 12 km/h.",
+          "theory": "Rychlost popisuje, jak rychle se mění poloha tělesa. Průměrná rychlost v̄ se vypočítá jako celková uražená dráha s dělená celkovým časem t: v̄ = s/t. Jednotkou v soustavě SI je metr za sekundu (m/s); často se používá také km/h. Převod: 1 m/s = 3,6 km/h. Při nestejně dlouhých časových úsecích nelze obecně počítat prostý aritmetický průměr jednotlivých rychlostí – je nutné sečíst dráhy a časy. Okamžitá rychlost udává rychlost v konkrétním okamžiku; průměrná rychlost popisuje celý sledovaný interval.",
+          "examples": "Ukázková úloha: Cyklista ujede 18 km za 1,5 h. Jaká je jeho průměrná rychlost?\nŘešení: v̄ = s/t = 18/1,5 = 12 km/h.\nSprávný výsledek: 12 km/h. Pokud bychom potřebovali výsledek v m/s, vydělíme 12 číslem 3,6 a získáme přibližně 3,33 m/s.",
           "questions": [
             {
               "prompt": "Cyklista ujede 18 km za 1,5 h. Jaká je jeho průměrná rychlost?",
@@ -20048,7 +21203,7 @@
                 "0,5 h",
                 "1 h"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "t = s/v = 60/30 = 2 h."
             },
             {
@@ -20061,6 +21216,83 @@
               ],
               "answer": 0,
               "explanation": "Při stejných časových intervalech je průměr (40 + 60)/2 = 50 km/h."
+            },
+            {
+              "prompt": "Auto ujede 150 km za 2,5 h. Jaká je jeho průměrná rychlost?",
+              "options": [
+                "50 km/h",
+                "60 km/h",
+                "75 km/h",
+                "375 km/h"
+              ],
+              "answer": 1,
+              "explanation": "v̄ = s/t = 150/2,5 = 60 km/h."
+            },
+            {
+              "prompt": "Převeď rychlost 72 km/h na m/s.",
+              "options": [
+                "10 m/s",
+                "15 m/s",
+                "20 m/s",
+                "25 m/s"
+              ],
+              "answer": 2,
+              "explanation": "72 km/h vydělíme 3,6: 72/3,6 = 20 m/s."
+            },
+            {
+              "prompt": "Běžec uběhne 400 m za 80 s. Jaká je jeho průměrná rychlost?",
+              "options": [
+                "2 m/s",
+                "4 m/s",
+                "5 m/s",
+                "8 m/s"
+              ],
+              "answer": 2,
+              "explanation": "v̄ = 400/80 = 5 m/s."
+            },
+            {
+              "prompt": "V první polovině celkové dráhy jede auto 30 km/h a ve druhé polovině 60 km/h. Jaká je průměrná rychlost na celé trase?",
+              "options": [
+                "45 km/h",
+                "40 km/h",
+                "50 km/h",
+                "90 km/h"
+              ],
+              "answer": 1,
+              "explanation": "Při stejných drahách je průměrná rychlost harmonickým průměrem: 2·30·60/(30+60) = 40 km/h."
+            },
+            {
+              "prompt": "Jaká je jednotka rychlosti v soustavě SI?",
+              "options": [
+                "m/s",
+                "m/s²",
+                "kg·m/s",
+                "km"
+              ],
+              "answer": 0,
+              "explanation": "Základní jednotkou rychlosti v SI je metr za sekundu."
+            },
+            {
+              "prompt": "Těleso urazí 12 m za 3 s. Jakou dráhu urazí stejnou rychlostí za 5 s?",
+              "options": [
+                "15 m",
+                "20 m",
+                "24 m",
+                "60 m"
+              ],
+              "answer": 1,
+              "explanation": "Rychlost je 12/3 = 4 m/s. Za 5 s urazí 4·5 = 20 m."
+            },
+            {
+              "prompt": "Které tvrzení o průměrné rychlosti je správné?",
+              "options": [
+                "Je vždy aritmetickým průměrem rychlostí",
+                "Vypočítá se jako celková dráha dělená celkovým časem",
+                "Je vždy rovna nejvyšší rychlosti",
+                "Nezávisí na čase"
+              ],
+              "answer": 1,
+              "explanation": "Definice průměrné rychlosti je celková uražená dráha dělená celkovým časem."
             }
           ]
         },
@@ -20070,8 +21302,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Ukázková úloha: Rychlost tělesa vzroste z 4 m/s na 16 m/s za 3 s. Jaké je průměrné zrychlení?\nŘešení: a = Δv/Δt = (16 − 4)/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
+          "theory": "Zrychlení vyjadřuje změnu vektoru rychlosti za čas. Průměrné zrychlení v jedné přímce vypočítáme a = (v − v₀)/Δt, kde v₀ je počáteční rychlost, v konečná rychlost a Δt doba změny. Jednotkou SI je m/s². Zrychlení 2 m/s² znamená, že se rychlost každou sekundu změní o 2 m/s v kladném směru zvolených souřadnic. Záporné zrychlení samo o sobě neznamená vždy zpomalování; záleží také na směru rychlosti. Těleso zpomaluje, když zrychlení působí proti jeho rychlosti.",
+          "examples": "Ukázková úloha: Rychlost tělesa vzroste z 4 m/s na 16 m/s za 3 s. Jaké je průměrné zrychlení?\nŘešení: a = (v − v₀)/Δt = (16 − 4)/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
           "questions": [
             {
               "prompt": "Rychlost tělesa vzroste z 4 m/s na 16 m/s za 3 s. Jaké je průměrné zrychlení?",
@@ -20081,7 +21313,7 @@
                 "12 m/s²",
                 "4 m/s²"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "a = Δv/Δt = (16 − 4)/3 = 4 m/s²."
             },
             {
@@ -20103,8 +21335,85 @@
                 "Těleso urazí každou sekundu 2 m.",
                 "Rychlost je stále 2 m/s."
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Zrychlení udává změnu rychlosti za jednotku času."
+            },
+            {
+              "prompt": "Rychlost vzroste z 5 m/s na 17 m/s za 4 s. Jaké je průměrné zrychlení?",
+              "options": [
+                "2 m/s²",
+                "3 m/s²",
+                "4 m/s²",
+                "5 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a = (17−5)/4 = 12/4 = 3 m/s²."
+            },
+            {
+              "prompt": "Auto zpomalí z 25 m/s na 10 m/s za 5 s. Jaké je průměrné zrychlení?",
+              "options": [
+                "−5 m/s²",
+                "−3 m/s²",
+                "3 m/s²",
+                "7 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a = (10−25)/5 = −15/5 = −3 m/s²."
+            },
+            {
+              "prompt": "Co vyjadřuje jednotka m/s²?",
+              "options": [
+                "Změnu polohy za sekundu",
+                "Změnu rychlosti za sekundu",
+                "Dráhu za sekundu",
+                "Rychlost za hodinu"
+              ],
+              "answer": 1,
+              "explanation": "Zrychlení udává, o kolik se změní rychlost za jednotku času."
+            },
+            {
+              "prompt": "Těleso má počáteční rychlost 3 m/s a zrychlení 2 m/s². Jakou rychlost má za 4 s?",
+              "options": [
+                "5 m/s",
+                "8 m/s",
+                "11 m/s",
+                "14 m/s"
+              ],
+              "answer": 2,
+              "explanation": "v = v₀ + at = 3 + 2·4 = 11 m/s."
+            },
+            {
+              "prompt": "Kdy těleso při přímočarém pohybu zpomaluje?",
+              "options": [
+                "Vždy, když je zrychlení kladné",
+                "Když zrychlení míří proti rychlosti",
+                "Když je rychlost nulová",
+                "Pouze když je zrychlení nulové"
+              ],
+              "answer": 1,
+              "explanation": "Zrychlení opačného směru než rychlost zmenšuje velikost rychlosti."
+            },
+            {
+              "prompt": "Rychlost se za 2 s změní z 6 m/s na 6 m/s. Jaké je průměrné zrychlení?",
+              "options": [
+                "0 m/s²",
+                "3 m/s²",
+                "6 m/s²",
+                "12 m/s²"
+              ],
+              "answer": 0,
+              "explanation": "Změna rychlosti je nulová, proto a = (6−6)/2 = 0 m/s²."
+            },
+            {
+              "prompt": "Který graf má při konstantním zrychlení tvar přímky?",
+              "options": [
+                "Poloha v závislosti na čase",
+                "Rychlost v závislosti na čase",
+                "Dráha v závislosti na druhé mocnině času vždy",
+                "Hmotnost v závislosti na čase"
+              ],
+              "answer": 1,
+              "explanation": "Při konstantním zrychlení se rychlost mění lineárně s časem."
             }
           ]
         },
@@ -20114,7 +21423,7 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Rovnoměrný přímočarý pohyb“ je součástí kapitoly Kinematika. Fyzikální popis začni určením soustavy, sledované veličiny a předpokladů modelu. Potom vyber zákon, který veličiny propojuje. Vždy zapisuj jednotky, převáděj je na soustavu SI a kontroluj, zda výsledek dává fyzikální smysl. Model může být zjednodušený – například zanedbává tření, odpor vzduchu nebo rozměry tělesa.",
+          "theory": "Rovnoměrný přímočarý pohyb probíhá po přímce a rychlost má stálou velikost i směr. Zrychlení je nulové. Pro uraženou dráhu platí s = v·t. Pokud známe počáteční polohu x₀ a volíme kladný směr osy, poloha se popisuje vztahem x = x₀ + v·t; rychlost v může být kladná i záporná podle směru pohybu. Graf polohy x(t) je přímka, jejíž sklon odpovídá rychlosti. Graf rychlosti v(t) je vodorovná přímka.",
           "examples": "Ukázková úloha: Vlak jede stálou rychlostí 25 m/s po dobu 12 s. Jakou dráhu ujede?\nŘešení: s = v·t = 25·12 = 300 m.\nSprávný výsledek: 300 m.",
           "questions": [
             {
@@ -20136,7 +21445,7 @@
                 "60 m/s",
                 "1 m/s"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "15 min = 900 s; v = 900/900 = 1 m/s."
             },
             {
@@ -20149,6 +21458,83 @@
               ],
               "answer": 2,
               "explanation": "Poloha se mění lineárně s časem; sklon přímky odpovídá rychlosti."
+            },
+            {
+              "prompt": "Chodec jde stálou rychlostí 1,5 m/s po dobu 20 s. Jakou dráhu urazí?",
+              "options": [
+                "15 m",
+                "20 m",
+                "30 m",
+                "40 m"
+              ],
+              "answer": 2,
+              "explanation": "s = v·t = 1,5·20 = 30 m."
+            },
+            {
+              "prompt": "Vlak urazí 2 km za 100 s. Jaká je jeho rychlost v m/s?",
+              "options": [
+                "2 m/s",
+                "10 m/s",
+                "20 m/s",
+                "200 m/s"
+              ],
+              "answer": 2,
+              "explanation": "2 km = 2000 m; v = 2000/100 = 20 m/s."
+            },
+            {
+              "prompt": "Při rovnoměrném přímočarém pohybu je zrychlení:",
+              "options": [
+                "konstantní a nenulové",
+                "nulové",
+                "stále rostoucí",
+                "vždy záporné"
+              ],
+              "answer": 1,
+              "explanation": "Rychlost se nemění, proto je zrychlení rovno nule."
+            },
+            {
+              "prompt": "Těleso se pohybuje rychlostí 4 m/s. Jak dlouho potřebuje na dráhu 100 m?",
+              "options": [
+                "20 s",
+                "25 s",
+                "40 s",
+                "400 s"
+              ],
+              "answer": 1,
+              "explanation": "t = s/v = 100/4 = 25 s."
+            },
+            {
+              "prompt": "Jaký je tvar grafu rychlosti v(t) při rovnoměrném pohybu?",
+              "options": [
+                "Vodorovná přímka",
+                "Parabola",
+                "Kružnice",
+                "Přímka procházející vždy počátkem"
+              ],
+              "answer": 0,
+              "explanation": "Rychlost je konstantní, takže její graf je vodorovná přímka."
+            },
+            {
+              "prompt": "Poloha tělesa je dána vztahem x = 5 + 3t (v metrech a sekundách). Jaká je jeho rychlost?",
+              "options": [
+                "3 m/s",
+                "5 m/s",
+                "8 m/s",
+                "15 m/s"
+              ],
+              "answer": 0,
+              "explanation": "Koeficient u času v lineární rovnici polohy je rychlost, tedy 3 m/s."
+            },
+            {
+              "prompt": "Dvě tělesa se pohybují po stejné přímce stejným směrem rychlostmi 8 m/s a 5 m/s. Jaká je jejich vzájemná rychlost?",
+              "options": [
+                "3 m/s",
+                "5 m/s",
+                "8 m/s",
+                "13 m/s"
+              ],
+              "answer": 0,
+              "explanation": "Při stejném směru je velikost vzájemné rychlosti rozdíl velikostí rychlostí: 8−5 = 3 m/s."
             }
           ]
         },
@@ -20158,8 +21544,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Téma „Rovnoměrně zrychlený pohyb“ je součástí kapitoly Kinematika. Fyzikální popis začni určením soustavy, sledované veličiny a předpokladů modelu. Potom vyber zákon, který veličiny propojuje. Vždy zapisuj jednotky, převáděj je na soustavu SI a kontroluj, zda výsledek dává fyzikální smysl. Model může být zjednodušený – například zanedbává tření, odpor vzduchu nebo rozměry tělesa.",
-          "examples": "Ukázková úloha: Těleso startuje z klidu a zrychluje 2 m/s² po dobu 5 s. Jakou rychlost získá?\nŘešení: v = v₀ + at = 0 + 2·5 = 10 m/s.\nSprávný výsledek: 10 m/s.",
+          "theory": "Při rovnoměrně zrychleném přímočarém pohybu je zrychlení konstantní. Rychlost po čase t určíme vztahem v = v₀ + a·t. Při konstantním zrychlení je posunutí Δx = v₀·t + ½a·t². Pokud těleso startuje z klidu, v₀ = 0 a vztahy se zjednoduší na v = a·t a s = ½a·t² (při pohybu v kladném směru). Graf rychlosti v závislosti na čase je přímka; její sklon udává zrychlení. Znaménka veličin závisí na zvoleném směru osy.",
+          "examples": "Ukázková úloha: Těleso startuje z klidu a zrychluje 2 m/s² po dobu 5 s. Jakou rychlost získá?\nŘešení: v = v₀ + a·t = 0 + 2·5 = 10 m/s.\nSprávný výsledek: 10 m/s.",
           "questions": [
             {
               "prompt": "Těleso startuje z klidu a zrychluje 2 m/s² po dobu 5 s. Jakou rychlost získá?",
@@ -20169,7 +21555,7 @@
                 "2 m/s",
                 "5 m/s"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "v = v₀ + at = 0 + 2·5 = 10 m/s."
             },
             {
@@ -20191,8 +21577,85 @@
                 "32 m",
                 "16 m"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "s = ½at² = 0,5·2·4² = 16 m."
+            },
+            {
+              "prompt": "Těleso startuje z klidu a zrychluje 3 m/s² po dobu 4 s. Jakou rychlost získá?",
+              "options": [
+                "7 m/s",
+                "12 m/s",
+                "16 m/s",
+                "24 m/s"
+              ],
+              "answer": 1,
+              "explanation": "v = at = 3·4 = 12 m/s."
+            },
+            {
+              "prompt": "Auto jede 5 m/s a zrychluje 2 m/s² po dobu 3 s. Jakou dráhu urazí?",
+              "options": [
+                "15 m",
+                "18 m",
+                "24 m",
+                "33 m"
+              ],
+              "answer": 2,
+              "explanation": "s = v₀t + ½at² = 5·3 + 0,5·2·9 = 15+9 = 24 m."
+            },
+            {
+              "prompt": "Těleso z klidu zrychluje 4 m/s² po dobu 2 s. Jakou dráhu urazí?",
+              "options": [
+                "4 m",
+                "8 m",
+                "12 m",
+                "16 m"
+              ],
+              "answer": 1,
+              "explanation": "s = ½at² = 0,5·4·2² = 8 m."
+            },
+            {
+              "prompt": "Rychlost tělesa vzroste z 10 m/s na 25 m/s za 5 s. Jaké je zrychlení?",
+              "options": [
+                "2 m/s²",
+                "3 m/s²",
+                "5 m/s²",
+                "7 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a = (25−10)/5 = 3 m/s²."
+            },
+            {
+              "prompt": "Při konstantním zrychlení 0 m/s² se pohyb:",
+              "options": [
+                "nutně zastaví",
+                "mění na rovnoměrný pohyb, pokud je rychlost nenulová",
+                "vždy zrychluje",
+                "stává kruhovým"
+              ],
+              "answer": 1,
+              "explanation": "Nulové zrychlení znamená konstantní vektor rychlosti; jde o rovnoměrný přímočarý pohyb nebo klid."
+            },
+            {
+              "prompt": "Jaký je tvar grafu rychlosti v(t) při konstantním zrychlení?",
+              "options": [
+                "Přímka",
+                "Kružnice",
+                "Hyperbola",
+                "Vždy vodorovná přímka"
+              ],
+              "answer": 0,
+              "explanation": "Vztah v = v₀ + at je lineární funkcí času."
+            },
+            {
+              "prompt": "Těleso má v₀ = 20 m/s a zrychlení −2 m/s². Za jak dlouho se zastaví, pokud zrychlení zůstane konstantní?",
+              "options": [
+                "5 s",
+                "10 s",
+                "20 s",
+                "40 s"
+              ],
+              "answer": 1,
+              "explanation": "Položíme 0 = 20−2t, tedy t = 10 s."
             }
           ]
         },
@@ -20202,8 +21665,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Kinematika popisuje pohyb bez zkoumání jeho příčin. Průměrná rychlost je v=s/t, kde s je uražená dráha a t čas. Zrychlení a=Δv/Δt popisuje změnu rychlosti. Při rovnoměrném pohybu je rychlost stálá a s=vt; při rovnoměrně zrychleném pohybu platí v=v₀+at a s=v₀t+½at². Graf polohy, rychlosti a zrychlení ukazuje různé informace o pohybu.",
-          "examples": "Ukázková úloha: V grafu rychlosti na čase je vodorovná čára na hodnotě 6 m/s po dobu 5 s. Jakou dráhu těleso urazí?\nŘešení: Dráha je obsah pod grafem v–t: 6·5 = 30 m.\nSprávný výsledek: 30 m.",
+          "theory": "Graf polohy x(t) ukazuje polohu tělesa v čase; jeho sklon odpovídá rychlosti. Graf rychlosti v(t) umožňuje určit zrychlení ze sklonu a změnu polohy jako orientovaný obsah pod grafem. U volného pádu zanedbáváme odpor vzduchu a uvažujeme pohyb pouze působením gravitace. Blízko povrchu Země je gravitační zrychlení přibližně g = 9,81 m/s² (ve školních úlohách se často zaokrouhluje na 10 m/s²). Při pádu z klidu a při volbě směru dolů jako kladného platí v = g·t a s = ½g·t². Graf rychlosti v čase je přímka; graf dráhy v čase je parabola.",
+          "examples": "Ukázková úloha: V grafu rychlosti v závislosti na čase je vodorovná čára na hodnotě 6 m/s po dobu 5 s. Jakou dráhu těleso urazí, pokud se pohybuje stále stejným směrem?\nŘešení: Dráha odpovídá obsahu obdélníku pod grafem v(t): s = v·t = 6·5 = 30 m.\nSprávný výsledek: 30 m.",
           "questions": [
             {
               "prompt": "V grafu rychlosti na čase je vodorovná čára na hodnotě 6 m/s po dobu 5 s. Jakou dráhu těleso urazí?",
@@ -20224,7 +21687,7 @@
                 "5 m/s",
                 "10 m/s"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "v = gt = 10·2 = 20 m/s."
             },
             {
@@ -20237,6 +21700,83 @@
               ],
               "answer": 0,
               "explanation": "Rychlost roste podle v = gt, tedy lineárně s časem."
+            },
+            {
+              "prompt": "Co představuje sklon grafu polohy x(t)?",
+              "options": [
+                "Zrychlení",
+                "Rychlost",
+                "Dráhu",
+                "Hmotnost"
+              ],
+              "answer": 1,
+              "explanation": "Sklon grafu polohy podle času odpovídá rychlosti."
+            },
+            {
+              "prompt": "Co představuje obsah pod grafem rychlosti v(t) v daném časovém intervalu?",
+              "options": [
+                "Změnu polohy",
+                "Zrychlení",
+                "Okamžitou rychlost",
+                "Hmotnost"
+              ],
+              "answer": 0,
+              "explanation": "Orientovaný obsah pod grafem v(t) odpovídá posunutí; při pohybu stále jedním směrem také dráze."
+            },
+            {
+              "prompt": "Těleso padá z klidu po dobu 3 s. Použij g = 10 m/s². Jakou rychlost má na konci?",
+              "options": [
+                "10 m/s",
+                "20 m/s",
+                "30 m/s",
+                "60 m/s"
+              ],
+              "answer": 2,
+              "explanation": "v = gt = 10·3 = 30 m/s."
+            },
+            {
+              "prompt": "Jakou dráhu urazí těleso při volném pádu z klidu za 2 s? Použij g = 10 m/s².",
+              "options": [
+                "10 m",
+                "20 m",
+                "30 m",
+                "40 m"
+              ],
+              "answer": 1,
+              "explanation": "s = ½gt² = 0,5·10·2² = 20 m."
+            },
+            {
+              "prompt": "Který předpoklad používáme v ideálním modelu volného pádu?",
+              "options": [
+                "Odpor vzduchu je dominantní",
+                "Působí pouze gravitace",
+                "Gravitace nepůsobí",
+                "Těleso má vždy nulovou hmotnost"
+              ],
+              "answer": 1,
+              "explanation": "Ve volném pádu zanedbáváme odpor vzduchu a uvažujeme pouze gravitační působení."
+            },
+            {
+              "prompt": "Jaký tvar má graf dráhy s(t) při volném pádu z klidu a konstantním g?",
+              "options": [
+                "Přímka",
+                "Parabola",
+                "Vodorovná přímka",
+                "Kružnice"
+              ],
+              "answer": 1,
+              "explanation": "Platí s = ½gt², což je kvadratická závislost na čase."
+            },
+            {
+              "prompt": "Jak se změní doba pádu z určité výšky, pokud zanedbáme odpor vzduchu a změníme hmotnost tělesa?",
+              "options": [
+                "Těžší těleso padá kratší dobu",
+                "Lehčí těleso padá kratší dobu",
+                "Doba pádu zůstane stejná",
+                "Závisí pouze na tvaru"
+              ],
+              "answer": 2,
+              "explanation": "Ve vakuu mají všechna tělesa stejné gravitační zrychlení bez ohledu na hmotnost."
             }
           ]
         }
@@ -20474,8 +22014,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Ukázková úloha: Na těleso o hmotnosti 3 kg působí výsledná síla 12 N. Jaké má zrychlení?\nŘešení: Z druhého Newtonova zákona a = F/m = 12/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
+          "theory": "Newtonovy zákony popisují vztah mezi působením sil a pohybem těles. 1. zákon (zákon setrvačnosti): pokud je výsledná síla nulová, těleso zůstává v klidu nebo se pohybuje rovnoměrně přímočaře. 2. zákon: výsledná síla je rovna součinu hmotnosti a zrychlení, vektorově ΣF = m·a. 3. zákon (akce a reakce): při vzájemném působení dvou těles působí každé na druhé stejně velkou silou opačného směru; tyto síly působí na různá tělesa, a proto se navzájem neruší. Zákony používáme v inerciálních vztažných soustavách.",
+          "examples": "Ukázková úloha: Na těleso o hmotnosti 3 kg působí výsledná síla 12 N. Jaké má zrychlení?\nŘešení: Ze druhého Newtonova zákona a = F/m = 12/3 = 4 m/s².\nSprávný výsledek: 4 m/s².",
           "questions": [
             {
               "prompt": "Na těleso o hmotnosti 3 kg působí výsledná síla 12 N. Jaké má zrychlení?",
@@ -20496,7 +22036,7 @@
                 "Stejná jako tíha.",
                 "Závisí jen na rychlosti."
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Při nulovém zrychlení je podle F = ma výsledná síla nulová."
             },
             {
@@ -20509,6 +22049,83 @@
               ],
               "answer": 0,
               "explanation": "Akce a reakce mají stejnou velikost a opačný směr a působí na různá tělesa."
+            },
+            {
+              "prompt": "Který Newtonův zákon se označuje jako zákon setrvačnosti?",
+              "options": [
+                "První",
+                "Druhý",
+                "Třetí",
+                "Žádný"
+              ],
+              "answer": 0,
+              "explanation": "První Newtonův zákon říká, že těleso zachovává klid nebo rovnoměrný přímočarý pohyb, pokud je výsledná síla nulová."
+            },
+            {
+              "prompt": "Na těleso o hmotnosti 2 kg působí výsledná síla 10 N. Jaké má zrychlení?",
+              "options": [
+                "2 m/s²",
+                "5 m/s²",
+                "10 m/s²",
+                "20 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "Ze vztahu a = F/m = 10/2 = 5 m/s²."
+            },
+            {
+              "prompt": "Co platí pro akci a reakci podle třetího Newtonova zákona?",
+              "options": [
+                "Působí na stejné těleso",
+                "Mají stejný směr",
+                "Mají stejnou velikost a opačný směr a působí na různá tělesa",
+                "Jedna z nich vždy působí až později"
+              ],
+              "answer": 2,
+              "explanation": "Síly akce a reakce vznikají současně, mají stejnou velikost a opačný směr, ale působí na různá tělesa."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 4 kg má zrychlení 3 m/s². Jaká výsledná síla na něj působí?",
+              "options": [
+                "7 N",
+                "0,75 N",
+                "12 N",
+                "24 N"
+              ],
+              "answer": 2,
+              "explanation": "F = m·a = 4·3 = 12 N."
+            },
+            {
+              "prompt": "Těleso leží v klidu na stole. Co lze říci o výsledné síle na něj, pokud zůstává v klidu?",
+              "options": [
+                "Je nulová",
+                "Je rovna tíze a míří dolů",
+                "Musí být větší než 0 N",
+                "Je rovna normálové síle a míří vzhůru"
+              ],
+              "answer": 0,
+              "explanation": "Těleso je v klidu, takže jeho zrychlení je nulové a výsledná síla je podle druhého zákona nulová."
+            },
+            {
+              "prompt": "Proč se síly akce a reakce navzájem neruší při výpočtu výsledné síly na jedno těleso?",
+              "options": [
+                "Protože mají různé jednotky",
+                "Protože působí na různá tělesa",
+                "Protože vznikají v různém čase",
+                "Protože mají vždy různé velikosti"
+              ],
+              "answer": 1,
+              "explanation": "Do výslednice sil na jednom tělese zahrnujeme pouze síly působící na toto těleso."
+            },
+            {
+              "prompt": "Jaká výsledná síla je potřebná k tomu, aby se těleso o hmotnosti 5 kg pohybovalo se zrychlením 2 m/s²?",
+              "options": [
+                "2,5 N",
+                "7 N",
+                "10 N",
+                "25 N"
+              ],
+              "answer": 2,
+              "explanation": "F = m·a = 5·2 = 10 N."
             }
           ]
         },
@@ -20518,7 +22135,7 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
+          "theory": "Síla je vektorová fyzikální veličina, která může měnit pohybový stav nebo deformovat těleso. Její jednotkou je newton (N). Výsledná síla je vektorovým součtem všech sil působících na těleso. Síly na jedné přímce ve stejném směru sčítáme; opačně orientované síly odečítáme a směr výslednice určuje větší síla. U dvou kolmých sil použijeme Pythagorovu větu: Fᵣ = √(F₁² + F₂²). Pokud je výsledná síla nulová, síly jsou v rovnováze.",
           "examples": "Ukázková úloha: Na vozík působí dvě síly stejným směrem: 7 N a 5 N. Jaká je výsledná síla?\nŘešení: Síly ve stejném směru sčítáme: 7 + 5 = 12 N.\nSprávný výsledek: 12 N.",
           "questions": [
             {
@@ -20529,7 +22146,7 @@
                 "0 N",
                 "12 N"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Síly ve stejném směru sčítáme: 7 + 5 = 12 N."
             },
             {
@@ -20553,6 +22170,83 @@
               ],
               "answer": 3,
               "explanation": "R = √(6² + 8²) = √100 = 10 N."
+            },
+            {
+              "prompt": "Na těleso působí dvě opačné síly 9 N a 4 N. Jak velká je výslednice a kterým směrem působí?",
+              "options": [
+                "13 N ve směru síly 4 N",
+                "5 N ve směru síly 9 N",
+                "5 N ve směru síly 4 N",
+                "36 N"
+              ],
+              "answer": 1,
+              "explanation": "Opačné síly odečteme: 9−4=5 N; výslednice má směr větší síly."
+            },
+            {
+              "prompt": "Dvě kolmé síly mají velikosti 5 N a 12 N. Jak velká je jejich výslednice?",
+              "options": [
+                "7 N",
+                "13 N",
+                "17 N",
+                "60 N"
+              ],
+              "answer": 1,
+              "explanation": "Fᵣ = √(5²+12²) = √169 = 13 N."
+            },
+            {
+              "prompt": "Na těleso působí tři síly na jedné přímce: 8 N doprava, 3 N doleva a 2 N doleva. Jaká je výslednice?",
+              "options": [
+                "13 N doprava",
+                "3 N doprava",
+                "3 N doleva",
+                "7 N doprava"
+              ],
+              "answer": 1,
+              "explanation": "Doprava působí 8 N, doleva celkem 3+2=5 N. Výslednice je 8−5=3 N doprava."
+            },
+            {
+              "prompt": "Jaká je výsledná síla, pokud na těleso působí dvě stejně velké síly opačných směrů?",
+              "options": [
+                "Dvojnásobek jedné síly",
+                "Nulová",
+                "Vždy 1 N",
+                "Nelze určit bez hmotnosti"
+              ],
+              "answer": 1,
+              "explanation": "Stejně velké opačné síly se vektorově vyruší."
+            },
+            {
+              "prompt": "Jakou jednotku má síla v soustavě SI?",
+              "options": [
+                "Joule",
+                "Watt",
+                "Newton",
+                "Pascal"
+              ],
+              "answer": 2,
+              "explanation": "Jednotkou síly je newton (N)."
+            },
+            {
+              "prompt": "Na vozík působí síla 15 N doprava a 6 N doleva. Jaká je výslednice?",
+              "options": [
+                "9 N doprava",
+                "21 N doprava",
+                "9 N doleva",
+                "90 N"
+              ],
+              "answer": 0,
+              "explanation": "Opačné síly odečteme: 15−6=9 N ve směru větší síly, tedy doprava."
+            },
+            {
+              "prompt": "Co znamená, že síly působící na těleso jsou v rovnováze?",
+              "options": [
+                "Těleso musí být v klidu",
+                "Výsledná síla je nulová",
+                "Těleso nemůže mít rychlost",
+                "Všechny síly musí mít stejnou velikost"
+              ],
+              "answer": 1,
+              "explanation": "Rovnováha sil znamená nulovou vektorovou výslednici; těleso může být v klidu nebo se pohybovat rovnoměrně přímočaře."
             }
           ]
         },
@@ -20562,8 +22256,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Ukázková úloha: Jak velká je tíhová síla na těleso o hmotnosti 5 kg? Použij g = 10 m/s².\nŘešení: F_g = mg = 5·10 = 50 N.\nSprávný výsledek: 50 N.",
+          "theory": "Tíhová síla je síla, kterou Země působí na těleso v blízkosti svého povrchu. V jednoduchých úlohách ji počítáme Fg = m·g, kde g ≈ 9,81 m/s² (často se zaokrouhluje na 10 m/s²). Normálová síla N je kontaktní síla podložky, která působí kolmo k jejímu povrchu. Není automaticky vždy stejně velká jako tíhová síla. Na vodorovné podložce bez dalších svislých sil a při nulovém svislém zrychlení platí N = mg. Na nakloněné rovině bez dalších sil kolmo k rovině platí N = mg cos α.",
+          "examples": "Ukázková úloha: Jak velká je tíhová síla na těleso o hmotnosti 5 kg? Použij g = 10 m/s².\nŘešení: Fg = m·g = 5·10 = 50 N.\nSprávný výsledek: 50 N.",
           "questions": [
             {
               "prompt": "Jak velká je tíhová síla na těleso o hmotnosti 5 kg? Použij g = 10 m/s².",
@@ -20584,7 +22278,7 @@
                 "24 N vzhůru",
                 "12 N vzhůru"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Ve svislém směru jsou síly v rovnováze, normálová síla vyrovnává tíhu."
             },
             {
@@ -20597,6 +22291,83 @@
               ],
               "answer": 2,
               "explanation": "Rovnost N = mg platí za uvedených podmínek; při tahu či tlaku navíc se může změnit."
+            },
+            {
+              "prompt": "Jak velká je tíhová síla na těleso o hmotnosti 3 kg při g = 10 m/s²?",
+              "options": [
+                "3 N",
+                "13 N",
+                "30 N",
+                "300 N"
+              ],
+              "answer": 2,
+              "explanation": "Fg = m·g = 3·10 = 30 N."
+            },
+            {
+              "prompt": "Jakým směrem působí normálová síla podložky?",
+              "options": [
+                "Vždy svisle vzhůru",
+                "Kolmo k povrchu podložky",
+                "Vždy ve směru pohybu",
+                "Vždy směrem ke středu Země"
+              ],
+              "answer": 1,
+              "explanation": "Normálová síla je kontaktní síla a působí kolmo k dotýkajícímu se povrchu."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 4 kg leží na vodorovném stole a nemá svislé zrychlení. Jaká je normálová síla? Použij g = 10 m/s².",
+              "options": [
+                "4 N",
+                "10 N",
+                "20 N",
+                "40 N"
+              ],
+              "answer": 3,
+              "explanation": "Na vodorovném stole bez dalších svislých sil platí N = mg = 4·10 = 40 N."
+            },
+            {
+              "prompt": "Které tvrzení o hmotnosti a tíhové síle je správné?",
+              "options": [
+                "Hmotnost se měří v newtonech",
+                "Tíhová síla se měří v kilogramech",
+                "Hmotnost je vlastnost tělesa, tíhová síla je gravitační působení na těleso",
+                "Obě veličiny jsou totožné"
+              ],
+              "answer": 2,
+              "explanation": "Hmotnost se měří v kilogramech; tíhová síla je síla a měří se v newtonech."
+            },
+            {
+              "prompt": "Jaká je přibližná tíhová síla na těleso o hmotnosti 0,5 kg při g = 10 m/s²?",
+              "options": [
+                "0,05 N",
+                "0,5 N",
+                "5 N",
+                "50 N"
+              ],
+              "answer": 2,
+              "explanation": "Fg = 0,5·10 = 5 N."
+            },
+            {
+              "prompt": "Kdy může být normálová síla na vodorovné podložce větší než tíhová síla?",
+              "options": [
+                "Když na těleso působí ještě další síla směrem dolů",
+                "Když na těleso působí další síla směrem vzhůru a těleso nemá svislé zrychlení",
+                "Nikdy",
+                "Pouze při nulové hmotnosti"
+              ],
+              "answer": 0,
+              "explanation": "Při další síle směrem dolů musí podložka působit větší normálovou silou, aby se síly svisle vyrovnaly."
+            },
+            {
+              "prompt": "Jak se změní tíhová síla, když se hmotnost tělesa zdvojnásobí a g zůstane stejné?",
+              "options": [
+                "Zmenší se na polovinu",
+                "Nezmění se",
+                "Zdvojnásobí se",
+                "Zvětší se čtyřikrát"
+              ],
+              "answer": 2,
+              "explanation": "Ze vztahu Fg = mg plyne přímá úměrnost tíhové síly hmotnosti."
             }
           ]
         },
@@ -20606,8 +22377,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Ukázková úloha: Součinitel smykového tření je 0,2 a normálová síla 50 N. Jak velká je třecí síla?\nŘešení: F_t = μN = 0,2·50 = 10 N.\nSprávný výsledek: 10 N.",
+          "theory": "Třecí síla vzniká při dotyku povrchů a působí proti jejich vzájemnému posouvání nebo tendenci k posuvu. Rozlišujeme tření klidové a smykové. V jednoduchém modelu smykovou třecí sílu počítáme Ft = μ·N, kde μ je součinitel smykového tření a N normálová síla. Odpor prostředí (například vzduchu nebo vody) působí proti pohybu tělesa vzhledem k prostředí. Jeho velikost závisí mimo jiné na rychlosti, tvaru tělesa a vlastnostech prostředí; při běžném turbulentním proudění často přibližně roste s druhou mocninou rychlosti.",
+          "examples": "Ukázková úloha: Součinitel smykového tření je 0,2 a normálová síla 50 N. Jak velká je třecí síla?\nŘešení: Ft = μ·N = 0,2·50 = 10 N.\nSprávný výsledek: 10 N.",
           "questions": [
             {
               "prompt": "Součinitel smykového tření je 0,2 a normálová síla 50 N. Jak velká je třecí síla?",
@@ -20617,7 +22388,7 @@
                 "2,5 N",
                 "50,2 N"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "F_t = μN = 0,2·50 = 10 N."
             },
             {
@@ -20639,8 +22410,85 @@
                 "Vždy kolmo k podložce.",
                 "Proti relativnímu pohybu styčných ploch."
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Třecí síla brání vzájemnému posouvání dotýkajících se povrchů."
+            },
+            {
+              "prompt": "Součinitel smykového tření je 0,3 a normálová síla 20 N. Jak velká je třecí síla v jednoduchém modelu?",
+              "options": [
+                "6 N",
+                "20 N",
+                "60 N",
+                "0,3 N"
+              ],
+              "answer": 0,
+              "explanation": "Ft = μN = 0,3·20 = 6 N."
+            },
+            {
+              "prompt": "Kterým směrem působí smykové tření?",
+              "options": [
+                "Ve směru relativního pohybu povrchů",
+                "Proti relativnímu pohybu styčných ploch",
+                "Vždy svisle dolů",
+                "Vždy kolmo k povrchu"
+              ],
+              "answer": 1,
+              "explanation": "Smykové tření působí proti vzájemnému posouvání dotýkajících se povrchů."
+            },
+            {
+              "prompt": "Co obvykle zvýší velikost odporu vzduchu při stejném tvaru tělesa?",
+              "options": [
+                "Snížení rychlosti",
+                "Zvýšení rychlosti",
+                "Odstranění vzduchu",
+                "Zmenšení hustoty vzduchu"
+              ],
+              "answer": 1,
+              "explanation": "Odpor vzduchu obvykle roste s rychlostí tělesa vzhledem ke vzduchu."
+            },
+            {
+              "prompt": "Jaký je rozdíl mezi klidovým a smykovým třením?",
+              "options": [
+                "Klidové působí při hrozícím posuvu bez klouzání, smykové při klouzání",
+                "Smykové působí jen ve vakuu",
+                "Klidové vždy způsobuje pohyb",
+                "Žádný rozdíl neexistuje"
+              ],
+              "answer": 0,
+              "explanation": "Klidové tření brání začátku relativního pohybu; smykové působí při klouzání povrchů."
+            },
+            {
+              "prompt": "Součinitel tření je bezrozměrná veličina. Co to znamená?",
+              "options": [
+                "Měří se v newtonech",
+                "Nemá jednotku",
+                "Měří se v metrech",
+                "Je vždy roven jedné"
+              ],
+              "answer": 1,
+              "explanation": "Součinitel tření je poměr dvou sil, proto nemá fyzikální jednotku."
+            },
+            {
+              "prompt": "Proč mají auta na mokré vozovce často delší brzdnou dráhu?",
+              "options": [
+                "Protože se zvětší jejich hmotnost",
+                "Protože se obvykle zmenší dostupné tření mezi pneumatikami a vozovkou",
+                "Protože gravitace přestane působit",
+                "Protože vzduch přestane klást odpor"
+              ],
+              "answer": 1,
+              "explanation": "Voda může snížit přilnavost pneumatik, a tím i maximální brzdnou třecí sílu."
+            },
+            {
+              "prompt": "Která síla působí proti pohybu parašutisty vzhledem ke vzduchu?",
+              "options": [
+                "Normálová síla",
+                "Odpor vzduchu",
+                "Elektrická síla",
+                "Vztlaková síla podložky"
+              ],
+              "answer": 1,
+              "explanation": "Odpor vzduchu působí proti relativnímu pohybu tělesa a vzduchu."
             }
           ]
         },
@@ -20650,8 +22498,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Ukázková úloha: Těleso o hmotnosti 4 kg je na hladké nakloněné rovině se sklonem 30°. Použij g = 10 m/s² a sin 30° = 0,5. Jaká je složka tíhy po rovině?\nŘešení: F_∥ = mg sin α = 4·10·0,5 = 20 N.\nSprávný výsledek: 20 N.",
+          "theory": "Na těleso na nakloněné rovině působí tíhová síla Fg = m·g a normálová síla kolmá k povrchu. Tíhovou sílu rozkládáme na dvě složky: rovnoběžnou s rovinou F∥ = m·g·sin α a kolmou k rovině F⊥ = m·g·cos α. Pokud na těleso nepůsobí další síly kolmo k rovině a nemá zrychlení v tomto směru, normálová síla má velikost N = m·g·cos α. Na hladké rovině (bez tření) způsobuje pohyb po rovině složka F∥. Při přítomnosti tření je nutné započítat také třecí sílu, která působí proti relativnímu pohybu nebo jeho tendenci.",
+          "examples": "Ukázková úloha: Těleso o hmotnosti 4 kg je na hladké nakloněné rovině se sklonem 30°. Použij g = 10 m/s² a sin 30° = 0,5. Jaká je složka tíhy po rovině?\nŘešení: F∥ = m·g·sin α = 4·10·0,5 = 20 N.\nSprávný výsledek: 20 N.",
           "questions": [
             {
               "prompt": "Těleso o hmotnosti 4 kg je na hladké nakloněné rovině se sklonem 30°. Použij g = 10 m/s² a sin 30° = 0,5. Jaká je složka tíhy po rovině?",
@@ -20672,7 +22520,7 @@
                 "20 N",
                 "5 N"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "N = mg cos α = 2·10·0,5 = 10 N."
             },
             {
@@ -20685,6 +22533,83 @@
               ],
               "answer": 0,
               "explanation": "Tíha se rozkládá na složku kolmou k rovině a složku rovnoběžnou s rovinou."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 5 kg je na hladké rovině se sklonem 30°. Jaká je složka tíhy po rovině? Použij g = 10 m/s² a sin 30° = 0,5.",
+              "options": [
+                "25 N",
+                "50 N",
+                "43,3 N",
+                "10 N"
+              ],
+              "answer": 0,
+              "explanation": "F∥ = mg sin α = 5·10·0,5 = 25 N."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 2 kg je na rovině se sklonem 60°. Jaká je normálová síla? Použij g = 10 m/s² a cos 60° = 0,5.",
+              "options": [
+                "20 N",
+                "10 N",
+                "5 N",
+                "40 N"
+              ],
+              "answer": 1,
+              "explanation": "N = mg cos α = 2·10·0,5 = 10 N."
+            },
+            {
+              "prompt": "Která složka tíhové síly působí kolmo k nakloněné rovině?",
+              "options": [
+                "mg sin α",
+                "mg cos α",
+                "mg tan α",
+                "mg/ sin α"
+              ],
+              "answer": 1,
+              "explanation": "Kolmá složka tíhy má velikost mg cos α."
+            },
+            {
+              "prompt": "Co se stane s rovnoběžnou složkou tíhy, když se sklon roviny zvětšuje od 0° do 90°?",
+              "options": [
+                "Zmenšuje se",
+                "Zůstává stejná",
+                "Zvětšuje se",
+                "Je stále nulová"
+              ],
+              "answer": 2,
+              "explanation": "F∥ = mg sin α a sinus v intervalu 0° až 90° roste od 0 do 1."
+            },
+            {
+              "prompt": "Na hladké nakloněné rovině působí ve směru roviny:",
+              "options": [
+                "Pouze složka tíhy rovnoběžná s rovinou",
+                "Normálová síla",
+                "Třecí síla",
+                "Žádná síla"
+              ],
+              "answer": 0,
+              "explanation": "Na hladké rovině není tření; normálová síla je kolmá k povrchu a pohyb po rovině způsobuje rovnoběžná složka tíhy."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 3 kg je na hladké rovině se sklonem 30°. Jaké má zrychlení po rovině? Použij g = 10 m/s² a sin 30° = 0,5.",
+              "options": [
+                "2,5 m/s²",
+                "5 m/s²",
+                "10 m/s²",
+                "15 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "F∥ = mg sin α; z druhého zákona a = F∥/m = g sin α = 10·0,5 = 5 m/s²."
+            },
+            {
+              "prompt": "Proč je normálová síla na nakloněné rovině bez dalších kolmých sil menší než tíhová síla?",
+              "options": [
+                "Protože se hmotnost zmenší",
+                "Protože normálová síla odpovídá pouze kolmé složce tíhy mg cos α",
+                "Protože gravitace působí jen částečně",
+                "Protože tření vždy míří vzhůru"
+              ],
+              "answer": 1,
+              "explanation": "Normálová síla vyrovnává kolmou složku tíhy, která je při nenulovém sklonu menší než mg."
             }
           ]
         },
@@ -20694,8 +22619,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Dynamika zkoumá příčiny pohybu. Newtonův první zákon popisuje setrvačnost, druhý zákon dává výslednou sílu F=ma a třetí zákon říká, že síly vzájemného působení jsou stejně velké a opačně orientované, působí však na různá tělesa. Tíhová síla blízko Země je přibližně Fg=mg. Tření působí proti relativnímu pohybu nebo jeho tendenci.",
-          "examples": "Ukázková úloha: Dvě tělesa o hmotnostech 2 kg a 3 kg jsou spojena a táhne je výsledná vnější síla 10 N. Jaké je zrychlení soustavy?\nŘešení: Celková hmotnost je 5 kg; a = F/m = 10/5 = 2 m/s².\nSprávný výsledek: 2 m/s².",
+          "theory": "Soustavu těles posuzujeme jako celek. Její celková hmotnost je součtem hmotností jednotlivých těles a její zrychlení určuje výslednice vnějších sil: F_vnější = m_celk a. Síly, kterými na sebe působí jednotlivé části soustavy, jsou vnitřní; při bilanci celé soustavy se navzájem vyruší (podle 3. Newtonova zákona). Při řešení je proto důležité rozlišit vnější síly od vnitřních. U spojených těles se stejným zrychlením lze nejprve určit zrychlení celé soustavy a potom řešit síly působící na jednotlivá tělesa.",
+          "examples": "Ukázková úloha: Dvě tělesa o hmotnostech 2 kg a 3 kg jsou spojena a vodorovně je táhne vnější síla 10 N. Odpor zanedbej. Urči zrychlení soustavy.\nŘešení: Celková hmotnost m = 2 + 3 = 5 kg. Podle 2. Newtonova zákona a = F/m = 10/5 = 2 m/s².\nSprávný výsledek: 2 m/s².",
           "questions": [
             {
               "prompt": "Dvě tělesa o hmotnostech 2 kg a 3 kg jsou spojena a táhne je výsledná vnější síla 10 N. Jaké je zrychlení soustavy?",
@@ -20705,7 +22630,7 @@
                 "30 m/s²",
                 "2 m/s²"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Celková hmotnost je 5 kg; a = F/m = 10/5 = 2 m/s²."
             },
             {
@@ -20717,7 +22642,7 @@
                 "12 N"
               ],
               "answer": 2,
-              "explanation": "F = (1 + 4)·3 = 15 N."
+              "explanation": "Celková hmotnost je 1 + 4 = 5 kg; F = ma = 5·3 = 15 N."
             },
             {
               "prompt": "Při řešení soustavy dvou spojených těles je vhodné nejprve určit:",
@@ -20727,8 +22652,85 @@
                 "jen hmotnost těžšího tělesa",
                 "sílu mezi tělesy bez znalosti pohybu"
               ],
-              "answer": 3,
-              "explanation": "Vnější síla a celková hmotnost určují zrychlení těžiště soustavy."
+              "answer": 1,
+              "explanation": "Pro celou soustavu určí zrychlení celková hmotnost a výsledná vnější síla; vnitřní síly se navzájem vyruší."
+            },
+            {
+              "prompt": "Dvě spojená tělesa mají hmotnosti 1,5 kg a 2,5 kg. Jaká výsledná vnější síla je potřeba pro zrychlení 2 m/s²?",
+              "options": [
+                "2 N",
+                "4 N",
+                "8 N",
+                "10 N"
+              ],
+              "answer": 2,
+              "explanation": "Celková hmotnost je 4 kg. F = ma = 4·2 = 8 N."
+            },
+            {
+              "prompt": "Proč se při výpočtu pohybu celé soustavy neuvažují vnitřní síly jako výsledná síla soustavy?",
+              "options": [
+                "Protože jsou vždy nulové jednotlivě.",
+                "Protože se síly vzájemného působení mezi částmi soustavy navzájem vyruší.",
+                "Protože působí jen při klidu.",
+                "Protože nemají jednotku."
+              ],
+              "answer": 1,
+              "explanation": "Vnitřní síly tvoří dvojice stejně velkých a opačně orientovaných sil mezi částmi soustavy."
+            },
+            {
+              "prompt": "Dvě tělesa o celkové hmotnosti 6 kg zrychlují 0,5 m/s². Jaká je výsledná vnější síla?",
+              "options": [
+                "12 N",
+                "6,5 N",
+                "3 N",
+                "0,5 N"
+              ],
+              "answer": 2,
+              "explanation": "F = ma = 6·0,5 = 3 N."
+            },
+            {
+              "prompt": "Tři tělesa se pohybují společně. Kterou hmotnost použijeme ve vztahu F = ma pro celou soustavu?",
+              "options": [
+                "Součet hmotností všech tří těles.",
+                "Pouze hmotnost největšího tělesa.",
+                "Průměrnou hmotnost bez ohledu na počet těles.",
+                "Hmotnost nejlehčího tělesa."
+              ],
+              "answer": 0,
+              "explanation": "Pro soustavu jako celek je m celková hmotnost všech jejích částí."
+            },
+            {
+              "prompt": "Na soustavu působí vnější síla 18 N a její zrychlení je 3 m/s². Jaká je celková hmotnost?",
+              "options": [
+                "3 kg",
+                "6 kg",
+                "15 kg",
+                "54 kg"
+              ],
+              "answer": 1,
+              "explanation": "m = F/a = 18/3 = 6 kg."
+            },
+            {
+              "prompt": "Dvě spojená tělesa zrychlují stejně, pokud:",
+              "options": [
+                "na každé musí působit stejně velká výsledná síla.",
+                "mají vždy stejnou hmotnost.",
+                "jsou spojena tak, že jejich vzájemná vzdálenost zůstává stejná.",
+                "na ně nepůsobí žádné síly."
+              ],
+              "answer": 2,
+              "explanation": "Pevné spojení v tomto modelu vynucuje stejné zrychlení obou těles."
+            },
+            {
+              "prompt": "Které tvrzení o vnitřních silách soustavy je správné?",
+              "options": [
+                "Mohou změnit pohyb jednotlivých částí, ale samy nezmění hybnost celé izolované soustavy.",
+                "Vždy urychlují celou soustavu.",
+                "Jsou vždy menší než vnější síly.",
+                "Působí pouze na těleso s největší hmotností."
+              ],
+              "answer": 0,
+              "explanation": "Vnitřní síly mohou přerozdělovat pohyb mezi částmi, ale celkovou hybnost izolované soustavy nemění."
             }
           ]
         }
@@ -20966,8 +22968,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Moment síly vyjadřuje otáčivý účinek síly: M=F·r⊥, kde r⊥ je kolmá vzdálenost přímky působení síly od osy otáčení. Pro rovnováhu tuhého tělesa musí být výsledná síla i výsledný moment nulový. Těžiště je bod, ve kterém můžeme uvažovat působení tíhové síly. Stabilita závisí na poloze těžiště a velikosti opěrné plochy.",
-          "examples": "Ukázková úloha: Síla 20 N působí kolmo na páku ve vzdálenosti 0,3 m od osy. Jaký je moment síly?\nŘešení: M = F·r = 20·0,3 = 6 N·m.\nSprávný výsledek: 6 N·m.",
+          "theory": "Moment síly vyjadřuje otáčivý účinek síly vzhledem k ose nebo bodu otáčení. Jeho velikost je M = F·r⊥, kde r⊥ je kolmá vzdálenost osy od přímky působení síly; jednotkou je newtonmetr (N·m). Síla působící dál od osy má při stejné velikosti větší moment. Těleso je v úplné statické rovnováze, jestliže je nulová výslednice sil a zároveň nulový součet momentů sil. Při výpočtu páky volíme znaménka momentů podle směru otáčení.",
+          "examples": "Ukázková úloha: Síla 20 N působí kolmo na páku ve vzdálenosti 0,30 m od osy. Urči moment síly.\nŘešení: M = F·r = 20·0,30 = 6 N·m.\nSprávný výsledek: 6 N·m.",
           "questions": [
             {
               "prompt": "Síla 20 N působí kolmo na páku ve vzdálenosti 0,3 m od osy. Jaký je moment síly?",
@@ -20977,7 +22979,7 @@
                 "0,15 N·m",
                 "6 N·m"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "M = F·r = 20·0,3 = 6 N·m."
             },
             {
@@ -20999,8 +23001,85 @@
                 "Když na něj nepůsobí žádná síla.",
                 "Když jsou všechny síly stejně velké."
               ],
-              "answer": 3,
-              "explanation": "Výsledný moment nulový znamená nulové úhlové zrychlení."
+              "answer": 1,
+              "explanation": "Rotační rovnováha kolem osy nastává, když je součet momentů sil vzhledem k této ose nulový."
+            },
+            {
+              "prompt": "Síla 12 N působí kolmo na rameno dlouhé 0,5 m. Jaký moment vytváří?",
+              "options": [
+                "6 N·m",
+                "12,5 N·m",
+                "24 N·m",
+                "0,24 N·m"
+              ],
+              "answer": 0,
+              "explanation": "M = F·r = 12·0,5 = 6 N·m."
+            },
+            {
+              "prompt": "Jak se změní moment síly, zdvojnásobíme-li kolmé rameno a síla zůstane stejná?",
+              "options": [
+                "Zmenší se na polovinu.",
+                "Zdvojnásobí se.",
+                "Zůstane stejný.",
+                "Zvětší se čtyřikrát."
+              ],
+              "answer": 1,
+              "explanation": "Ze vztahu M = F·r⊥ plyne přímá úměrnost momentu ramenu."
+            },
+            {
+              "prompt": "Síla 15 N působí ve vzdálenosti 0,2 m od osy. Jaká je velikost momentu, působí-li kolmo?",
+              "options": [
+                "75 N·m",
+                "3 N·m",
+                "15,2 N·m",
+                "0,3 N·m"
+              ],
+              "answer": 1,
+              "explanation": "M = 15·0,2 = 3 N·m."
+            },
+            {
+              "prompt": "Kdy je součet momentů sil vzhledem k ose nulový?",
+              "options": [
+                "Když se všechny síly rovnají nule.",
+                "Když se otáčivé účinky ve směru a proti směru hodinových ručiček vyrovnají.",
+                "Když působí pouze jedna síla.",
+                "Když je těleso vždy v pohybu."
+              ],
+              "answer": 1,
+              "explanation": "Momentová rovnováha nastává, když je algebraický součet momentů nulový."
+            },
+            {
+              "prompt": "Na páku působí moment 8 N·m ve směru hodinových ručiček. Jaký opačný moment je potřeba pro momentovou rovnováhu?",
+              "options": [
+                "4 N·m",
+                "8 N·m",
+                "16 N·m",
+                "0 N·m"
+              ],
+              "answer": 1,
+              "explanation": "Opačně orientovaný moment stejné velikosti vyrovná původní moment."
+            },
+            {
+              "prompt": "Která síla má při stejné vzdálenosti osy od přímky působení největší moment?",
+              "options": [
+                "Síla působící rovnoběžně s ramenem.",
+                "Síla působící kolmo na rameno.",
+                "Síla působící v ose otáčení.",
+                "Všechny vytvářejí stejný moment."
+              ],
+              "answer": 1,
+              "explanation": "Kolmá složka síly vytváří největší moment; při kolmém působení je M = F·r."
+            },
+            {
+              "prompt": "Proč se dveře obvykle snadněji otevírají za kliku než blízko pantů?",
+              "options": [
+                "U kliky je větší rameno síly, a tedy větší moment při stejné síle.",
+                "Klika snižuje hmotnost dveří.",
+                "U pantů nepůsobí žádná síla.",
+                "Klika mění směr tíhové síly."
+              ],
+              "answer": 0,
+              "explanation": "Větší kolmá vzdálenost od osy otáčení zvětší moment síly."
             }
           ]
         },
@@ -21010,8 +23089,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Moment síly vyjadřuje otáčivý účinek síly: M=F·r⊥, kde r⊥ je kolmá vzdálenost přímky působení síly od osy otáčení. Pro rovnováhu tuhého tělesa musí být výsledná síla i výsledný moment nulový. Těžiště je bod, ve kterém můžeme uvažovat působení tíhové síly. Stabilita závisí na poloze těžiště a velikosti opěrné plochy.",
-          "examples": "Ukázková úloha: Kde leží těžiště homogenní tenké obdélníkové desky?\nŘešení: U homogenního obdélníku je těžiště v geometrickém středu.\nSprávný výsledek: V průsečíku úhlopříček.",
+          "theory": "Těžiště je bod, ve kterém můžeme při popisu gravitačního působení na těleso uvažovat výslednici tíhových sil. U homogenního a pravidelného tělesa leží v jeho geometrickém středu; u nepravidelných těles může ležet i mimo materiál tělesa. Stabilita závisí zejména na poloze těžiště a velikosti opěrné plochy. Těleso zůstává v klidu, pokud svislice vedená těžištěm prochází opěrnou plochou. Nižší těžiště a širší opěrná plocha obvykle stabilitu zvyšují.",
+          "examples": "Ukázková úloha: Kde leží těžiště homogenní tenké obdélníkové desky?\nŘešení: Díky souměrnosti je těžiště v geometrickém středu obdélníku, tedy v průsečíku jeho úhlopříček.\nSprávný výsledek: V průsečíku úhlopříček.",
           "questions": [
             {
               "prompt": "Kde leží těžiště homogenní tenké obdélníkové desky?",
@@ -21022,7 +23101,7 @@
                 "Vně desky"
               ],
               "answer": 0,
-              "explanation": "U homogenního obdélníku je těžiště v geometrickém středu."
+              "explanation": "U homogenního obdélníku leží těžiště v geometrickém středu, tedy v průsečíku úhlopříček."
             },
             {
               "prompt": "Co obvykle zvýší stabilitu stojícího tělesa?",
@@ -21032,8 +23111,8 @@
                 "Posunutí těžiště nad okraj základny",
                 "Širší opěrná plocha a nižší těžiště"
               ],
-              "answer": 1,
-              "explanation": "Těleso je stabilnější, pokud svislice z těžiště zůstává uvnitř širší opěrné plochy."
+              "answer": 3,
+              "explanation": "Širší opěrná plocha a nižší těžiště obvykle zvyšují stabilitu."
             },
             {
               "prompt": "Těleso se začne převracet, když:",
@@ -21044,7 +23123,84 @@
                 "se jeho hmotnost zdvojnásobí"
               ],
               "answer": 2,
-              "explanation": "Pak tíhová síla vytváří převracející moment kolem hrany opěrné plochy."
+              "explanation": "K převrácení může dojít, když svislice procházející těžištěm opustí opěrnou plochu."
+            },
+            {
+              "prompt": "Kde leží těžiště homogenní kruhové desky?",
+              "options": [
+                "Na jejím obvodu.",
+                "V jejím středu.",
+                "V libovolném bodě okraje.",
+                "Vždy mimo desku."
+              ],
+              "answer": 1,
+              "explanation": "U homogenní kruhové desky leží těžiště v geometrickém středu."
+            },
+            {
+              "prompt": "Která změna obvykle zvýší stabilitu stojícího tělesa?",
+              "options": [
+                "Zvýšení těžiště.",
+                "Zúžení opěrné plochy.",
+                "Snížení těžiště.",
+                "Posunutí těžiště mimo opěrnou plochu."
+              ],
+              "answer": 2,
+              "explanation": "Nižší těžiště zmenšuje pravděpodobnost, že svislice těžiště opustí opěrnou plochu."
+            },
+            {
+              "prompt": "Co se stane, když svislice vedená těžištěm leží mimo opěrnou plochu?",
+              "options": [
+                "Těleso je vždy stabilnější.",
+                "Tíhová síla vytváří převracející moment a těleso se může převrátit.",
+                "Tíhová síla přestane působit.",
+                "Hmotnost tělesa se změní."
+              ],
+              "answer": 1,
+              "explanation": "Mimo opěrnou plochu vzniká moment, který může těleso převrátit."
+            },
+            {
+              "prompt": "Proč má široká základna obvykle příznivý vliv na stabilitu?",
+              "options": [
+                "Zvětšuje oblast, ve které může ležet svislice těžiště.",
+                "Zvyšuje vždy hmotnost tělesa.",
+                "Odstraňuje tíhovou sílu.",
+                "Zaručuje, že těžiště leží vně tělesa."
+              ],
+              "answer": 0,
+              "explanation": "Širší opěrná plocha poskytuje větší prostor pro polohu svislice těžiště."
+            },
+            {
+              "prompt": "Může těžiště ležet mimo samotný materiál tělesa?",
+              "options": [
+                "Ne, nikdy.",
+                "Ano, například u prstence.",
+                "Pouze u kapaliny.",
+                "Jen pokud těleso nemá hmotnost."
+              ],
+              "answer": 1,
+              "explanation": "U prstence leží těžiště v geometrickém středu otvoru, tedy mimo materiál."
+            },
+            {
+              "prompt": "Kde leží těžiště homogenní tenké kruhové obruče?",
+              "options": [
+                "Na obvodu v nejnižším bodě.",
+                "V geometrickém středu kružnice.",
+                "V libovolném bodě obruče.",
+                "Mimo rovinu obruče."
+              ],
+              "answer": 1,
+              "explanation": "Souměrnost obruče určuje těžiště v jejím středu."
+            },
+            {
+              "prompt": "Dvě stejně těžké části tělesa jsou rozmístěny souměrně podle svislé osy. Kde bude těžiště vzhledem k této ose?",
+              "options": [
+                "Na ose souměrnosti.",
+                "Vždy vlevo od osy.",
+                "Vždy vpravo od osy.",
+                "Nutně mimo těleso."
+              ],
+              "answer": 0,
+              "explanation": "Při souměrném rozložení hmotnosti leží těžiště na ose souměrnosti."
             }
           ]
         },
@@ -21054,8 +23210,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Ukázková úloha: Jaký hydrostatický tlak vytvoří voda v hloubce 2 m? Použij ρ = 1 000 kg/m³ a g = 10 m/s².\nŘešení: p = ρgh = 1 000·10·2 = 20 000 Pa.\nSprávný výsledek: 20 000 Pa.",
+          "theory": "Tlak je podíl kolmé tlakové síly a plochy: p = F/S; jednotkou je pascal (Pa). V klidné kapalině vzniká hydrostatický tlak působením tíhy kapaliny nad daným místem. Jeho velikost vzhledem k tlaku na hladině je p = ρgh, kde ρ je hustota kapaliny, g tíhové zrychlení a h hloubka pod hladinou. Hydrostatický tlak roste s hloubkou a hustotou kapaliny. V téže kapalině ve stejné hloubce je stejný bez ohledu na tvar nádoby.",
+          "examples": "Ukázková úloha: Urči hydrostatický tlak vody v hloubce 2 m. Použij ρ = 1 000 kg/m³ a g = 10 m/s²; tlak na hladině zanedbej.\nŘešení: p = ρgh = 1 000·10·2 = 20 000 Pa.\nSprávný výsledek: 20 000 Pa.",
           "questions": [
             {
               "prompt": "Jaký hydrostatický tlak vytvoří voda v hloubce 2 m? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
@@ -21065,7 +23221,7 @@
                 "2 000 Pa",
                 "10 000 Pa"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "p = ρgh = 1 000·10·2 = 20 000 Pa."
             },
             {
@@ -21077,7 +23233,7 @@
                 "Zvětší se čtyřikrát."
               ],
               "answer": 0,
-              "explanation": "Platí p = ρgh, takže tlak je přímo úměrný hloubce."
+              "explanation": "Platí p = ρgh, takže při stejné kapalině je tlak přímo úměrný hloubce."
             },
             {
               "prompt": "Na čem hydrostatický tlak v klidné kapalině závisí?",
@@ -21087,8 +23243,85 @@
                 "Pouze na objemu kapaliny.",
                 "Na hustotě kapaliny, tíhovém zrychlení a hloubce."
               ],
+              "answer": 3,
+              "explanation": "Hydrostatický tlak závisí na hustotě kapaliny, tíhovém zrychlení a hloubce: p = ρgh."
+            },
+            {
+              "prompt": "Jaký hydrostatický tlak vzniká ve vodě v hloubce 3 m? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
+              "options": [
+                "3 000 Pa",
+                "10 000 Pa",
+                "30 000 Pa",
+                "300 000 Pa"
+              ],
+              "answer": 2,
+              "explanation": "p = ρgh = 1 000·10·3 = 30 000 Pa."
+            },
+            {
+              "prompt": "Jak se změní hydrostatický tlak v téže kapalině, když hloubku ztrojnásobíme?",
+              "options": [
+                "Ztrojnásobí se.",
+                "Zmenší se na třetinu.",
+                "Zůstane stejný.",
+                "Zvětší se devětkrát."
+              ],
+              "answer": 0,
+              "explanation": "Vztah p = ρgh ukazuje přímou úměrnost tlaku hloubce."
+            },
+            {
+              "prompt": "Ve které z uvedených kapalin bude při stejné hloubce a stejném g největší hydrostatický tlak?",
+              "options": [
+                "V kapalině s nejmenší hustotou.",
+                "Ve všech bude stejný.",
+                "V kapalině s největší hustotou.",
+                "Záleží pouze na tvaru nádoby."
+              ],
+              "answer": 2,
+              "explanation": "Hydrostatický tlak je přímo úměrný hustotě kapaliny."
+            },
+            {
+              "prompt": "Jaký je hydrostatický tlak v hloubce 0,5 m ve vodě při g = 10 m/s²?",
+              "options": [
+                "500 Pa",
+                "5 000 Pa",
+                "50 000 Pa",
+                "20 000 Pa"
+              ],
               "answer": 1,
-              "explanation": "Vztah p = ρgh neobsahuje tvar nádoby ani celkový objem kapaliny."
+              "explanation": "p = 1 000·10·0,5 = 5 000 Pa."
+            },
+            {
+              "prompt": "Dva body jsou ve stejné hloubce ve stejné klidné kapalině. Jaký je jejich hydrostatický tlak?",
+              "options": [
+                "V bodě blíže ke stěně je větší.",
+                "Je v obou bodech stejný.",
+                "Záleží na šířce nádoby.",
+                "V bodě uprostřed je nulový."
+              ],
+              "answer": 1,
+              "explanation": "Hydrostatický tlak závisí na hustotě, g a hloubce, nikoli na poloze vůči stěně."
+            },
+            {
+              "prompt": "Která veličina přímo nevystupuje ve vztahu p = ρgh?",
+              "options": [
+                "Hustota kapaliny.",
+                "Hloubka.",
+                "Tíhové zrychlení.",
+                "Plocha dna nádoby."
+              ],
+              "answer": 3,
+              "explanation": "Plocha dna ve vztahu pro hydrostatický tlak není; ovlivňuje sílu při daném tlaku."
+            },
+            {
+              "prompt": "V kapalině s hustotou 800 kg/m³ je bod v hloubce 2 m. Jaký je hydrostatický tlak při g = 10 m/s²?",
+              "options": [
+                "1 600 Pa",
+                "8 000 Pa",
+                "16 000 Pa",
+                "32 000 Pa"
+              ],
+              "answer": 2,
+              "explanation": "p = 800·10·2 = 16 000 Pa."
             }
           ]
         },
@@ -21098,8 +23331,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Ukázková úloha: Hydraulický lis má písty o plochách 5 cm² a 100 cm². Jakou silou působí větší píst, působí-li na menší síla 20 N?\nŘešení: Tlak se přenáší stejně: F₂/F₁ = S₂/S₁ = 100/5 = 20; F₂ = 400 N.\nSprávný výsledek: 400 N.",
+          "theory": "Pascalův zákon říká, že změna tlaku vyvolaná v uzavřené kapalině se přenáší do všech míst kapaliny i na stěny nádoby. V hydraulickém zařízení je při zanedbání ztrát tlak pod oběma písty stejný: p₁ = p₂. Proto platí F₁/S₁ = F₂/S₂. Větší píst může vyvinout větší sílu, ale při ideálním zařízení se pohybuje o menší vzdálenost; práce se tím nevytváří navíc. Zákon se využívá například v hydraulických lisech, zvedácích a brzdách.",
+          "examples": "Ukázková úloha: Hydraulické zařízení má malý píst o ploše 5 cm² a velký píst o ploše 100 cm². Na malý píst působí síla 20 N. Jaká síla působí na velký píst?\nŘešení: F₂/F₁ = S₂/S₁ = 100/5 = 20. Proto F₂ = 20·20 = 400 N.\nSprávný výsledek: 400 N.",
           "questions": [
             {
               "prompt": "Hydraulický lis má písty o plochách 5 cm² a 100 cm². Jakou silou působí větší píst, působí-li na menší síla 20 N?",
@@ -21120,8 +23353,8 @@
                 "Jen na dně nádoby.",
                 "Pouze směrem dolů."
               ],
-              "answer": 3,
-              "explanation": "Pascalův zákon popisuje přenos změny tlaku v uzavřené kapalině."
+              "answer": 1,
+              "explanation": "Pascalův zákon říká, že stejný přírůstek tlaku se přenese do všech míst uzavřené kapaliny."
             },
             {
               "prompt": "Na píst o ploše 0,02 m² působí síla 100 N. Jaký tlak vytváří?",
@@ -21133,6 +23366,83 @@
               ],
               "answer": 0,
               "explanation": "p = F/S = 100/0,02 = 5 000 Pa."
+            },
+            {
+              "prompt": "Na malý píst o ploše 4 cm² působí síla 10 N. Jaká síla působí na píst o ploše 20 cm²?",
+              "options": [
+                "2 N",
+                "10 N",
+                "50 N",
+                "200 N"
+              ],
+              "answer": 2,
+              "explanation": "F₂ = F₁·S₂/S₁ = 10·20/4 = 50 N."
+            },
+            {
+              "prompt": "Co podle Pascalova zákona nastane, zvýšíme-li tlak v uzavřené kapalině o 2 kPa?",
+              "options": [
+                "Stejný přírůstek tlaku se přenese do všech míst kapaliny.",
+                "Tlak vzroste pouze u dna.",
+                "Tlak se přenese jen směrem dolů.",
+                "Změna tlaku se nepřenese nikam."
+              ],
+              "answer": 0,
+              "explanation": "Pascalův zákon popisuje přenos změny tlaku v celé uzavřené kapalině."
+            },
+            {
+              "prompt": "Na píst o ploše 0,01 m² působí síla 100 N. Jaký tlak vytváří?",
+              "options": [
+                "100 Pa",
+                "1 000 Pa",
+                "10 000 Pa",
+                "100 000 Pa"
+              ],
+              "answer": 2,
+              "explanation": "p = F/S = 100/0,01 = 10 000 Pa."
+            },
+            {
+              "prompt": "Plocha velkého pístu je desetkrát větší než plocha malého pístu. Jaký poměr sil vznikne v ideálním hydraulickém zařízení?",
+              "options": [
+                "Síla na velkém pístu je desetkrát větší.",
+                "Síly jsou stejné.",
+                "Síla na velkém pístu je desetkrát menší.",
+                "Síla na velkém pístu je stokrát větší."
+              ],
+              "answer": 0,
+              "explanation": "Při stejném tlaku platí F = pS, takže síla je úměrná ploše pístu."
+            },
+            {
+              "prompt": "Které zařízení využívá Pascalův zákon?",
+              "options": [
+                "Teploměr.",
+                "Hydraulický zvedák.",
+                "Kyvadlové hodiny.",
+                "Optický mikroskop."
+              ],
+              "answer": 1,
+              "explanation": "Hydraulický zvedák přenáší tlak v uzavřené kapalině mezi písty."
+            },
+            {
+              "prompt": "V ideálním hydraulickém zařízení zatlačíme malý píst dolů o větší vzdálenost. Jak se pohne velký píst?",
+              "options": [
+                "O stejnou vzdálenost.",
+                "O větší vzdálenost.",
+                "O menší vzdálenost.",
+                "Nepohne se."
+              ],
+              "answer": 2,
+              "explanation": "Zachování objemu kapaliny znamená, že větší píst s větší plochou urazí menší vzdálenost."
+            },
+            {
+              "prompt": "Proč hydraulické zařízení nevytváří energii navíc, přestože zvětšuje sílu?",
+              "options": [
+                "Protože větší síla působí na kratší dráze.",
+                "Protože kapalina nemá hmotnost.",
+                "Protože tlak se při přenosu ztrácí úplně.",
+                "Protože velký píst vykoná vždy nulovou práci."
+              ],
+              "answer": 0,
+              "explanation": "V ideálním zařízení se práce zachovává: zisk síly je vyvážen menší dráhou."
             }
           ]
         },
@@ -21142,8 +23452,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Ukázková úloha: Jak velká je vztlaková síla na těleso, které vytlačí 0,003 m³ vody? Použij ρ = 1 000 kg/m³ a g = 10 m/s².\nŘešení: F_vz = ρgV = 1 000·10·0,003 = 30 N.\nSprávný výsledek: 30 N.",
+          "theory": "Na těleso ponořené do kapaliny nebo plynu působí vztlaková síla směrem vzhůru. Podle Archimédova zákona se její velikost rovná tíze tekutiny, kterou těleso vytlačilo: F_vz = ρ·g·V_ponořené části. Zde ρ označuje hustotu tekutiny, g tíhové zrychlení a V objem ponořené části tělesa. Těleso se v kapalině vznáší, když se vztlaková síla rovná jeho tíze; při menší vztlakové síle klesá a při větší zrychluje vzhůru. U plovoucího tělesa je ponořen jen takový objem, aby se síly vyrovnaly.",
+          "examples": "Ukázková úloha: Těleso o objemu 0,004 m³ je celé ponořené ve vodě. Urči vztlakovou sílu. Hustota vody je 1 000 kg/m³ a g = 10 m/s².\nŘešení: F_vz = ρ·g·V = 1 000·10·0,004 = 40 N.\nSprávný výsledek: 40 N. Vztlaková síla závisí na hustotě kapaliny a ponořeném objemu, nikoli přímo na hloubce.",
           "questions": [
             {
               "prompt": "Jak velká je vztlaková síla na těleso, které vytlačí 0,003 m³ vody? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
@@ -21153,7 +23463,7 @@
                 "0,3 N",
                 "30 N"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "F_vz = ρgV = 1 000·10·0,003 = 30 N."
             },
             {
@@ -21175,8 +23485,85 @@
                 "Když je vztlaková síla nulová.",
                 "Když je hustota tělesa vždy větší než hustota kapaliny."
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "V rovnováze se svislé síly vyruší."
+            },
+            {
+              "prompt": "Co určuje velikost vztlakové síly podle Archimédova zákona?",
+              "options": [
+                "Hmotnost celého tělesa a jeho rychlost.",
+                "Hustota tekutiny, tíhové zrychlení a ponořený objem.",
+                "Pouze hloubka ponoření.",
+                "Pouze povrch tělesa."
+              ],
+              "answer": 1,
+              "explanation": "F_vz = ρ·g·V; rozhoduje hustota tekutiny a objem vytlačené tekutiny."
+            },
+            {
+              "prompt": "Těleso vytlačí 2 litry vody. Jaký objem vody vytlačilo v metrech krychlových?",
+              "options": [
+                "0,2 m³",
+                "0,02 m³",
+                "0,002 m³",
+                "2 000 m³"
+              ],
+              "answer": 2,
+              "explanation": "1 litr = 0,001 m³, tedy 2 litry = 0,002 m³."
+            },
+            {
+              "prompt": "Jaká je vztlaková síla na těleso, které vytlačí 0,005 m³ vody? Použij ρ = 1 000 kg/m³ a g = 10 m/s².",
+              "options": [
+                "5 N",
+                "50 N",
+                "500 N",
+                "0,5 N"
+              ],
+              "answer": 1,
+              "explanation": "F_vz = 1 000·10·0,005 = 50 N."
+            },
+            {
+              "prompt": "Těleso plove na hladině v klidu. Jaký vztah platí mezi vztlakovou silou a tíhou tělesa?",
+              "options": [
+                "Vztlaková síla je větší než tíha.",
+                "Vztlaková síla je nulová.",
+                "Tíha je větší než vztlaková síla.",
+                "Vztlaková síla se rovná tíze."
+              ],
+              "answer": 3,
+              "explanation": "Při plování v klidu je výsledná svislá síla nulová, proto se vztlaková síla rovná tíze."
+            },
+            {
+              "prompt": "Proč je vztlaková síla ve slané vodě obvykle větší než ve sladké vodě při stejném ponořeném objemu?",
+              "options": [
+                "Slaná voda má větší hustotu.",
+                "Slaná voda má menší tíhové zrychlení.",
+                "Těleso ve slané vodě zvětší objem.",
+                "Ve slané vodě nepůsobí tíha."
+              ],
+              "answer": 0,
+              "explanation": "Vztlaková síla je přímo úměrná hustotě tekutiny."
+            },
+            {
+              "prompt": "Těleso má tíhu 60 N a vztlaková síla na něj působí velikostí 45 N. Jaká je výsledná síla?",
+              "options": [
+                "105 N vzhůru",
+                "15 N vzhůru",
+                "15 N dolů",
+                "45 N dolů"
+              ],
+              "answer": 2,
+              "explanation": "Tíha působí dolů a je větší: 60 − 45 = 15 N dolů."
+            },
+            {
+              "prompt": "Která část objemu tělesa se dosazuje do vztahu pro vztlakovou sílu?",
+              "options": [
+                "Vždy celý objem tělesa, i když je jen částečně ponořené.",
+                "Objem ponořené části tělesa.",
+                "Pouze objem části nad hladinou.",
+                "Objem kapaliny v celé nádobě."
+              ],
+              "answer": 1,
+              "explanation": "Těleso vytlačuje pouze tekutinu v prostoru, který zaujímá jeho ponořená část."
             }
           ]
         },
@@ -21186,8 +23573,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Tlak je síla působící kolmo na jednotku plochy: p=F/S. V kapalině v klidu roste hydrostatický tlak s hloubkou podle p=ρgh. Pascalův zákon říká, že změna tlaku v uzavřené kapalině se přenáší do všech míst. Archimédův zákon popisuje vztlakovou sílu rovnou tíze vytlačené kapaliny. Při proudění se uplatňuje například rovnice kontinuity.",
-          "examples": "Ukázková úloha: Voda proudí trubicí. Průřez se zmenší na polovinu. Jaká bude rychlost při ustáleném proudění nestlačitelné kapaliny?\nŘešení: Z rovnice kontinuity S₁v₁ = S₂v₂ plyne při poloviční ploše dvojnásobná rychlost.\nSprávný výsledek: Zdvojnásobí se..",
+          "theory": "Proudění popisuje pohyb kapalin a plynů. U ustáleného proudění se rychlost v daném místě v čase nemění. Objemový průtok Q udává objem tekutiny, který proteče průřezem za jednotku času: Q = V/t. Pro proudění kolmo průřezem platí Q = S·v, kde S je plocha průřezu a v střední rychlost. Pro ustálené proudění nestlačitelné kapaliny je průtok podél potrubí stejný: S₁v₁ = S₂v₂. V užším místě potrubí proto kapalina proudí rychleji. V ideální proudící tekutině platí také Bernoulliho princip: v místech větší rychlosti bývá při stejné výšce menší tlak.",
+          "examples": "Ukázková úloha: Voda proudí potrubím o průřezu 4 cm² rychlostí 0,5 m/s. Jakou rychlostí poteče v části s průřezem 2 cm²?\nŘešení: S₁v₁ = S₂v₂, tedy v₂ = S₁v₁/S₂ = 4·0,5/2 = 1 m/s.\nSprávný výsledek: 1 m/s. Při polovičním průřezu se rychlost zdvojnásobí.",
           "questions": [
             {
               "prompt": "Voda proudí trubicí. Průřez se zmenší na polovinu. Jaká bude rychlost při ustáleném proudění nestlačitelné kapaliny?",
@@ -21208,7 +23595,7 @@
                 "0,2 m³/s",
                 "0,02 m³/s"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Q = S·v = 0,01·2 = 0,02 m³/s."
             },
             {
@@ -21221,6 +23608,83 @@
               ],
               "answer": 2,
               "explanation": "Když se zmenší průřez, musí se zvětšit rychlost, aby za čas prošel stejný objem."
+            },
+            {
+              "prompt": "Objemový průtok vyjadřuje…",
+              "options": [
+                "objem tekutiny, který proteče průřezem za jednotku času.",
+                "hmotnost potrubí.",
+                "tlak působící na stěnu.",
+                "teplotu proudící kapaliny."
+              ],
+              "answer": 0,
+              "explanation": "Definice objemového průtoku je Q = V/t."
+            },
+            {
+              "prompt": "Potrubím proteče 0,12 m³ vody za 6 s. Jaký je objemový průtok?",
+              "options": [
+                "0,72 m³/s",
+                "0,02 m³/s",
+                "0,5 m³/s",
+                "2 m³/s"
+              ],
+              "answer": 1,
+              "explanation": "Q = V/t = 0,12/6 = 0,02 m³/s."
+            },
+            {
+              "prompt": "Při ustáleném proudění nestlačitelné kapaliny se průřez potrubí zvětší na dvojnásobek. Co se stane s rychlostí?",
+              "options": [
+                "Zdvojnásobí se.",
+                "Zůstane stejná.",
+                "Zmenší se na polovinu.",
+                "Zmenší se na čtvrtinu."
+              ],
+              "answer": 2,
+              "explanation": "Z rovnice S₁v₁ = S₂v₂ plyne, že při dvojnásobném průřezu je rychlost poloviční."
+            },
+            {
+              "prompt": "Voda proudí průřezem 0,02 m² rychlostí 3 m/s. Jaký je průtok?",
+              "options": [
+                "0,006 m³/s",
+                "0,06 m³/s",
+                "0,6 m³/s",
+                "6 m³/s"
+              ],
+              "answer": 1,
+              "explanation": "Q = S·v = 0,02·3 = 0,06 m³/s. Oprava: správná možnost je 0,06 m³/s, tedy index 1."
+            },
+            {
+              "prompt": "Která veličina se v rovnici kontinuity pro nestlačitelnou kapalinu zachovává?",
+              "options": [
+                "Objemový průtok.",
+                "Rychlost v každém místě.",
+                "Plocha průřezu.",
+                "Tlak v každém místě."
+              ],
+              "answer": 0,
+              "explanation": "Rovnice kontinuity vyjadřuje stálost objemového průtoku."
+            },
+            {
+              "prompt": "Co se podle Bernoulliho principu děje s tlakem při zvýšení rychlosti ideální tekutiny ve stejné výšce?",
+              "options": [
+                "Tlak se vždy zdvojnásobí.",
+                "Tlak se nezmění.",
+                "Tlak se zmenší.",
+                "Tlak se změní na nulový."
+              ],
+              "answer": 2,
+              "explanation": "Při stejné výšce je v ideálním proudění součet tlakové a kinetické složky konstantní."
+            },
+            {
+              "prompt": "Jakou jednotku má objemový průtok Q?",
+              "options": [
+                "m/s",
+                "Pa",
+                "N",
+                "m³/s"
+              ],
+              "answer": 3,
+              "explanation": "Průtok je objem dělený časem, tedy m³/s."
             }
           ]
         }
@@ -21458,8 +23922,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Síla 30 N posune bednu o 4 m ve směru síly. Jakou práci vykoná?\nŘešení: W = F·s = 30·4 = 120 J.\nSprávný výsledek: 120 J.",
+          "theory": "Mechanická práce se koná, když síla působí na těleso a způsobuje jeho posunutí. Pro konstantní sílu F a posunutí s svírající úhel α platí W = F·s·cos α. Je-li síla ve směru posunutí, práce je kladná; působí-li proti němu, je záporná; při kolmém působení je nulová. Jednotkou práce je joule (J), přičemž 1 J = 1 N·m. Práce je přenos energie: například při zvedání tělesa se zvětšuje jeho gravitační potenciální energie.",
+          "examples": "Ukázková úloha: Člověk táhne saně silou 40 N ve směru pohybu na vzdálenost 5 m. Jakou práci vykoná?\nŘešení: W = F·s = 40·5 = 200 J, protože síla a posunutí mají stejný směr.\nSprávný výsledek: 200 J. Pokud by síla působila kolmo k posunutí, její práce by byla nulová.",
           "questions": [
             {
               "prompt": "Síla 30 N posune bednu o 4 m ve směru síly. Jakou práci vykoná?",
@@ -21480,7 +23944,7 @@
                 "15 J",
                 "0 J"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "W = Fs cos 90° = 0; síla nemá složku ve směru posunutí."
             },
             {
@@ -21493,6 +23957,83 @@
               ],
               "answer": 2,
               "explanation": "W = Fs cos α; pro ostrý úhel mezi silou a posunutím je práce kladná."
+            },
+            {
+              "prompt": "Jaká je jednotka mechanické práce v soustavě SI?",
+              "options": [
+                "Watt (W)",
+                "Joule (J)",
+                "Pascal (Pa)",
+                "Newton (N)"
+              ],
+              "answer": 1,
+              "explanation": "Práce a energie se měří v joulech."
+            },
+            {
+              "prompt": "Síla 20 N posune těleso o 6 m ve směru síly. Jakou práci vykoná?",
+              "options": [
+                "26 J",
+                "120 J",
+                "3,3 J",
+                "240 J"
+              ],
+              "answer": 1,
+              "explanation": "W = F·s = 20·6 = 120 J."
+            },
+            {
+              "prompt": "Síla působí proti směru posunutí. Jaké znaménko má její práce?",
+              "options": [
+                "Kladné.",
+                "Nulové vždy.",
+                "Záporné.",
+                "Nelze určit ani při známém úhlu 180°."
+              ],
+              "answer": 2,
+              "explanation": "Pro α = 180° je cos α = −1, proto W = −Fs."
+            },
+            {
+              "prompt": "Síla 10 N svírá s posunutím 2 m úhel 60°. Jakou práci vykoná?",
+              "options": [
+                "20 J",
+                "10 J",
+                "5 J",
+                "0 J"
+              ],
+              "answer": 1,
+              "explanation": "W = Fs cos 60° = 10·2·0,5 = 10 J."
+            },
+            {
+              "prompt": "Dítě drží těžkou tašku nehybně na místě. Jakou mechanickou práci vykonává síla rukou na tašce?",
+              "options": [
+                "Kladnou práci.",
+                "Zápornou práci.",
+                "Práci 0 J, protože nedochází k posunutí.",
+                "Práci rovnou tíze tašky."
+              ],
+              "answer": 2,
+              "explanation": "Bez posunutí je mechanická práce síly na tašce nulová."
+            },
+            {
+              "prompt": "Jakou práci vykoná třecí síla 5 N při posunutí 4 m, jestliže působí proti pohybu?",
+              "options": [
+                "20 J",
+                "−20 J",
+                "9 J",
+                "−9 J"
+              ],
+              "answer": 1,
+              "explanation": "W = −F·s = −5·4 = −20 J."
+            },
+            {
+              "prompt": "Které tvrzení o mechanické práci je správné?",
+              "options": [
+                "Závisí pouze na hmotnosti tělesa.",
+                "Je vždy kladná.",
+                "Je to síla dělená časem.",
+                "Závisí na síle, posunutí a úhlu mezi nimi."
+              ],
+              "answer": 3,
+              "explanation": "Obecný vztah pro konstantní sílu je W = F·s·cos α."
             }
           ]
         },
@@ -21502,8 +24043,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Jakou kinetickou energii má těleso o hmotnosti 2 kg při rychlosti 3 m/s?\nŘešení: E_k = ½mv² = 0,5·2·9 = 9 J.\nSprávný výsledek: 9 J.",
+          "theory": "Kinetická (pohybová) energie tělesa závisí na jeho hmotnosti m a rychlosti v: Eₖ = ½mv². Při dvojnásobné rychlosti je kinetická energie čtyřnásobná. Gravitační potenciální energie u povrchu Země vzhledem ke zvolené nulové výšce je Eₚ = mgh, kde h je výška. Její hodnota závisí na volbě nulové hladiny. Pružinová potenciální energie napnuté nebo stlačené pružiny je E = ½kx², kde k je tuhost pružiny a x její deformace. Energie se měří v joulech (J).",
+          "examples": "Ukázková úloha: Vozík o hmotnosti 4 kg jede rychlostí 3 m/s. Urči jeho kinetickou energii.\nŘešení: Eₖ = ½mv² = ½·4·3² = 2·9 = 18 J.\nSprávný výsledek: 18 J. Kdyby se rychlost zdvojnásobila, energie by vzrostla čtyřikrát na 72 J.",
           "questions": [
             {
               "prompt": "Jakou kinetickou energii má těleso o hmotnosti 2 kg při rychlosti 3 m/s?",
@@ -21513,7 +24054,7 @@
                 "6 J",
                 "18 J"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "E_k = ½mv² = 0,5·2·9 = 9 J."
             },
             {
@@ -21535,8 +24076,85 @@
                 "Zvětší se osmkrát.",
                 "Zvětší se čtyřikrát."
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "E_k je úměrná druhé mocnině rychlosti: (2v)² = 4v²."
+            },
+            {
+              "prompt": "Jakou kinetickou energii má těleso o hmotnosti 3 kg při rychlosti 4 m/s?",
+              "options": [
+                "12 J",
+                "24 J",
+                "48 J",
+                "96 J"
+              ],
+              "answer": 1,
+              "explanation": "Eₖ = ½·3·4² = 1,5·16 = 24 J."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 2 kg je ve výšce 5 m. Jakou má gravitační potenciální energii? Použij g = 10 m/s².",
+              "options": [
+                "10 J",
+                "25 J",
+                "100 J",
+                "200 J"
+              ],
+              "answer": 2,
+              "explanation": "Eₚ = mgh = 2·10·5 = 100 J."
+            },
+            {
+              "prompt": "Co se stane s kinetickou energií, když se hmotnost při stejné rychlosti zdvojnásobí?",
+              "options": [
+                "Zůstane stejná.",
+                "Zdvojnásobí se.",
+                "Zvětší se čtyřikrát.",
+                "Zmenší se na polovinu."
+              ],
+              "answer": 1,
+              "explanation": "Eₖ je při stejné rychlosti přímo úměrná hmotnosti."
+            },
+            {
+              "prompt": "Která veličina je ve vztahu Eₖ = ½mv² umocněna na druhou?",
+              "options": [
+                "Hmotnost.",
+                "Síla.",
+                "Rychlost.",
+                "Čas."
+              ],
+              "answer": 2,
+              "explanation": "Kinetická energie závisí na druhé mocnině rychlosti."
+            },
+            {
+              "prompt": "Jaká je gravitační potenciální energie tělesa o hmotnosti 1,5 kg ve výšce 2 m? Použij g = 10 m/s².",
+              "options": [
+                "3 J",
+                "15 J",
+                "20 J",
+                "30 J"
+              ],
+              "answer": 3,
+              "explanation": "Eₚ = mgh = 1,5·10·2 = 30 J."
+            },
+            {
+              "prompt": "Na čem závisí pružinová potenciální energie ideální pružiny?",
+              "options": [
+                "Na tuhosti pružiny a druhé mocnině deformace.",
+                "Pouze na hmotnosti pružiny.",
+                "Pouze na rychlosti pružiny.",
+                "Na barvě pružiny."
+              ],
+              "answer": 0,
+              "explanation": "E = ½kx²; závisí na tuhosti k a deformaci x."
+            },
+            {
+              "prompt": "Těleso se pohybuje rychlostí 5 m/s. Jaká bude jeho kinetická energie po zpomalení na 2,5 m/s, vyjádřená jako část původní energie?",
+              "options": [
+                "Dvojnásobná.",
+                "Poloviční.",
+                "Čtvrtinová.",
+                "Čtyřnásobná."
+              ],
+              "answer": 2,
+              "explanation": "Rychlost klesla na polovinu, energie je úměrná v², tedy 1/4 původní hodnoty."
             }
           ]
         },
@@ -21546,8 +24164,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Těleso padá z výšky 5 m. Jakou rychlostí by dopadlo bez odporu vzduchu? Použij g = 10 m/s².\nŘešení: mgh = ½mv², tedy v = √(2gh) = √100 = 10 m/s.\nSprávný výsledek: 10 m/s.",
+          "theory": "Zákon zachování energie říká, že energie v izolované soustavě nevzniká ani nezaniká; pouze se přeměňuje nebo předává mezi tělesy. V mechanice se při působení pouze konzervativních sil (například gravitace nebo ideální pružné síly) zachovává součet kinetické a potenciální energie: Eₖ + Eₚ = konst. Při pádu se gravitační potenciální energie mění na kinetickou. Působí-li tření nebo odpor vzduchu, mechanická energie se může měnit na vnitřní energii, ale celková energie soustavy se zachovává. Je důležité rozlišovat mechanickou energii od celkové energie.",
+          "examples": "Ukázková úloha: Kulička padá z výšky 1,8 m z klidu. Jakou rychlost má těsně před dopadem, zanedbáme-li odpor vzduchu? Použij g = 10 m/s².\nŘešení: mgh = ½mv², takže v = √(2gh) = √(2·10·1,8) = √36 = 6 m/s. Hmotnost se z rovnice vykrátí.\nSprávný výsledek: 6 m/s.",
           "questions": [
             {
               "prompt": "Těleso padá z výšky 5 m. Jakou rychlostí by dopadlo bez odporu vzduchu? Použij g = 10 m/s².",
@@ -21568,7 +24186,7 @@
                 "Neustále roste.",
                 "Neustále klesá na nulu."
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Při konzervativním pohybu se energie přeměňuje, ale jejich součet zůstává stejný."
             },
             {
@@ -21581,6 +24199,83 @@
               ],
               "answer": 0,
               "explanation": "Mechanická energie se při odporových silách nepřestává zachovávat v celkovém smyslu; přeměňuje se na jiné formy."
+            },
+            {
+              "prompt": "Co říká zákon zachování energie pro izolovanou soustavu?",
+              "options": [
+                "Celková energie soustavy zůstává konstantní.",
+                "Kinetická energie musí být vždy konstantní.",
+                "Potenciální energie vždy roste.",
+                "Energie při tření zaniká."
+              ],
+              "answer": 0,
+              "explanation": "Energie se přeměňuje nebo předává, ale celkové množství v izolované soustavě zůstává zachováno."
+            },
+            {
+              "prompt": "Těleso padá bez odporu vzduchu. Jak se během pádu mění jeho mechanická energie?",
+              "options": [
+                "Neustále roste.",
+                "Neustále klesá.",
+                "Zůstává konstantní.",
+                "Okamžitě se mění na teplo."
+              ],
+              "answer": 2,
+              "explanation": "Potenciální energie se mění na kinetickou, jejich součet zůstává stejný."
+            },
+            {
+              "prompt": "Proč se kyvadlo ve skutečnosti postupně zastavuje?",
+              "options": [
+                "Protože energie přestane existovat.",
+                "Protože odpor a tření převádějí část mechanické energie na vnitřní energii.",
+                "Protože se zmenšuje hmotnost závaží.",
+                "Protože přestane působit gravitace."
+              ],
+              "answer": 1,
+              "explanation": "Mechanická energie se přeměňuje na jiné formy, zejména vnitřní energii okolí."
+            },
+            {
+              "prompt": "Vozík má na začátku 50 J kinetické energie a 30 J potenciální energie. Jaká je jeho mechanická energie, zanedbáme-li ztráty?",
+              "options": [
+                "20 J",
+                "30 J",
+                "50 J",
+                "80 J"
+              ],
+              "answer": 3,
+              "explanation": "Mechanická energie je součet: 50 + 30 = 80 J."
+            },
+            {
+              "prompt": "Která síla je v běžném modelu konzervativní?",
+              "options": [
+                "Třecí síla.",
+                "Odporová síla vzduchu.",
+                "Gravitační síla.",
+                "Brzdná síla."
+              ],
+              "answer": 2,
+              "explanation": "Práce gravitační síly závisí pouze na počáteční a konečné poloze, proto je konzervativní."
+            },
+            {
+              "prompt": "Při skluzu tělesa po drsné podložce se mechanická energie zmenšuje. Co se děje s energií?",
+              "options": [
+                "Mění se zejména na vnitřní energii tělesa a podložky.",
+                "Zcela mizí.",
+                "Mění se na hmotnost v běžném měřitelném smyslu.",
+                "Přestává platit zákon zachování energie."
+              ],
+              "answer": 0,
+              "explanation": "Tření převádí část mechanické energie na vnitřní energii; celková energie se zachovává."
+            },
+            {
+              "prompt": "Těleso má v určitém okamžiku Eₖ = 12 J a Eₚ = 28 J. Jaká je celková mechanická energie?",
+              "options": [
+                "16 J",
+                "28 J",
+                "40 J",
+                "336 J"
+              ],
+              "answer": 2,
+              "explanation": "E = Eₖ + Eₚ = 12 + 28 = 40 J."
             }
           ]
         },
@@ -21590,8 +24285,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Motor vykoná práci 6 000 J za 20 s. Jaký má výkon?\nŘešení: P = W/t = 6 000/20 = 300 W.\nSprávný výsledek: 300 W.",
+          "theory": "Výkon P udává, jak rychle se vykonává práce nebo předává energie. Pro konstantní výkon platí P = W/t, obecně také P = ΔE/Δt; jednotkou je watt (W), přičemž 1 W = 1 J/s. Při pohybu, kdy síla působí ve směru rychlosti, lze použít P = Fv. Účinnost η vyjadřuje podíl užitečně získané energie (nebo práce) k dodané energii: η = E_už/E_dod. Je bezrozměrná, často se uvádí v procentech a u reálného zařízení nepřesahuje 100 %. Zbytek energie se předává okolí v jiné, často méně využitelné formě.",
+          "examples": "Ukázková úloha: Zvedák vykoná užitečnou práci 18 000 J za 30 s. Jaký je jeho průměrný výkon?\nŘešení: P = W/t = 18 000/30 = 600 W.\nSprávný výsledek: 600 W.",
           "questions": [
             {
               "prompt": "Motor vykoná práci 6 000 J za 20 s. Jaký má výkon?",
@@ -21601,7 +24296,7 @@
                 "30 W",
                 "300 W"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "P = W/t = 6 000/20 = 300 W."
             },
             {
@@ -21623,8 +24318,85 @@
                 "Za hodinu se vykoná 1 000 J.",
                 "Působí síla 1 000 N."
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "1 W = 1 J/s."
+            },
+            {
+              "prompt": "Čerpadlo předá vodě energii 12 kJ za 4 s. Jaký je jeho průměrný užitečný výkon?",
+              "options": [
+                "3 W",
+                "48 W",
+                "300 W",
+                "3 000 W"
+              ],
+              "answer": 3,
+              "explanation": "P = ΔE/Δt = 12 000 J/4 s = 3 000 W."
+            },
+            {
+              "prompt": "Stroj má příkon 800 W a užitečný výkon 600 W. Jaká je jeho účinnost?",
+              "options": [
+                "25 %",
+                "60 %",
+                "75 %",
+                "133 %"
+              ],
+              "answer": 2,
+              "explanation": "η = P_už/P_příkon = 600/800 = 0,75 = 75 %."
+            },
+            {
+              "prompt": "Jak dlouho trvá vykonání práce 2 400 J při stálém výkonu 120 W?",
+              "options": [
+                "20 s",
+                "200 s",
+                "2 280 s",
+                "0,05 s"
+              ],
+              "answer": 0,
+              "explanation": "t = W/P = 2 400/120 = 20 s."
+            },
+            {
+              "prompt": "Jaký výkon má síla 50 N, jestliže působí ve směru pohybu tělesa rychlostí 3 m/s?",
+              "options": [
+                "17 W",
+                "53 W",
+                "150 W",
+                "300 W"
+              ],
+              "answer": 2,
+              "explanation": "P = Fv = 50·3 = 150 W."
+            },
+            {
+              "prompt": "Zařízení přijme 2 000 J energie a 500 J předá okolí jako ztráty. Kolik činí užitečně předaná energie?",
+              "options": [
+                "500 J",
+                "1 000 J",
+                "1 500 J",
+                "2 500 J"
+              ],
+              "answer": 2,
+              "explanation": "E_už = E_dod − E_ztráty = 2 000 − 500 = 1 500 J."
+            },
+            {
+              "prompt": "Které tvrzení nejlépe vystihuje rozdíl mezi prací a výkonem?",
+              "options": [
+                "Práce udává rychlost přeměny energie, výkon celkové množství energie.",
+                "Práce vyjadřuje přenesenou energii, výkon rychlost jejího přenosu.",
+                "Práce a výkon jsou totožné veličiny.",
+                "Výkon se měří v joulech a práce ve wattech."
+              ],
+              "answer": 1,
+              "explanation": "Práce se měří v joulech, výkon ve wattech a udává práci vykonanou za jednotku času."
+            },
+            {
+              "prompt": "Při jakém výkonu se vykoná práce 9 000 J za 15 s?",
+              "options": [
+                "135 W",
+                "600 W",
+                "1 350 W",
+                "9 015 W"
+              ],
+              "answer": 1,
+              "explanation": "P = W/t = 9 000/15 = 600 W."
             }
           ]
         },
@@ -21634,8 +24406,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Pružina o tuhosti 200 N/m je stlačena o 0,10 m. Jaká energie je v ní uložena?\nŘešení: E = ½kx² = 0,5·200·0,1² = 1 J.\nSprávný výsledek: 1 J.",
+          "theory": "Pružná potenciální energie se ukládá při pružné deformaci tělesa, například při stlačení nebo natažení pružiny. Pro ideální pružinu, která splňuje Hookův zákon F = kx, platí E_p = ½kx², kde k je tuhost pružiny v N/m a x velikost deformace v metrech. Energie je nezáporná a nezávisí na tom, zda je pružina stlačená, nebo natažená; závisí na druhé mocnině deformace. Při uvolnění se může přeměnit například na kinetickou energii. Vzorce platí v oblasti pružných deformací.",
+          "examples": "Ukázková úloha: Pružina s tuhostí 300 N/m je natažena o 0,20 m. Urči její pružnou potenciální energii.\nŘešení: E_p = ½kx² = ½·300·(0,20)² = 6 J.\nSprávný výsledek: 6 J.",
           "questions": [
             {
               "prompt": "Pružina o tuhosti 200 N/m je stlačena o 0,10 m. Jaká energie je v ní uložena?",
@@ -21656,7 +24428,7 @@
                 "250 N",
                 "10 N"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Podle Hookova zákona F = kx = 50·0,20 = 10 N."
             },
             {
@@ -21669,6 +24441,83 @@
               ],
               "answer": 2,
               "explanation": "E = ½kx², proto při dvojnásobném x vzroste energie čtyřikrát."
+            },
+            {
+              "prompt": "Pružina má tuhost 400 N/m a je stlačena o 5 cm. Jaká energie je v ní uložena?",
+              "options": [
+                "0,05 J",
+                "0,5 J",
+                "5 J",
+                "10 J"
+              ],
+              "answer": 1,
+              "explanation": "E_p = ½kx² = ½·400·0,05² = 0,5 J."
+            },
+            {
+              "prompt": "Jaká je tuhost pružiny, jestliže při deformaci 0,10 m je v ní uložena energie 2 J?",
+              "options": [
+                "20 N/m",
+                "100 N/m",
+                "200 N/m",
+                "400 N/m"
+              ],
+              "answer": 3,
+              "explanation": "Z E_p = ½kx² plyne k = 2E_p/x² = 4/0,01 = 400 N/m."
+            },
+            {
+              "prompt": "Co se stane s pružnou potenciální energií ideální pružiny, pokud se deformace zmenší na polovinu?",
+              "options": [
+                "Zmenší se na polovinu.",
+                "Zmenší se na čtvrtinu.",
+                "Zvětší se dvakrát.",
+                "Zůstane stejná."
+              ],
+              "answer": 1,
+              "explanation": "Protože E_p je úměrná x², při poloviční deformaci je energie čtvrtinová."
+            },
+            {
+              "prompt": "Pružina s tuhostí 100 N/m je prodloužena o 0,30 m. Jak velká je síla pružiny?",
+              "options": [
+                "3 N",
+                "10 N",
+                "30 N",
+                "300 N"
+              ],
+              "answer": 2,
+              "explanation": "Podle Hookova zákona F = kx = 100·0,30 = 30 N."
+            },
+            {
+              "prompt": "Která jednotka odpovídá pružné potenciální energii?",
+              "options": [
+                "N/m",
+                "J",
+                "W",
+                "Pa"
+              ],
+              "answer": 1,
+              "explanation": "Energie se v soustavě SI měří v joulech (J)."
+            },
+            {
+              "prompt": "Při uvolnění stlačené pružiny bez ztrát se její pružná potenciální energie přeměňuje především na:",
+              "options": [
+                "kinetickou energii pohybujícího se tělesa",
+                "elektrický náboj",
+                "hmotnost tělesa",
+                "tlak vzduchu"
+              ],
+              "answer": 0,
+              "explanation": "Pružina koná práci a uvádí těleso do pohybu, takže energie přechází na kinetickou."
+            },
+            {
+              "prompt": "Pružina s tuhostí 250 N/m je deformována o 0,08 m. Jaká je její pružná potenciální energie?",
+              "options": [
+                "0,4 J",
+                "0,8 J",
+                "1,6 J",
+                "20 J"
+              ],
+              "answer": 1,
+              "explanation": "E_p = ½kx² = ½·250·0,08² = 0,8 J."
             }
           ]
         },
@@ -21678,19 +24527,19 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Mechanická práce při konstantní síle ve směru posunutí je W=Fs. Kinetická energie je Ek=½mv² a gravitační potenciální energie u povrchu Země Ep=mgh. Při působení pouze konzervativních sil se mechanická energie zachovává. Výkon P=W/t vyjadřuje rychlost konání práce a účinnost η je poměr užitečného výstupu k dodané energii.",
-          "examples": "Ukázková úloha: Elektrický ohřívač přeměňuje elektrickou energii především na jakou formu?\nŘešení: Elektrický odpor způsobuje zahřívání topného tělesa a okolí.\nSprávný výsledek: Vnitřní energii (teplo)..",
+          "theory": "Energie může přecházet mezi různými formami: kinetickou, polohovou, pružnou, vnitřní, elektrickou, chemickou, světelnou nebo jadernou. Při pádu se gravitační potenciální energie mění na kinetickou; při tření se část mechanické energie mění na vnitřní energii těles a okolí. V elektrickém spotřebiči se elektrická energie mění podle jeho funkce například na světlo, teplo, zvuk nebo mechanickou práci. Energie se nepřestává zachovávat: v izolované soustavě zůstává její celkové množství konstantní, i když se mění její forma a schopnost konat užitečnou práci.",
+          "examples": "Ukázková úloha: Elektrický ventilátor přijme 500 J elektrické energie. Na pohyb vzduchu předá 350 J a zbytek se přemění zejména na vnitřní energii a zvuk. Kolik energie připadá na tyto ostatní formy?\nŘešení: E_zbytek = 500 − 350 = 150 J.\nSprávný výsledek: 150 J.",
           "questions": [
             {
               "prompt": "Elektrický ohřívač přeměňuje elektrickou energii především na jakou formu?",
               "options": [
                 "Pouze kinetickou energii.",
-                "Vnitřní energii (teplo).",
+                "Vnitřní energii ohřívače a okolí.",
                 "Gravitační potenciální energii.",
                 "Jadernou energii."
               ],
-              "answer": 3,
-              "explanation": "Elektrický odpor způsobuje zahřívání topného tělesa a okolí."
+              "answer": 1,
+              "explanation": "Elektrický odpor způsobuje zahřívání topného tělesa a okolí; energie se přeměňuje na vnitřní energii."
             },
             {
               "prompt": "Žárovka přijme 100 J elektrické energie a vydá 10 J světelné energie. Kolik energie se přemění na jiné formy, zejména teplo?",
@@ -21711,8 +24560,85 @@
                 "Energie vzniká z ničeho.",
                 "Celková energie izolované soustavy zůstává zachována."
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Energie se může přeměňovat mezi formami, ale v izolované soustavě se její celkové množství nemění."
+            },
+            {
+              "prompt": "Jaká přeměna energie probíhá v elektrickém motoru?",
+              "options": [
+                "Kinetická na jadernou",
+                "Elektrická na mechanickou",
+                "Chemická na gravitační",
+                "Světelná na elektrickou vždy"
+              ],
+              "answer": 1,
+              "explanation": "Motor využívá elektrickou energii k vykonávání mechanické práce; část se mění na teplo."
+            },
+            {
+              "prompt": "Při brzdění jízdního kola se jeho pohybová energie mění převážně na:",
+              "options": [
+                "gravitační energii",
+                "jadernou energii",
+                "vnitřní energii brzd a okolí",
+                "chemickou energii"
+              ],
+              "answer": 2,
+              "explanation": "Třením při brzdění se mechanická energie přeměňuje hlavně na vnitřní energii."
+            },
+            {
+              "prompt": "Jaká energie se uvolňuje při hoření paliva?",
+              "options": [
+                "Chemická energie se mění zejména na vnitřní energii a světlo.",
+                "Kinetická energie se mění na hmotnost.",
+                "Gravitační energie se mění na elektrický náboj.",
+                "Jaderná energie se mění na pružnou energii."
+              ],
+              "answer": 0,
+              "explanation": "Při chemické reakci hoření se chemická energie paliva uvolňuje převážně jako teplo a částečně světlo."
+            },
+            {
+              "prompt": "Která přeměna probíhá v solárním článku?",
+              "options": [
+                "Tepelná na zvukovou",
+                "Mechanická na chemickou",
+                "Elektrická na gravitační",
+                "Světelná na elektrickou"
+              ],
+              "answer": 3,
+              "explanation": "Fotovoltaický článek přeměňuje energii dopadajícího světla na elektrickou energii."
+            },
+            {
+              "prompt": "Míč se kutálí po vodorovné podlaze a postupně se zastaví. Co se stalo s jeho kinetickou energií?",
+              "options": [
+                "Zmizela.",
+                "Přeměnila se hlavně na vnitřní energii vlivem odporu a tření.",
+                "Změnila se na hmotnost.",
+                "Přeměnila se celá na gravitační potenciální energii."
+              ],
+              "answer": 1,
+              "explanation": "Odporové síly a tření převádějí uspořádanou mechanickou energii na vnitřní energii."
+            },
+            {
+              "prompt": "Které tvrzení o energetických přeměnách je správné?",
+              "options": [
+                "Při každé přeměně se část energie zničí.",
+                "Energie se může měnit jen mezi dvěma formami.",
+                "Celková energie izolované soustavy se zachovává.",
+                "Teplo není formou přenosu energie."
+              ],
+              "answer": 2,
+              "explanation": "Zákon zachování energie platí i při přeměnách mezi různými formami."
+            },
+            {
+              "prompt": "V přečerpávací elektrárně se při čerpání vody do horní nádrže zvyšuje především její:",
+              "options": [
+                "kinetická energie",
+                "gravitační potenciální energie",
+                "chemická energie",
+                "jaderná energie"
+              ],
+              "answer": 1,
+              "explanation": "Voda získává díky větší výšce gravitační potenciální energii."
             }
           ]
         }
@@ -21950,8 +24876,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Ukázková úloha: Jakou hybnost má míč o hmotnosti 0,5 kg při rychlosti 8 m/s?\nŘešení: p = mv = 0,5·8 = 4 kg·m/s.\nSprávný výsledek: 4 kg·m/s.",
+          "theory": "Hybnost tělesa je vektorová fyzikální veličina definovaná vztahem p = mv, kde m je hmotnost a v rychlost tělesa. Její směr je shodný se směrem rychlosti a jednotkou je kg·m/s (ekvivalentně N·s). Hybnost závisí na hmotnosti i rychlosti: při stejné rychlosti má hmotnější těleso větší hybnost. Změna hybnosti souvisí s působením výsledné síly; pro konstantní hmotnost platí Δp = mΔv. V soustavě těles se celková hybnost určuje vektorovým součtem hybností jednotlivých těles.",
+          "examples": "Ukázková úloha: Automobil o hmotnosti 1 200 kg jede rychlostí 15 m/s. Urči velikost jeho hybnosti.\nŘešení: p = mv = 1 200·15 = 18 000 kg·m/s.\nSprávný výsledek: 18 000 kg·m/s.",
           "questions": [
             {
               "prompt": "Jakou hybnost má míč o hmotnosti 0,5 kg při rychlosti 8 m/s?",
@@ -21961,7 +24887,7 @@
                 "8,5 kg·m/s",
                 "16 kg·m/s"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "p = mv = 0,5·8 = 4 kg·m/s."
             },
             {
@@ -21983,8 +24909,85 @@
                 "Nemá jednotku.",
                 "Vektorová, má směr rychlosti."
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Hybnost p = mv a její směr je shodný se směrem rychlosti tělesa."
+            },
+            {
+              "prompt": "Jakou hybnost má těleso o hmotnosti 2 kg pohybující se rychlostí 6 m/s?",
+              "options": [
+                "3 kg·m/s",
+                "8 kg·m/s",
+                "12 kg·m/s",
+                "24 kg·m/s"
+              ],
+              "answer": 2,
+              "explanation": "p = mv = 2·6 = 12 kg·m/s."
+            },
+            {
+              "prompt": "Dvě tělesa mají stejnou rychlost. První má hmotnost 2 kg a druhé 5 kg. Které má větší velikost hybnosti?",
+              "options": [
+                "První, protože je lehčí.",
+                "Druhé, jehož hybnost je 2,5krát větší.",
+                "Obě mají stejnou hybnost.",
+                "Nelze rozhodnout ani při známé rychlosti."
+              ],
+              "answer": 1,
+              "explanation": "Při stejné rychlosti je hybnost přímo úměrná hmotnosti; 5/2 = 2,5."
+            },
+            {
+              "prompt": "Jaký je směr hybnosti tělesa?",
+              "options": [
+                "Vždy svisle dolů.",
+                "Vždy proti pohybu.",
+                "Vždy vodorovně.",
+                "Stejný jako směr jeho rychlosti."
+              ],
+              "answer": 3,
+              "explanation": "Hybnost p = mv má při kladné hmotnosti stejný směr jako vektor rychlosti."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 0,4 kg zrychlí z klidu na 5 m/s. Jak velká je změna jeho hybnosti?",
+              "options": [
+                "0,08 kg·m/s",
+                "2 kg·m/s",
+                "5,4 kg·m/s",
+                "12,5 kg·m/s"
+              ],
+              "answer": 1,
+              "explanation": "Δp = mΔv = 0,4·5 = 2 kg·m/s."
+            },
+            {
+              "prompt": "Která z uvedených veličin je vektorová?",
+              "options": [
+                "Hybnost",
+                "Hmotnost",
+                "Čas",
+                "Energie"
+              ],
+              "answer": 0,
+              "explanation": "Hybnost má velikost i směr, proto je vektorovou veličinou."
+            },
+            {
+              "prompt": "Jak se změní velikost hybnosti, pokud se rychlost tělesa při stejné hmotnosti ztrojnásobí?",
+              "options": [
+                "Zmenší se na třetinu.",
+                "Zvětší se devětkrát.",
+                "Zvětší se třikrát.",
+                "Nezmění se."
+              ],
+              "answer": 2,
+              "explanation": "Ze vztahu p = mv plyne, že při konstantní hmotnosti je hybnost přímo úměrná rychlosti."
+            },
+            {
+              "prompt": "Těleso o hmotnosti 3 kg se pohybuje rychlostí 4 m/s na západ. Jaký je vektor hybnosti?",
+              "options": [
+                "12 kg·m/s na východ",
+                "7 kg·m/s na západ",
+                "12 kg·m/s na západ",
+                "1,33 kg·m/s na západ"
+              ],
+              "answer": 2,
+              "explanation": "Velikost p = mv = 3·4 = 12 kg·m/s a směr je shodný s rychlostí, tedy na západ."
             }
           ]
         },
@@ -21994,8 +24997,8 @@
           "note": "",
           "lastStudied": null,
           "history": [],
-          "theory": "Hybnost tělesa je p=mv a je to vektor. Impuls síly I=FΔt se rovná změně hybnosti. V izolované soustavě, na kterou nepůsobí výsledná vnější síla, je celková hybnost zachována. Při pružné srážce se zachovává hybnost i kinetická energie; při dokonale nepružné srážce tělesa po nárazu pokračují společně a část kinetické energie se přemění na jiné formy.",
-          "examples": "Ukázková úloha: Síla 10 N působí po dobu 0,4 s. Jaký impuls síly udělí?\nŘešení: I = FΔt = 10·0,4 = 4 N·s.\nSprávný výsledek: 4 N·s.",
+          "theory": "Impuls síly vyjadřuje účinek síly působící po určitou dobu. Při konstantní síle platí I = FΔt; obecně je impuls časovým součtem působení síly. Impuls je vektorová veličina se směrem výsledné síly a jeho jednotkou je N·s. Podle věty o změně hybnosti se impuls výsledné síly rovná změně hybnosti tělesa: I = Δp. Při stejné změně hybnosti lze prodloužením doby působení zmenšit průměrnou sílu, což se využívá například při tlumení nárazů.",
+          "examples": "Ukázková úloha: Výsledná síla 25 N působí na těleso po dobu 0,8 s. Urči impuls síly.\nŘešení: I = FΔt = 25·0,8 = 20 N·s.\nSprávný výsledek: 20 N·s.",
           "questions": [
             {
               "prompt": "Síla 10 N působí po dobu 0,4 s. Jaký impuls síly udělí?",
@@ -22016,7 +25019,7 @@
                 "14 N·s",
                 "33 N·s"
               ],
-              "answer": 3,
+              "answer": 1,
               "explanation": "Impuls se rovná změně hybnosti: Δp = 11 − 3 = 8 kg·m/s = 8 N·s."
             },
             {
@@ -22029,6 +25032,83 @@
               ],
               "answer": 0,
               "explanation": "F̄ = Δp/Δt; delší doba znamená menší průměrnou sílu."
+            },
+            {
+              "prompt": "Síla 30 N působí po dobu 0,2 s. Jaký impuls síly udělí?",
+              "options": [
+                "6 N·s",
+                "15 N·s",
+                "30,2 N·s",
+                "150 N·s"
+              ],
+              "answer": 0,
+              "explanation": "I = FΔt = 30·0,2 = 6 N·s."
+            },
+            {
+              "prompt": "Impuls síly na těleso je 12 N·s. O kolik se změní jeho hybnost?",
+              "options": [
+                "O 0,12 kg·m/s",
+                "O 12 kg·m/s",
+                "O 24 kg·m/s",
+                "Nelze určit ani velikost změny."
+              ],
+              "answer": 1,
+              "explanation": "Podle věty o změně hybnosti je velikost impulsu rovna velikosti změny hybnosti: 12 N·s = 12 kg·m/s."
+            },
+            {
+              "prompt": "Průměrná síla 40 N působí po dobu 0,5 s. Jaká je velikost impulsu?",
+              "options": [
+                "20 N·s",
+                "80 N·s",
+                "40,5 N·s",
+                "0,0125 N·s"
+              ],
+              "answer": 0,
+              "explanation": "I = FΔt = 40·0,5 = 20 N·s."
+            },
+            {
+              "prompt": "Proč se při zachycení míče často pohyb rukou prodlužuje dozadu?",
+              "options": [
+                "Aby se zvětšila změna hybnosti.",
+                "Aby se zkrátil čas působení síly.",
+                "Aby se při stejné změně hybnosti zmenšila průměrná síla.",
+                "Aby se zvýšila hmotnost míče."
+              ],
+              "answer": 2,
+              "explanation": "Při stejné změně hybnosti delší doba nárazu znamená menší průměrnou sílu."
+            },
+            {
+              "prompt": "Jaká je jednotka impulsu síly?",
+              "options": [
+                "W",
+                "J/s",
+                "kg/m",
+                "N·s"
+              ],
+              "answer": 3,
+              "explanation": "Z I = FΔt vychází jednotka N·s; ta je ekvivalentní kg·m/s."
+            },
+            {
+              "prompt": "Síla působí ve směru pohybu a udělí tělesu kladný impuls. Co to znamená pro hybnost v tomto směru?",
+              "options": [
+                "Hybnost se zmenší.",
+                "Hybnost se zvětší.",
+                "Hybnost se nemůže změnit.",
+                "Změní se pouze hmotnost."
+              ],
+              "answer": 1,
+              "explanation": "Impuls je změna hybnosti; kladný impuls ve směru pohybu velikost hybnosti v tomto směru zvětší."
+            },
+            {
+              "prompt": "Výsledná síla působí na těleso po dobu 3 s a udělí mu impuls 18 N·s. Jak velká byla konstantní síla?",
+              "options": [
+                "6 N",
+                "15 N",
+                "21 N",
+                "54 N"
+              ],
+              "answer": 0,
+              "explanation": "F = I/Δt = 18/3 = 6 N."
             }
           ]
         },
