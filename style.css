@@ -77,3 +77,12 @@ body.dark .subject-card.czech{box-shadow:0 10px 24px rgba(0,0,0,.24)}
 
 /* Cermat: kapitoly bez podtémat a původní otevřené testové úlohy */
 .cermat-chapter-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 14px 14px}.cermat-chapter .chapter-head{cursor:default}.cermat-context{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:12px;font-size:13px;line-height:1.55}.cermat-page-image{display:block;width:100%;height:auto;border-radius:12px;margin-top:12px;border:1px solid var(--line)}.cermat-question{display:grid;gap:10px}.cermat-answer{min-height:64px}.cermat-solution{border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:var(--bg);font-size:13px}.cermat-solution summary{font-weight:800;cursor:pointer;color:var(--blue)}.cermat-solution p{margin:9px 0 0;line-height:1.55}.cermat-score{display:grid;gap:10px;margin-top:18px}.cermat-score input{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:inherit}.cermat-quiz .mastery-panel,.cermat-quiz .evidence-panel,.cermat-quiz .timer-panel,.cermat-quiz #topicTabs,.cermat-quiz #studyDone,.cermat-quiz #topicBack2{display:none!important}.cermat-quiz #topicTitle{font-size:22px}
+
+/* Cermat: kapitola má stejné studijní ovládání jako téma EJU. */
+.cermat-open-topic{width:100%;text-align:left;cursor:pointer;background:transparent;color:inherit;border:0}
+.cermat-open-topic:hover{background:var(--bg)}
+.cermat-chapter .chapter-head{padding:14px;display:flex;align-items:center;gap:10px}
+.cermat-chapter .chapter-title{flex:1}
+.cermat-chapter .chapter-progress{font-weight:800;color:var(--blue)}
+
+.cermat-rich-text{line-height:1.75;white-space:normal}.cermat-rich-text strong{font-weight:750}

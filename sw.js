@@ -1,4 +1,4 @@
-const CACHE="moje-studium-v20-cermat-48-chapters";
+const CACHE="moje-studium-v33-velka-aktualizace-v21-v32";
 const SETTINGS_CACHE="moje-studium-settings";
 const FILES=["./","./index.html","./style.css","./app.js","./curriculum.json","./manifest.webmanifest","./icon.svg"];
 const MODE_URL=new URL("__network_mode__",self.registration.scope).href;
