@@ -1,5 +1,5 @@
-// Verze aplikace: v17 – nově zabalená aktualizace studijních prostor.
-const APP_VERSION="17";
+// Verze aplikace: v19 – nový vzhled češtiny a tříměsíční plán Cermat.
+const APP_VERSION="19";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
 const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
@@ -225,7 +225,7 @@ function renderPlan(){
  const subjectKeys=SUBJECTS;
  const subjectClass={Matematika:"math",Fyzika:"physics",Chemie:"chem",Čeština:"czech"};
  const subjectColors={Matematika:"#2863d8",Fyzika:"#159bb0",Chemie:"#7950c8",Čeština:"#b56b38"};
- const plans=activeSpace==="Cermat"?Array.from({length:8},(_,i)=>[`${Math.floor(i/2)+1}. ročník · ${i%2===0?"1.":"2."} pololetí`,"Učivo bude doplněno","Učivo bude doplněno"]):semesterPlan;
+ const plans=activeSpace==="Cermat"?Array.from({length:3},(_,i)=>[`Měsíc ${i+1}`,"Učivo bude doplněno","Učivo bude doplněno"]):semesterPlan;
  $("#semesterList").innerHTML=plans.map((semester,i)=>{
   const rows=subjectKeys.map((subject,j)=>{
    const progress=planProgress(subject,semester[j+1]);
@@ -435,7 +435,22 @@ if($('#exportData'))$('#exportData').onclick=()=>exportCompleteBackup();
 
 // Samostatné studijní prostory EJU, MEXT a Cermat. Každý má vlastní lokální data.
 function refreshStudySpaceUI(){const label=$('#activeSpaceLabel');if(label)label.textContent=activeSpace;document.querySelectorAll('[data-study-space]').forEach(b=>b.classList.toggle('active',b.dataset.studySpace===activeSpace));const goal=$('#homeView .goal h2'),desc=$('#homeView .goal .muted');if(goal&&activeSpace==='Cermat'){goal.textContent='Připravit se na přijímací zkoušky na střední školu';if(desc)desc.textContent='Procvičuj češtinu a matematiku vlastním tempem.';}else if(goal){goal.textContent=activeSpace==='MEXT'?'Připravit se na MEXT a studium v Japonsku':'Připravit se na EJU a technické studium';if(desc)desc.textContent='Postupuj vlastním tempem a průběžně si ověřuj znalosti.';}}
-function switchStudySpace(next){if(!STUDY_SPACES[next]||next===activeSpace)return;try{if(activeTimer)setWorkspaceItem('mojeStudiumTimer',JSON.stringify(activeTimer));}catch(e){}localStorage.setItem('mojeStudiumActiveSpace',next);location.reload();}
-document.querySelectorAll('[data-study-space]').forEach(b=>b.addEventListener('click',()=>switchStudySpace(b.dataset.studySpace)));
+function switchStudySpace(next){
+ if(!STUDY_SPACES[next])return;
+ if(next===activeSpace){toast(`Právě používáš prostor ${next}.`);return;}
+ try{if(activeTimer)setWorkspaceItem('mojeStudiumTimer',JSON.stringify(activeTimer));}catch(e){}
+ try{localStorage.setItem('mojeStudiumActiveSpace',next);}
+ catch(e){toast('Prohlížeč nedovolil uložit změnu prostoru.');return;}
+ location.reload();
+}
+// Přímé volání pro tlačítka a záložní zachycení kliknutí na úrovni dokumentu.
+window.switchStudySpaceFromButton=function(next){switchStudySpace(next);};
+document.addEventListener('click',function(event){
+ const button=event.target&&event.target.closest?event.target.closest('[data-study-space]'):null;
+ if(!button)return;
+ event.preventDefault();
+ event.stopPropagation();
+ switchStudySpace(button.dataset.studySpace);
+},true);
 // Spusť aplikaci až po definici všech rozšíření, aby žádný inicializační hook nepřišel pozdě.
 init().then(()=>{refreshStudySpaceUI();renderLearningCenter();renderBookmarks();renderFormulas();}).catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});

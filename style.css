@@ -42,6 +42,35 @@
 @media(max-width:620px){.learning-grid,.exam-grid{grid-template-columns:1fr}.learning-grid>div,.exam-grid>div{padding:12px}}
 
 /* Studijní prostory */
-.subject-card.czech{border-color:rgba(181,107,56,.28)}
-.subject-card.czech .subject-icon{background:rgba(181,107,56,.12);color:#b56b38}
+.subject-card.czech{
+ background:linear-gradient(145deg,#a8203b 0%,#d94c5b 52%,#355da8 100%);
+ border:1px solid rgba(255,255,255,.32);
+ color:#fff;
+ position:relative;
+ overflow:hidden;
+ box-shadow:0 10px 24px rgba(153,42,66,.20);
+}
+.subject-card.czech:after{
+ content:"Č";
+ position:absolute;
+ right:9px;
+ bottom:-25px;
+ font-family:Georgia,serif;
+ font-size:112px;
+ line-height:1;
+ font-weight:700;
+ color:rgba(255,255,255,.13);
+ pointer-events:none;
+}
+.subject-card.czech .subject-icon{
+ width:43px;height:43px;border-radius:14px;
+ display:grid;place-items:center;
+ background:rgba(255,255,255,.18);
+ color:#fff;font-size:24px;
+ border:1px solid rgba(255,255,255,.28);
+}
+.subject-card.czech b,.subject-card.czech small,.subject-card.czech .mini-track{position:relative;z-index:1}
+.subject-card.czech .mini-track{background:rgba(255,255,255,.28)}
+.subject-card.czech .mini-track span{background:#fff}
 .study-space-options .theme-choice.active{outline:2px solid var(--accent);outline-offset:1px}
+body.dark .subject-card.czech{box-shadow:0 10px 24px rgba(0,0,0,.24)}

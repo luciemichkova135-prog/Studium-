@@ -95,3 +95,9 @@ VERZE 16 – OPRAVA INICIALIZACE
 - Opravuje pořadí spouštění aplikace: inicializace proběhne až po načtení všech rozšíření a ovládacích prvků.
 - Po načtení se obnoví také obsah studijního centra, záložky, vzorce a označení aktivního studijního prostoru.
 - Aktualizována verze offline cache, aby se nová verze po online načtení nepoužívala společně se starou cache.
+
+
+Verze 18 (27. 12. 2026): Opravena obsluha tlačítek pro přepínání studijních prostorů. Tlačítka mají přímé volání a záložní zachycení kliknutí; změněno číslo cache service workeru.
+
+
+Verze 19 (27. 12. 2026): Upraven vzhled předmětu Čeština v prostoru Cermat do výraznějšího červeno-modrého stylu s vlastním znakem. Plán v prostoru Cermat je nově rozdělen do tří měsíců místo osmi pololetí/ročníků. Ostatní studijní prostory zachovávají původní plán.
