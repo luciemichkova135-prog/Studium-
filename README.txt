@@ -101,3 +101,6 @@ Verze 18 (27. 12. 2026): Opravena obsluha tlačítek pro přepínání studijní
 
 
 Verze 19 (27. 12. 2026): Upraven vzhled předmětu Čeština v prostoru Cermat do výraznějšího červeno-modrého stylu s vlastním znakem. Plán v prostoru Cermat je nově rozdělen do tří měsíců místo osmi pololetí/ročníků. Ostatní studijní prostory zachovávají původní plán.
+
+
+Verze 20: Cermat nyní obsahuje 22 kapitol češtiny a 26 kapitol matematiky bez podtémat. Každá kapitola má 10 původních úloh z dodaného PDF zadání a klíč odpovědí s vysvětlením z PDF řešení. Odpovědi se vyplňují vlastními slovy, řešení se zobrazí po rozkliknutí a výsledek 0–10 se ukládá do samostatného prostoru Cermat.
