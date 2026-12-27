@@ -69,3 +69,6 @@ VELKÁ AKTUALIZACE – KOMPLETNÍ BANKA OTÁZEK
 - Banka pokrývá všech 363 podtémat matematiky, fyziky a chemie; každé má 10 otázek.
 - Otázky jsou dostupné v testech příslušných podtémat a v souhrnných testech kapitol.
 - Aktualizována verze offline cache service workeru, aby se po nasazení stáhly nové soubory.
+
+
+OPRAVA v13: Opraveno slučování uloženého pokroku s novým kurikulem. Starší lokálně uložená data již nepřepisují otázky, teorii ani příklady z aktualizace. Zachovává se mastery, poznámka, datum posledního studia a historie.
