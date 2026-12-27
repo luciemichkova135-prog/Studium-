@@ -87,8 +87,8 @@ function hashText(str){let h=2166136261;for(let i=0;i<str.length;i++)h=Math.imul
 function buildChapterQuiz(subject,chapterId){
  const chapter=curriculum[subject].find(c=>c.id===chapterId);if(!chapter)return [];
  const topics=chapter.topics||[];
- const authored=topics.flatMap(t=>(t.questions||[]).map(q=>({...q,topic:t.title})));
- if(authored.length){return stableShuffle(authored,hashText(subject+chapterId)).slice(0,Math.min(24,authored.length));}
+ const authored=Array.isArray(chapter.chapterTests)&&chapter.chapterTests.length?chapter.chapterTests:topics.flatMap(t=>(t.questions||[]).map(q=>({...q,topic:t.title})));
+ if(authored.length){return stableShuffle(authored,hashText(subject+chapterId)).slice(0,Math.min(30,authored.length));}
  const count=Math.max(20,Math.min(30,Math.max(1,topics.length)*3));
  const questions=[];for(let i=0;i<count;i++){const topic=topics[i%topics.length];questions.push(buildQuestion(topic,Math.floor(i/topics.length),topics,hashText(subject+chapterId)+i*31));}
  return questions;
