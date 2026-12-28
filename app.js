@@ -1,5 +1,5 @@
-// Verze aplikace: v34 – potvrzení uložení výsledku Cermat a oprava spuštění testu po známce 1.
-const APP_VERSION="34";
+// Verze aplikace: v36 – Cermat studijní plán na 3 měsíce.
+const APP_VERSION="36";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
 const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
@@ -232,6 +232,16 @@ function planChapterWeights(text,subject){
  return weights;
 }
 function planProgress(subject,text){
+ if(activeSpace==="Cermat"){
+  const prefix=subject==="Čeština"?"C":subject==="Matematika"?"M":null;
+  if(!prefix)return {percent:0,parts:[],total:0};
+  const match=text.match(new RegExp("^"+prefix+"(\\d+)(?:\\s*[–-]\\s*"+prefix+"?(\\d+))?$"));
+  if(!match)return {percent:0,parts:[],total:0};
+  const first=Number(match[1]),last=Number(match[2]||match[1]);
+  const chapters=(curriculum[subject]||[]).filter(ch=>{const n=Number(String(ch.id).replace(prefix,""));return n>=first&&n<=last;});
+  const done=chapters.filter(ch=>Number(ch.mastery??ch.lastTest?.suggestedGrade)===1).length;
+  return {percent:chapters.length?Math.round(done/chapters.length*100):0,parts:chapters,total:chapters.length};
+ }
  const weights=planChapterWeights(text,subject);let total=0,done=0,parts=[];
  for(const [id,weight] of Object.entries(weights)){
   const chapter=curriculum[subject].find(c=>c.id===id);if(!chapter)continue;
@@ -245,12 +255,18 @@ function renderPlan(){
  const subjectKeys=SUBJECTS;
  const subjectClass={Matematika:"math",Fyzika:"physics",Chemie:"chem",Čeština:"czech"};
  const subjectColors={Matematika:"#2863d8",Fyzika:"#159bb0",Chemie:"#7950c8",Čeština:"#b56b38"};
- const plans=activeSpace==="Cermat"?Array.from({length:3},(_,i)=>[`Měsíc ${i+1}`,"Učivo bude doplněno","Učivo bude doplněno"]):semesterPlan;
+ const plans=activeSpace==="Cermat"?[
+  ["1. měsíc","C01–C07","M01–M09"],
+  ["2. měsíc","C08–C15","M10–M18"],
+  ["3. měsíc · dokončení a opakování","C16–C22","M19–M26"]
+ ]:semesterPlan;
+ const heading=$("#planView .page-heading .muted");
+ if(heading)heading.textContent=activeSpace==="Cermat"?"Celý plán Cermat je rozvržený do tří měsíců. V posledním měsíci dokončíš zbývající kapitoly a zopakuješ probrané učivo.":"Orientační rozvržení učiva do osmi pololetí. Pořadí si můžeš upravit vlastním tempem.";
  $("#semesterList").innerHTML=plans.map((semester,i)=>{
   const rows=subjectKeys.map((subject,j)=>{
    const progress=planProgress(subject,semester[j+1]);
    const label=semester[j+1];
-   return `<div class="plan-subject ${subjectClass[subject]}"><div class="plan-subject-head"><b>${subject}</b><span>${progress.percent}%</span></div><div class="plan-track" role="progressbar" aria-label="Pokrok ${subject}, ${semester[0]}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress.percent}"><span style="width:${progress.percent}%;background:${subjectColors[subject]}"></span></div><div class="plan-subject-detail">${escapeHtml(label)}</div></div>`;
+   return `<div class="plan-subject ${subjectClass[subject]}"><div class="plan-subject-head"><b>${subject}</b><span>${progress.percent}%</span></div><div class="plan-track" role="progressbar" aria-label="Pokrok ${subject}, ${semester[0]}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress.percent}"><span style="width:${progress.percent}%;background:${subjectColors[subject]}"></span></div><div class="plan-subject-detail">${escapeHtml(label)} · ${progress.total} kapitol</div></div>`;
   }).join("");
   return `<details class="semester" ${i===0?"open":""}><summary>${semester[0]}</summary><div class="semester-content plan-content">${rows}</div></details>`;
  }).join("");

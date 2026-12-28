@@ -1,5 +1,5 @@
 MOJE STUDIUM – VELKÁ SOUHRNNÁ AKTUALIZACE
-VERZE 33 – sjednocení úprav V21 až V32
+VERZE 36 – Cermat plán na 3 měsíce; zachovány opravy testů z V34
 
 Tato verze navazuje na V32 a obsahuje průběžné změny aplikace od V21. Nejde o samostatný doplněk: ZIP obsahuje kompletní sadu osmi souborů pro přepsání současné instalace.
 
@@ -44,3 +44,15 @@ V34 – oprava Cermat testů
 - Pokud se zápis nepodaří nebo jej nelze ověřit, zobrazí chybové hlášení.
 - Při nastavení známky 1 u kapitoly Cermat se nabídne spuštění testu této kapitoly.
 - Skóre testu se nadále vyhodnocuje ručně: uživatelka porovná odpovědi se vzorovým řešením a zadá počet správných úloh (0–10).
+
+
+V35 – plán Cermat
+- Plán Cermat je rozdělen do čtyř tříměsíčních bloků (celkem 12 měsíců).
+- Čeština C01–C22 a matematika M01–M26 jsou rozloženy do bloků; průběžný pokrok se počítá podle známek kapitol.
+
+
+PLÁN CERMAT – CELKEM 3 MĚSÍCE
+1. měsíc: Čeština C01–C07 a Matematika M01–M09.
+2. měsíc: Čeština C08–C15 a Matematika M10–M18.
+3. měsíc: Čeština C16–C22 a Matematika M19–M26; dokončení učiva a opakování.
+Nejde o tříměsíční bloky rozložené do jednoho roku. Celý plán trvá tři měsíce.
