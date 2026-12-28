@@ -1,5 +1,5 @@
-// Verze aplikace: v29 – Cermat M11–M15 s novými přehledy a výklady.
-const APP_VERSION="33";
+// Verze aplikace: v34 – potvrzení uložení výsledku Cermat a oprava spuštění testu po známce 1.
+const APP_VERSION="34";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
 const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
@@ -116,7 +116,26 @@ function renderQuiz(){
  if(isChapter&&activeSpace==="Cermat"){
   const chapter=curriculum[activeQuizChapter.subject].find(c=>c.id===activeQuizChapter.id);
   host.innerHTML=`<div class="quiz-head"><p class="eyebrow">CERMAT · TEST KAPITOLY</p><h2>${escapeHtml(heading)}</h2><p class="muted small">10 původních úloh z dodaného zadání. Napiš odpovědi a po dokončení si u každé otevři řešení s vysvětlením.</p>${chapter.context?`<div class="cermat-context">${escapeHtml(chapter.context)}</div>`:""}${chapter.pageImage?`<img class="cermat-page-image" src="${chapter.pageImage}" alt="Schéma a zadání ke kapitole ${escapeHtml(chapter.id)}">`:""}</div><div id="quizQuestions">${activeQuiz.map((q,i)=>`<article class="quiz-question cermat-question"><b>${i+1}. ${escapeHtml(q.prompt)}</b><textarea class="note-area cermat-answer" rows="2" placeholder="Tvoje odpověď…" aria-label="Odpověď k úloze ${i+1}"></textarea><details class="cermat-solution"><summary>Zobrazit správné řešení</summary><p><b>${escapeHtml(q.answerText||"")}</b></p>${q.explanation&&q.explanation!==q.answerText?`<p class="muted small">${escapeHtml(q.explanation)}</p>`:""}</details></article>`).join("")}</div><div class="panel cermat-score"><label for="cermatScore"><b>Kolik úloh jsi vyřešila správně?</b></label><p class="muted small">Porovnej odpovědi s klíčem a zapiš vlastní skóre od 0 do 10.</p><input id="cermatScore" type="number" min="0" max="10" step="1" value="${chapter.lastTest?.score??""}" placeholder="0–10"><button class="primary" id="saveCermatScore">Uložit výsledek</button><div id="quizResult"></div></div>`;
-  $("#saveCermatScore").onclick=()=>{const rawScore=$("#cermatScore").value.trim();const score=Number(rawScore);if(rawScore===""||!Number.isInteger(score)||score<0||score>10){toast("Zadej celé skóre od 0 do 10.");return;}const grade=score>=9?1:score>=8?2:score>=7?3:score>=5?4:5;chapter.lastTest={date:new Date().toISOString(),score,total:10,suggestedGrade:grade,answers:[...document.querySelectorAll(".cermat-answer")].map(x=>x.value)};chapter.nextReview=new Date(Date.now()+({1:30,2:14,3:7,4:3,5:1}[grade])*86400000).toISOString();save();$("#quizResult").innerHTML=`<div class="quiz-result"><h3>Uloženo: ${score}/10</h3><p>Orientační známka: <b>${grade}</b>. Výsledek najdeš také v přehledu kapitoly.</p><button class="secondary" id="retryCermat">Zopakovat test</button></div>`;$("#retryCermat").onclick=()=>startChapterQuiz(activeQuizChapter.subject,activeQuizChapter.id);};return;
+  $("#saveCermatScore").onclick=()=>{
+   const rawScore=$("#cermatScore").value.trim(),score=Number(rawScore);
+   if(rawScore===""||!Number.isInteger(score)||score<0||score>10){toast("Zadej celé skóre od 0 do 10.");return;}
+   const grade=score>=9?1:score>=8?2:score>=7?3:score>=5?4:5;
+   const savedAt=new Date().toISOString();
+   chapter.lastTest={date:savedAt,score,total:10,suggestedGrade:grade,answers:[...document.querySelectorAll(".cermat-answer")].map(x=>x.value)};
+   chapter.nextReview=new Date(Date.now()+({1:30,2:14,3:7,4:3,5:1}[grade])*86400000).toISOString();
+   try{
+    save();
+    const stored=JSON.parse(getWorkspaceItem("mojeStudiumData")||"null");
+    const storedChapter=stored?.curriculum?.[activeQuizChapter.subject]?.find(c=>c.id===activeQuizChapter.id);
+    if(!storedChapter?.lastTest||storedChapter.lastTest.date!==savedAt||storedChapter.lastTest.score!==score)throw new Error("Výsledek se nepodařilo ověřit v úložišti.");
+    $("#quizResult").innerHTML=`<div class="quiz-result" role="status" aria-live="polite"><h3>✓ Výsledek testu byl úspěšně uložen.</h3><p>Uložené skóre: <b>${score}/10</b> · Orientační známka: <b>${grade}</b>.</p><p class="muted small">Výsledek najdeš také v přehledu kapitoly. Uložení bylo ověřeno v tomto zařízení.</p><button class="secondary" id="retryCermat">Zopakovat test</button></div>`;
+    toast("Výsledek testu byl úspěšně uložen.");
+    $("#retryCermat").onclick=()=>startChapterQuiz(activeQuizChapter.subject,activeQuizChapter.id);
+   }catch(error){
+    $("#quizResult").innerHTML=`<div class="quiz-result" role="alert"><h3>Výsledek se nepodařilo uložit.</h3><p>Zkontroluj volné místo v úložišti prohlížeče a zkus to znovu.</p></div>`;
+    toast("Uložení výsledku se nezdařilo.");
+   }
+  };return;
  }
  host.innerHTML=`<div class="quiz-head"><p class="eyebrow">${isChapter?"ZÁVĚREČNÉ OPAKOVÁNÍ KAPITOLY":"OVĚŘENÍ ZNALOSTÍ"}</p><h2>${escapeHtml(heading)}</h2><p class="muted small">${escapeHtml(intro)}</p></div><div id="quizQuestions">${activeQuiz.map((q,i)=>`<article class="quiz-question"><b>${i+1}. ${escapeHtml(q.prompt)}</b><div class="quiz-options">${q.options.map((o,j)=>`<label class="quiz-option"><input type="radio" name="quiz${i}" value="${j}" ${quizAnswers[i]===j?"checked":""}><span>${escapeHtml(o)}</span></label>`).join("")}</div></article>`).join("")}</div><button class="primary" id="submitQuiz">Vyhodnotit test</button><div id="quizResult"></div>`;
  activeQuiz.forEach((q,i)=>$$(`input[name="quiz${i}"]`).forEach(el=>el.onchange=()=>quizAnswers[i]=Number(el.value)));
@@ -241,7 +260,7 @@ $$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="stats
 $$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
 $("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
 $$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab]").forEach(x=>x.classList.toggle("selected",x===b));renderTab();});
-$("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(activeSpace!=="Cermat"&&currentTopic.mastery===1&&previous!==1){const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");if(go)startTopicQuiz();}};
+$("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(currentTopic.mastery===1&&previous!==1){if(activeSpace==="Cermat"){const go=confirm("Nastavila jsi této kapitole známku 1 (výborně). Chceš nyní spustit test této kapitoly?");if(go)startChapterQuiz(currentSubject,currentChapter);return;}const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");if(go)startTopicQuiz();}};
 $("#studyDone").onclick=()=>{recordStudy();renderHome();};
 $("#brandHome").onclick=()=>{renderHome();showView("homeView");};
 $$("[data-theme]").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));

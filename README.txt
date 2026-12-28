@@ -37,3 +37,10 @@ TECHNICKÉ POZNÁMKY
 - PWA potřebuje HTTPS (např. GitHub Pages) a první načtení online, aby se vytvořila offline cache.
 - Studijní data jsou ukládána lokálně v prohlížeči daného zařízení; automatická synchronizace mezi zařízeními není zaručena. Pravidelně exportuj zálohu.
 - Obsah je studijní pomůcka. Aktuální požadavky přijímacích zkoušek, EJU a jednotlivých škol si ověřuj v jejich oficiálních materiálech.
+
+
+V34 – oprava Cermat testů
+- Po uložení skóre aplikace ověří, že se výsledek zapsal do úložiště tohoto zařízení, a zobrazí potvrzení.
+- Pokud se zápis nepodaří nebo jej nelze ověřit, zobrazí chybové hlášení.
+- Při nastavení známky 1 u kapitoly Cermat se nabídne spuštění testu této kapitoly.
+- Skóre testu se nadále vyhodnocuje ručně: uživatelka porovná odpovědi se vzorovým řešením a zadá počet správných úloh (0–10).
