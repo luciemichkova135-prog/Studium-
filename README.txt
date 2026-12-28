@@ -56,3 +56,9 @@ PLÁN CERMAT – CELKEM 3 MĚSÍCE
 2. měsíc: Čeština C08–C15 a Matematika M10–M18.
 3. měsíc: Čeština C16–C22 a Matematika M19–M26; dokončení učiva a opakování.
 Nejde o tříměsíční bloky rozložené do jednoho roku. Celý plán trvá tři měsíce.
+
+
+V37 – OPRAVA AKTUALIZACE
+- Sjednocena verze aplikace na 37 v app.js a index.html.
+- Při spuštění aplikace se navíc výslovně kontroluje dostupnost nové verze service workeru.
+- Cermat plán zůstává rozvržen do celkem tří měsíců.

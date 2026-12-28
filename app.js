@@ -1,5 +1,5 @@
 // Verze aplikace: v36 – Cermat studijní plán na 3 měsíce.
-const APP_VERSION="36";
+const APP_VERSION="37";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
 const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
@@ -31,7 +31,7 @@ function save(){setWorkspaceItem("mojeStudiumData",JSON.stringify({curriculum,st
 async function init(){const r=await fetch("curriculum.json");const base=await r.json();const fresh=activeSpace==="Cermat"?base.Cermat:{Matematika:base.Matematika,Fyzika:base.Fyzika,Chemie:base.Chemie};load();if(!curriculum)curriculum=clone(fresh);else curriculum=mergeCurriculum(clone(fresh),curriculum);
  // Nová klasifikace používá české známky 1–5; výchozí stav je 5 (zatím neověřeno).
  for(const subject of SUBJECTS)for(const chapter of curriculum[subject])for(const topic of chapter.topics){if(!Number.isInteger(topic.mastery)||topic.mastery<1||topic.mastery>5)topic.mastery=5;}
- save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");refreshNetworkStatus();persistNetworkMode(currentNetworkMode());if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});}
+ save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");refreshNetworkStatus();persistNetworkMode(currentNetworkMode());if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").then(reg=>reg.update()).catch(()=>{});}
 function mergeCurriculum(fresh,saved){for(const s of SUBJECTS){const old=saved[s]||[];fresh[s].forEach(ch=>{const oc=old.find(x=>x.id===ch.id);if(oc){if(activeSpace==="Cermat"){for(const key of ["lastTest","nextReview","mastery","note","lastStudied","history","solutionDraft"]){if(Object.prototype.hasOwnProperty.call(oc,key))ch[key]=oc[key];}}ch.topics.forEach(t=>{const ot=oc.topics?.find(x=>x.title===t.title);if(ot){for(const key of ["mastery","note","lastStudied","history"]){if(Object.prototype.hasOwnProperty.call(ot,key))t[key]=ot[key];}}});}});}return fresh;}
 function allTopics(){return SUBJECTS.flatMap(s=>curriculum[s].flatMap(c=>activeSpace==="Cermat"?[{...c,title:c.title,mastery:c.mastery||c.lastTest?.suggestedGrade||5,subject:s,chapter:c.id,chapterTitle:c.title}]:c.topics.map(t=>({...t,subject:s,chapter:c.id,chapterTitle:c.title}))));}
 function pct(items){return items.length?Math.round(items.reduce((a,t)=>a+(5-t.mastery),0)/(items.length*4)*100):0;}
