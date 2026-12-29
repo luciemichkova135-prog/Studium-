@@ -1,5 +1,5 @@
 // Verze aplikace: v36 – Cermat studijní plán na 3 měsíce.
-const APP_VERSION="37";
+const APP_VERSION="38";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
 const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
@@ -26,24 +26,56 @@ let calendarMonth=new Date(new Date().getFullYear(),new Date().getMonth(),1), se
 const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
 const clone=x=>JSON.parse(JSON.stringify(x));
-function load(){try{const raw=getWorkspaceItem("mojeStudiumData");if(raw){const saved=JSON.parse(raw);curriculum=saved.curriculum||null;studyLog=saved.studyLog||[];}}catch(e){}}
-function save(){setWorkspaceItem("mojeStudiumData",JSON.stringify({curriculum,studyLog}));}
+function load(){try{const raw=getWorkspaceItem("mojeStudiumData");if(raw){const saved=JSON.parse(raw);curriculum=saved.curriculum||null;studyLog=Array.isArray(saved.studyLog)?saved.studyLog:[];}}catch(e){curriculum=null;studyLog=[];}}
+function save(){
+ // Ukládají se pouze osobní údaje. Výukový obsah zůstává v curriculum.json.
+ // Tím se zabrání překročení limitu localStorage kvůli několika MB učebního obsahu.
+ const personal={};
+ for(const subject of SUBJECTS){
+  personal[subject]=(curriculum?.[subject]||[]).map(ch=>{
+   const state={id:ch.id};
+   if(activeSpace==="Cermat"){
+    for(const key of ["mastery","lastTest","nextReview","note","lastStudied","history","solutionDraft"]){
+     if(ch[key]!==undefined)state[key]=ch[key];
+    }
+   }else{
+    state.topics=(ch.topics||[]).map(t=>{
+     const item={title:t.title};
+     for(const key of ["mastery","note","lastStudied","history"]){if(t[key]!==undefined)item[key]=t[key];}
+     return item;
+    });
+   }
+   return state;
+  });
+ }
+ setWorkspaceItem("mojeStudiumData",JSON.stringify({curriculum:personal,studyLog}));
+}
 async function init(){const r=await fetch("curriculum.json");const base=await r.json();const fresh=activeSpace==="Cermat"?base.Cermat:{Matematika:base.Matematika,Fyzika:base.Fyzika,Chemie:base.Chemie};load();if(!curriculum)curriculum=clone(fresh);else curriculum=mergeCurriculum(clone(fresh),curriculum);
- // Nová klasifikace používá české známky 1–5; výchozí stav je 5 (zatím neověřeno).
- for(const subject of SUBJECTS)for(const chapter of curriculum[subject])for(const topic of chapter.topics){if(!Number.isInteger(topic.mastery)||topic.mastery<1||topic.mastery>5)topic.mastery=5;}
+ // Nová klasifikace používá české známky 1–5.
+ // Cermat pracuje přímo s kapitolami, nikoli s jejich podtématy.
+ for(const subject of SUBJECTS)for(const chapter of curriculum[subject]){
+  if(activeSpace==="Cermat"){
+   if(!Number.isInteger(chapter.mastery)||chapter.mastery<1||chapter.mastery>5)
+    chapter.mastery=Number(chapter.lastTest?.suggestedGrade)||5;
+  }else{
+   for(const topic of chapter.topics||[]){
+    if(!Number.isInteger(topic.mastery)||topic.mastery<1||topic.mastery>5)topic.mastery=5;
+   }
+  }
+ }
  save();renderHome();renderPlan();applyTheme(localStorage.getItem("mojeStudiumTheme")||"light");refreshNetworkStatus();persistNetworkMode(currentNetworkMode());if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").then(reg=>reg.update()).catch(()=>{});}
 function mergeCurriculum(fresh,saved){for(const s of SUBJECTS){const old=saved[s]||[];fresh[s].forEach(ch=>{const oc=old.find(x=>x.id===ch.id);if(oc){if(activeSpace==="Cermat"){for(const key of ["lastTest","nextReview","mastery","note","lastStudied","history","solutionDraft"]){if(Object.prototype.hasOwnProperty.call(oc,key))ch[key]=oc[key];}}ch.topics.forEach(t=>{const ot=oc.topics?.find(x=>x.title===t.title);if(ot){for(const key of ["mastery","note","lastStudied","history"]){if(Object.prototype.hasOwnProperty.call(ot,key))t[key]=ot[key];}}});}});}return fresh;}
-function allTopics(){return SUBJECTS.flatMap(s=>curriculum[s].flatMap(c=>activeSpace==="Cermat"?[{...c,title:c.title,mastery:c.mastery||c.lastTest?.suggestedGrade||5,subject:s,chapter:c.id,chapterTitle:c.title}]:c.topics.map(t=>({...t,subject:s,chapter:c.id,chapterTitle:c.title}))));}
+function allTopics(){return SUBJECTS.flatMap(s=>curriculum[s].flatMap(c=>activeSpace==="Cermat"?[{...c,title:c.title,mastery:c.lastTest?.suggestedGrade??c.mastery??5,subject:s,chapter:c.id,chapterTitle:c.title}]:c.topics.map(t=>({...t,subject:s,chapter:c.id,chapterTitle:c.title}))));}
 function pct(items){return items.length?Math.round(items.reduce((a,t)=>a+(5-t.mastery),0)/(items.length*4)*100):0;}
 function mastered(items){return items.filter(t=>t.mastery<=2).length;}
 function showView(id){$$(".view").forEach(v=>v.classList.toggle("active",v.id===id));$$(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.view===id));window.scrollTo({top:0,behavior:"smooth"});}
 function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200);}
-function renderHome(){const cards=$("#subjectCards");cards.innerHTML=SUBJECTS.map((s,i)=>{const items=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade||5})):curriculum[s].flatMap(c=>c.topics);const p=pct(items);const cardClass=s==="Čeština"?"czech":s==="Fyzika"?"physics":s==="Chemie"?"chem":"math";return `<button class="subject-card ${cardClass}" data-subject="${s}"><span class="subject-icon">${ICONS[s]}</span><b>${s}</b><small>${p}% zvládnutí · ${mastered(items)}/${items.length} témat</small><div class="mini-track"><span style="width:${p}%"></span></div></button>`}).join("");$$("[data-subject]").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
+function renderHome(){const cards=$("#subjectCards");cards.innerHTML=SUBJECTS.map((s,i)=>{const items=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade??c.mastery??5})):curriculum[s].flatMap(c=>c.topics);const p=pct(items);const cardClass=s==="Čeština"?"czech":s==="Fyzika"?"physics":s==="Chemie"?"chem":"math";return `<button class="subject-card ${cardClass}" data-subject="${s}"><span class="subject-icon">${ICONS[s]}</span><b>${s}</b><small>${p}% zvládnutí · ${mastered(items)}/${items.length} témat</small><div class="mini-track"><span style="width:${p}%"></span></div></button>`}).join("");$$("[data-subject]").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
 const items=allTopics(),p=pct(items);$("#totalCounts").textContent=`Celkem témat: ${items.length} · Zvládnuto: ${mastered(items)} · K procvičení: ${items.length-mastered(items)}`;$("#overallBar").style.width=p+"%";$("#overallPct").textContent=p+"%";$("#overallRing").style.setProperty("--progress",p+"%");
 const candidate=items.filter(t=>t.mastery>=3).sort((a,b)=>b.mastery-a.mastery)[0];$("#nextStep").innerHTML=candidate?`<button class="topic-row" id="suggested"><span class="topic-check">${candidate.mastery<=2?"✓":""}</span><span><b>${candidate.chapter} · ${candidate.title}</b><br><small class="muted">${candidate.subject} · známka ${candidate.mastery}</small></span><span>›</span></button>`:`<p class="muted">Zatím máš všechna témata zvládnutá alespoň na známku 2. Skvělá práce!</p>`;if(candidate)$("#suggested").onclick=()=>activeSpace==="Cermat"?startChapterQuiz(candidate.subject,candidate.chapter):openTopic(candidate.subject,candidate.chapter,candidate.title);
 }
-function openSubject(s){document.body.classList.remove("cermat-quiz");currentSubject=s;$("#subjectTitle").textContent=s;const items=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade||5})):curriculum[s].flatMap(c=>c.topics);$("#subjectSummary").textContent=activeSpace==="Cermat"?`${curriculum[s].length} kapitol · ${curriculum[s].filter(c=>c.lastTest).length} otestováno`:`${pct(items)} % pokroku · ${mastered(items)} z ${items.length} témat zvládnuto`;renderChapters();showView("subjectView");}
-function renderChapters(){const host=$("#chapterList");if(activeSpace==="Cermat"&&curriculum[currentSubject]?.length){host.innerHTML=curriculum[currentSubject].map(c=>`<article class="chapter cermat-chapter"><button type="button" class="chapter-head cermat-open-topic" data-cermat-open="${c.id}"><span class="chapter-id">${c.id}</span><span class="chapter-title">${escapeHtml(c.title)}</span><span class="chapter-progress">${c.mastery||c.lastTest?.suggestedGrade||5}/5</span><span class="chevron">›</span></button><div class="cermat-chapter-foot"><span class="muted small">${c.lastTest?`Test: ${c.lastTest.score}/10`:`Zatím neotestováno`}${c.note?" · máš poznámku":""}</span><button class="primary" data-cermat-test="${c.id}">${c.lastTest?"Zopakovat test":"Spustit test"}</button></div></article>`).join("");$$("[data-cermat-test]").forEach(b=>b.onclick=()=>startChapterQuiz(currentSubject,b.dataset.cermatTest));$$("[data-cermat-open]").forEach(b=>b.onclick=()=>openTopic(currentSubject,b.dataset.cermatOpen,b.querySelector(".chapter-title").textContent));return;}if(!curriculum[currentSubject]?.length){host.innerHTML='<div class="panel"><h2>Prázdná složka předmětu</h2><p class="muted">V tomto prostoru zatím nejsou přidané žádné kapitoly ani podtémata. Složka je připravená na doplnění učiva.</p></div>';return;}host.innerHTML=curriculum[currentSubject].map((c,i)=>{const p=pct(c.topics);return `<article class="chapter"><button class="chapter-head" data-chapter="${c.id}"><span class="chapter-id">${c.id}</span><span class="chapter-title">${c.title}</span><span class="chapter-progress">${p}%</span><span class="chevron">⌄</span></button><div class="topic-list" id="list-${c.id}" style="display:none">${c.topics.map(t=>`<button class="topic-row" data-topic="${encodeURIComponent(t.title)}"><span class="topic-check ${t.mastery<=2?"done":""}">${t.mastery<=2?"✓":""}</span><span>${t.title}</span><span class="topic-level">${t.mastery}</span></button>`).join("")}</div></article>`}).join("");$$(".chapter-head").forEach(b=>b.onclick=()=>{const el=$("#list-"+b.dataset.chapter);el.style.display=el.style.display==="none"?"grid":"none";b.querySelector(".chevron").textContent=el.style.display==="none"?"⌄":"⌃";});$$("[data-topic]").forEach(b=>b.onclick=()=>openTopic(currentSubject,b.closest(".chapter").querySelector(".chapter-id").textContent,decodeURIComponent(b.dataset.topic)));}
+function openSubject(s){document.body.classList.remove("cermat-quiz");currentSubject=s;$("#subjectTitle").textContent=s;const items=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade??c.mastery??5})):curriculum[s].flatMap(c=>c.topics);$("#subjectSummary").textContent=activeSpace==="Cermat"?`${curriculum[s].length} kapitol · ${curriculum[s].filter(c=>c.lastTest).length} otestováno`:`${pct(items)} % pokroku · ${mastered(items)} z ${items.length} témat zvládnuto`;renderChapters();showView("subjectView");}
+function renderChapters(){const host=$("#chapterList");if(activeSpace==="Cermat"&&curriculum[currentSubject]?.length){host.innerHTML=curriculum[currentSubject].map(c=>`<article class="chapter cermat-chapter"><button type="button" class="chapter-head cermat-open-topic" data-cermat-open="${c.id}"><span class="chapter-id">${c.id}</span><span class="chapter-title">${escapeHtml(c.title)}</span><span class="chapter-progress">${c.lastTest?.suggestedGrade??c.mastery??5}/5</span><span class="chevron">›</span></button><div class="cermat-chapter-foot"><span class="muted small">${c.lastTest?`Test: ${c.lastTest.score}/10`:`Zatím neotestováno`}${c.note?" · máš poznámku":""}</span><button class="primary" data-cermat-test="${c.id}">${c.lastTest?"Zopakovat test":"Spustit test"}</button></div></article>`).join("");$$("[data-cermat-test]").forEach(b=>b.onclick=()=>startChapterQuiz(currentSubject,b.dataset.cermatTest));$$("[data-cermat-open]").forEach(b=>b.onclick=()=>openTopic(currentSubject,b.dataset.cermatOpen,b.querySelector(".chapter-title").textContent));return;}if(!curriculum[currentSubject]?.length){host.innerHTML='<div class="panel"><h2>Prázdná složka předmětu</h2><p class="muted">V tomto prostoru zatím nejsou přidané žádné kapitoly ani podtémata. Složka je připravená na doplnění učiva.</p></div>';return;}host.innerHTML=curriculum[currentSubject].map((c,i)=>{const p=pct(c.topics);return `<article class="chapter"><button class="chapter-head" data-chapter="${c.id}"><span class="chapter-id">${c.id}</span><span class="chapter-title">${c.title}</span><span class="chapter-progress">${p}%</span><span class="chevron">⌄</span></button><div class="topic-list" id="list-${c.id}" style="display:none">${c.topics.map(t=>`<button class="topic-row" data-topic="${encodeURIComponent(t.title)}"><span class="topic-check ${t.mastery<=2?"done":""}">${t.mastery<=2?"✓":""}</span><span>${t.title}</span><span class="topic-level">${t.mastery}</span></button>`).join("")}</div></article>`}).join("");$$(".chapter-head").forEach(b=>b.onclick=()=>{const el=$("#list-"+b.dataset.chapter);el.style.display=el.style.display==="none"?"grid":"none";b.querySelector(".chevron").textContent=el.style.display==="none"?"⌄":"⌃";});$$("[data-topic]").forEach(b=>b.onclick=()=>openTopic(currentSubject,b.closest(".chapter").querySelector(".chapter-id").textContent,decodeURIComponent(b.dataset.topic)));}
 function getTopic(s,cid,title){const c=curriculum[s].find(x=>x.id===cid);return activeSpace==="Cermat"?c:c?.topics.find(t=>t.title===title);}
 function openTopic(s,cid,title){currentSubject=s;currentChapter=cid;currentTopic=getTopic(s,cid,title);if(!currentTopic)return;if(activeSpace==="Cermat"&&!Number.isInteger(currentTopic.mastery))currentTopic.mastery=currentTopic.lastTest?.suggestedGrade||5;$("#topicCrumb").textContent=`${s.toUpperCase()}  /  ${cid}`;$("#topicTitle").textContent=title;$("#masterySlider").value=currentTopic.mastery;updateMasteryUI();activeTab="overview";$$("[data-tab]").forEach(b=>b.classList.toggle("selected",b.dataset.tab===activeTab));renderTab();showView("topicView");}
 function updateMasteryUI(){const n=Number(currentTopic.mastery||5);$("#masteryLabel").textContent=`Můj odhad: ${n} / 5`;$("#masteryNumber").textContent=n;$("#masteryDescription").textContent=descriptions[n];}
@@ -121,7 +153,7 @@ function renderQuiz(){
    if(rawScore===""||!Number.isInteger(score)||score<0||score>10){toast("Zadej celé skóre od 0 do 10.");return;}
    const grade=score>=9?1:score>=8?2:score>=7?3:score>=5?4:5;
    const savedAt=new Date().toISOString();
-   chapter.lastTest={date:savedAt,score,total:10,suggestedGrade:grade,answers:[...document.querySelectorAll(".cermat-answer")].map(x=>x.value)};
+   chapter.lastTest={date:savedAt,score,total:10,suggestedGrade:grade,answers:[...document.querySelectorAll(".cermat-answer")].map(x=>x.value)};chapter.mastery=grade;
    chapter.nextReview=new Date(Date.now()+({1:30,2:14,3:7,4:3,5:1}[grade])*86400000).toISOString();
    try{
     save();
@@ -164,7 +196,7 @@ else if(activeTab==="overview"){host.innerHTML=activeSpace==="Cermat"?`<h2>Přeh
 else if(activeTab==="practice"&&activeSpace==="Cermat"){host.innerHTML=`<h2>Test kapitoly</h2><p class="muted">Ověř si znalosti v deseti otevřených úlohách. Řešení si můžeš zobrazit u každé úlohy.</p><button class="primary" id="startCermatTopicTest">${currentTopic.lastTest?"Zopakovat test":"Spustit test (10 úloh)"}</button>${currentTopic.lastTest?`<p class="muted small">Poslední výsledek: ${currentTopic.lastTest.score}/10 · ${new Date(currentTopic.lastTest.date).toLocaleDateString("cs-CZ")}</p>`:""}`;$("#startCermatTopicTest").onclick=()=>startChapterQuiz(currentSubject,currentChapter);}else if(activeTab==="practice"){const ch=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=ch&&ch.topics.every(t=>Number(t.mastery)===1);const questionCount=Array.isArray(currentTopic.questions)&&currentTopic.questions.length?currentTopic.questions.length:10;host.innerHTML=`<h2>Test z podtématu</h2><p class="muted">Ověř si znalosti ${questionCount} konkrétními úlohami z tohoto podtématu.</p><button class="primary" id="startQuiz">Spustit test (${questionCount} ${questionCount===1?"otázka":questionCount<5?"otázky":"otázek"})</button>${currentTopic.lastTest?`<p class="muted small">Poslední výsledek: ${currentTopic.lastTest.score}/${currentTopic.lastTest.total||10} · ${new Date(currentTopic.lastTest.date).toLocaleDateString("cs-CZ")}</p>`:""}${complete?`<div class="status-line" style="margin-top:16px"><b>Kapitola ${currentChapter} je dokončena.</b><p class="muted small">Všechna podtémata mají známku 1. Můžeš spustit souhrnný test kapitoly.</p><button class="secondary" id="startChapterQuiz">Spustit souhrnný test (18 otázek)</button></div>`:""}`;$("#startQuiz").onclick=startTopicQuiz;const cb=$("#startChapterQuiz");if(cb)cb.onclick=()=>startChapterQuiz(currentSubject,currentChapter);}
 else{host.innerHTML=`<h2>Přehled</h2>`;}}
 function recordStudy(){const now=new Date();currentTopic.lastStudied=now.toISOString();currentTopic.history=currentTopic.history||[];currentTopic.history.push({date:now.toISOString(),mastery:currentTopic.mastery});studyLog.push({date:now.toISOString(),subject:currentSubject,chapter:currentChapter,topic:currentTopic.title});save();toast("Studium zaznamenáno");}
-function renderStats(){const items=allTopics(),p=pct(items);$("#statsRing").style.setProperty("--progress",p+"%");$("#statsPct").textContent=p+"%";$("#statsDone").textContent=`${mastered(items)} z ${items.length} témat zvládnuto`;$("#subjectStats").innerHTML=SUBJECTS.map(s=>{const a=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade||5})):curriculum[s].flatMap(c=>c.topics),v=pct(a);return `<div class="stat-line"><span>${ICONS[s]} ${s}</span><div class="stat-track"><span style="width:${v}%;background:${COLORS[s]}"></span></div><b>${v}%</b></div>`}).join("");
+function renderStats(){const items=allTopics(),p=pct(items);$("#statsRing").style.setProperty("--progress",p+"%");$("#statsPct").textContent=p+"%";$("#statsDone").textContent=`${mastered(items)} z ${items.length} témat zvládnuto`;$("#subjectStats").innerHTML=SUBJECTS.map(s=>{const a=activeSpace==="Cermat"?curriculum[s].map(c=>({mastery:c.lastTest?.suggestedGrade??c.mastery??5})):curriculum[s].flatMap(c=>c.topics),v=pct(a);return `<div class="stat-line"><span>${ICONS[s]} ${s}</span><div class="stat-track"><span style="width:${v}%;background:${COLORS[s]}"></span></div><b>${v}%</b></div>`}).join("");
 $("#levelStats").innerHTML=[1,2,3,4,5].map(n=>{const count=items.filter(t=>t.mastery===n).length;return `<div class="level-row"><b>${n} / 5</b><div class="stat-track"><span style="width:${items.length?count/items.length*100:0}%"></span></div><span>${count}</span></div>`}).join("");
 renderStudyCalendar();renderYearChart();
 const weak=items.filter(t=>t.mastery>=3).sort((a,b)=>b.mastery-a.mastery).slice(0,5);$("#weakTopics").innerHTML=weak.length?weak.map(t=>`<div class="weak-item"><span>${t.chapter} · ${t.title}<br><small class="muted">${t.subject}</small></span><b>${t.mastery}</b></div>`).join(""):`<p class="muted">Zatím žádná témata k doporučenému zlepšení.</p>`;}
@@ -239,7 +271,7 @@ function planProgress(subject,text){
   if(!match)return {percent:0,parts:[],total:0};
   const first=Number(match[1]),last=Number(match[2]||match[1]);
   const chapters=(curriculum[subject]||[]).filter(ch=>{const n=Number(String(ch.id).replace(prefix,""));return n>=first&&n<=last;});
-  const done=chapters.filter(ch=>Number(ch.mastery??ch.lastTest?.suggestedGrade)===1).length;
+  const done=chapters.filter(ch=>Number(ch.lastTest?.suggestedGrade??ch.mastery)===1).length;
   return {percent:chapters.length?Math.round(done/chapters.length*100):0,parts:chapters,total:chapters.length};
  }
  const weights=planChapterWeights(text,subject);let total=0,done=0,parts=[];
@@ -276,7 +308,25 @@ $$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="stats
 $$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
 $("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
 $$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab]").forEach(x=>x.classList.toggle("selected",x===b));renderTab();});
-$("#masterySlider").oninput=e=>{const previous=currentTopic.mastery;currentTopic.mastery=Number(e.target.value);updateMasteryUI();save();if(currentTopic.mastery===1&&previous!==1){if(activeSpace==="Cermat"){const go=confirm("Nastavila jsi této kapitole známku 1 (výborně). Chceš nyní spustit test této kapitoly?");if(go)startChapterQuiz(currentSubject,currentChapter);return;}const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");if(go)startTopicQuiz();}};
+function handleMasteryChange(e){
+ const previous=Number(currentTopic.mastery||5);
+ currentTopic.mastery=Number(e.target.value);
+ updateMasteryUI();
+ try{save();}catch(err){toast("Známka se zatím nepodařila uložit. Zkontroluj úložiště prohlížeče.");}
+ if(currentTopic.mastery===1&&previous!==1){
+  if(activeSpace==="Cermat"){
+   const go=confirm("Nastavila jsi této kapitole známku 1 (výborně). Chceš nyní spustit test této kapitoly?");
+   if(go)startChapterQuiz(currentSubject,currentChapter);
+   return;
+  }
+  const chapter=curriculum[currentSubject].find(c=>c.id===currentChapter);
+  const complete=chapter&&chapter.topics.every(t=>Number(t.mastery)===1);
+  if(complete){checkChapterCompletion(currentSubject,currentChapter);return;}
+  const go=confirm("Označila jsi toto téma známkou 1 (výborně). Chceš si znalosti ověřit krátkým testem se třemi úlohami?");
+  if(go)startTopicQuiz();
+ }
+}
+$("#masterySlider").oninput=handleMasteryChange;
 $("#studyDone").onclick=()=>{recordStudy();renderHome();};
 $("#brandHome").onclick=()=>{renderHome();showView("homeView");};
 $$("[data-theme]").forEach(b=>b.onclick=()=>applyTheme(b.dataset.theme));

@@ -62,3 +62,11 @@ V37 – OPRAVA AKTUALIZACE
 - Sjednocena verze aplikace na 37 v app.js a index.html.
 - Při spuštění aplikace se navíc výslovně kontroluje dostupnost nové verze service workeru.
 - Cermat plán zůstává rozvržen do celkem tří měsíců.
+
+
+V38 – OPRAVA UKLÁDÁNÍ, PLÁNU A TESTŮ
+- Ukládají se pouze osobní známky, výsledky testů, poznámky a historie; nikoli celý obsah kurikula.
+- Cermat kapitoly bez podtémat mají vlastní známku a správně se započítávají do tříměsíčního plánu.
+- Výsledek Cermat testu ukládá také známku kapitoly a je ověřen zpětným načtením uložených dat.
+- Automatické spuštění testu po nastavení známky 1 zůstává aktivní; chyba ukládání už nepřeruší jeho spuštění.
+- Celý plán Cermat trvá tři měsíce.
