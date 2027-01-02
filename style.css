@@ -93,10 +93,3 @@ body.dark .subject-card.czech{box-shadow:0 10px 24px rgba(0,0,0,.24)}
 .timer-totals span{font-size:.78rem;color:var(--muted,#687386)}
 .timer-totals b{font-variant-numeric:tabular-nums;font-size:1.05rem}
 @media(max-width:520px){.timer-totals{grid-template-columns:1fr}}
-
-/* V42 – ruční řazení sekce Nástroje */
-.reorder-controls{display:flex;align-items:center;justify-content:flex-end;gap:6px;margin:0 0 12px}
-.reorder-controls span{font-size:11px;color:var(--muted);margin-right:3px}
-.reorder-button{width:34px;height:32px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:9px;background:var(--surface,transparent);color:var(--text);font-size:18px;font-weight:800;cursor:pointer}
-.reorder-button:active{transform:scale(.96)}
-.reorder-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
