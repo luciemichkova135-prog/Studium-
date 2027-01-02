@@ -1,7 +1,7 @@
 // Verze aplikace: v36 – Cermat studijní plán na 3 měsíce.
 const APP_VERSION="38";
 const STUDY_SPACES={EJU:{label:"EJU",subjects:["Matematika","Fyzika","Chemie"]},MEXT:{label:"MEXT",subjects:["Matematika","Fyzika","Chemie"]},Cermat:{label:"Cermat",subjects:["Čeština","Matematika"]}};
-const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace")||"EJU";return STUDY_SPACES[v]?v:"EJU";})();
+const activeSpace=(()=>{const v=localStorage.getItem("mojeStudiumActiveSpace");if(!v){localStorage.setItem("mojeStudiumActiveSpace","Cermat");return "Cermat";}return STUDY_SPACES[v]?v:"Cermat";})();
 let SUBJECTS=[...STUDY_SPACES[activeSpace].subjects];
 let COLORS={Matematika:"#2863d8",Fyzika:"#159bb0",Chemie:"#7950c8",Čeština:"#b56b38"};
 let ICONS={Matematika:"▦",Fyzika:"⚛",Chemie:"⚗",Čeština:"文"};
@@ -615,6 +615,28 @@ init().then(()=>{
 }).catch(err=>{console.error('App init:',err);$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
 
 
+
+// V47: robustní obsluha navigace – navazuje až po definicích všech funkcí.
+document.addEventListener('click',function(event){
+ const target=event.target;
+ const nav=target&&target.closest?target.closest('.bottom-nav .nav-item[data-view]'):null;
+ if(nav){
+  event.preventDefault();
+  const id=nav.dataset.view;
+  try{
+   if(id==='homeView')renderHome();
+   if(id==='statsView')renderStats();
+   if(id==='planView')renderPlan();
+   showView(id);
+  }catch(error){console.error('Navigation error:',error);}
+  return;
+ }
+ const back=target&&target.closest?target.closest('[data-back="home"]'):null;
+ if(back){
+  event.preventDefault();
+  try{renderHome();showView('homeView');}catch(error){console.error('Home navigation error:',error);}
+ }
+},true);
 // V42: přizpůsobitelné pořadí panelů a nástrojů v sekci Nástroje.
 function initToolsReordering(){
  const root=document.getElementById('toolsView');

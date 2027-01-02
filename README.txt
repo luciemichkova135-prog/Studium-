@@ -72,7 +72,7 @@ V38 – OPRAVA UKLÁDÁNÍ, PLÁNU A TESTŮ
 - Celý plán Cermat trvá tři měsíce.
 
 
-V46 – ČASOVAČ S PAUZOU A SOUČTEM ČASU
+V47 – ČASOVAČ S PAUZOU A SOUČTEM ČASU
 - Časovač lze pozastavit a později obnovit; pozastavená doba se nezapočítává.
 - Ukončení uloží celou odpracovanou dobu včetně předchozích částí před pauzou.
 - U každého tématu se zobrazuje součet všech dokončených měření.
