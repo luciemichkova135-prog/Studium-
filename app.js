@@ -305,6 +305,17 @@ function renderPlan(){
 }
 function applyTheme(t){if(!["light","dark","soft"].includes(t))t="light";document.body.classList.remove("dark","soft");if(t==="dark")document.body.classList.add("dark");if(t==="soft")document.body.classList.add("soft");localStorage.setItem("mojeStudiumTheme",t);$$("[data-theme]").forEach(b=>b.classList.toggle("active",b.dataset.theme===t));}
 $$(".nav-item").forEach(b=>b.onclick=()=>{const id=b.dataset.view;if(id==="statsView")renderStats();if(id==="homeView")renderHome();showView(id);});
+// V44: delegated navigation fallback, independent of tools rendering.
+document.addEventListener('click',function(event){
+ const button=event.target&&event.target.closest?event.target.closest('.nav-item[data-view]'):null;
+ if(!button)return;
+ const id=button.dataset.view;
+ if(id==='statsView')renderStats();
+ if(id==='homeView')renderHome();
+ if(id==='planView')renderPlan();
+ showView(id);
+},true);
+
 $$("[data-back='home']").forEach(b=>b.onclick=()=>{renderHome();showView("homeView");});
 $("#topicBack").onclick=$("#topicBack2").onclick=()=>{openSubject(currentSubject);};
 $$("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;$$("[data-tab]").forEach(x=>x.classList.toggle("selected",x===b));renderTab();});
@@ -536,7 +547,12 @@ function renderWeeklyGoal(){const h=$('#weeklyGoalProgress');if(!h)return;const 
 $('#saveWeeklyGoal')?.addEventListener('click',()=>{const v=Number($('#weeklyGoalHours').value);if(!Number.isFinite(v)||v<1||v>80){toast('Zadej cíl od 1 do 80 hodin.');return;}weeklyGoal=v;saveLearningData();renderWeeklyGoal();toast('Týdenní cíl uložen.');});
 $('#saveSatNotes')?.addEventListener('click',()=>{examNotes.sat=$('#satNotes').value;saveLearningData();$('#examSavedStatus').textContent='Poznámky k SAT Math byly uloženy v tomto zařízení.';});$('#saveEjuNotes')?.addEventListener('click',()=>{examNotes.eju=$('#ejuNotes').value;saveLearningData();$('#examSavedStatus').textContent='Poznámky k EJU byly uloženy v tomto zařízení.';});
 function renderPrerequisites(){const h=$('#prerequisiteMap');if(!h)return;const t=currentTopic;if(!t){h.innerHTML='<p class="muted tiny">Otevři téma a zde uvidíš orientační předpoklady.</p>';return;}const chapters=curriculum[currentSubject],ci=chapters.findIndex(c=>c.id===currentChapter),ch=chapters[ci],ti=ch.topics.findIndex(x=>x.title===currentTopic.title);let prior=ch.topics.slice(0,ti).slice(-3).map(x=>({...x,chapter:ch.id}));if(prior.length<2&&ci>0){const prev=chapters[ci-1];prior=[...prev.topics.slice(-Math.max(1,3-prior.length)).map(x=>({...x,chapter:prev.id})),...prior];}h.innerHTML=`<p class="muted tiny">Možné předpoklady před tématem <b>${escapeHtml(t.title)}</b> (odvozeno z pořadí osnovy, nikoli ověřeno).</p>`+(prior.length?prior.map(x=>`<button class="related-link" data-prereq="${encodeURIComponent(x.chapter+'|'+x.title)}"><b>${escapeHtml(x.chapter)} · ${escapeHtml(x.title)}</b><small>Aktuální vlastní známka: ${x.mastery}/5</small></button>`).join(''):'<p class="muted tiny">Toto je první téma v osnově.</p>');h.querySelectorAll('[data-prereq]').forEach(b=>b.onclick=()=>{const [c,t]=decodeURIComponent(b.dataset.prereq).split('|');openTopic(currentSubject,c,t);});}
-function renderLearningCenter(){renderBookmarks();renderFormulas();renderWeeklyGoal();$('#satNotes').value=examNotes.sat||'';$('#ejuNotes').value=examNotes.eju||'';renderPrerequisites();}
+function renderLearningCenter(){
+ renderBookmarks();renderFormulas();renderWeeklyGoal();
+ const sat=document.getElementById('satNotes');if(sat)sat.value=examNotes.sat||'';
+ const eju=document.getElementById('ejuNotes');if(eju)eju.value=examNotes.eju||'';
+ renderPrerequisites();
+}
 $('#formulaSearch')?.addEventListener('input',renderFormulas);
 $('#importQuestions')?.addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{const data=JSON.parse(await f.text()),arr=Array.isArray(data)?data:data.questions;if(!Array.isArray(arr))throw Error('missing array');let added=0;for(const q of arr){if(typeof q.prompt!=='string'||!q.prompt.trim())continue;questionBank.unshift({key:'import|'+Date.now()+'|'+added,prompt:q.prompt.trim(),topic:String(q.topic||'Vlastní úloha'),subject:String(q.subject||'Vlastní úloha'),chapter:'Import',options:[],answer:null,explanation:String(q.solution||q.explanation||''),level:['basic','advanced','challenge'].includes(q.level)?q.level:'advanced',custom:true,source:'import'});added++;}saveExtra();renderQuestionBank();$('#questionImportStatus').textContent=`Přidáno ${added} vlastních úloh. Před použitím si ověř správnost řešení.`;}catch(err){$('#questionImportStatus').textContent='Soubor nemá očekávaný JSON formát.';}e.target.value='';});
 $('#exportSubjectData')?.addEventListener('click',()=>{const s=$('#exportSubjectSelect').value,chapters=curriculum[s]||[],data={subject:s,curriculum:{[s]:chapters},studyLog:studyLog.filter(x=>x.subject===s),exportedAt:new Date().toISOString(),formatVersion:3};const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=url;a.download='moje-studium-'+s.toLocaleLowerCase('cs-CZ')+'.json';a.click();URL.revokeObjectURL(url);toast('Export předmětu připraven.');});
@@ -591,7 +607,12 @@ document.addEventListener('click',function(event){
  switchStudySpace(button.dataset.studySpace);
 },true);
 // Spusť aplikaci až po definici všech rozšíření, aby žádný inicializační hook nepřišel pozdě.
-init().then(()=>{refreshStudySpaceUI();renderLearningCenter();renderBookmarks();renderFormulas();initToolsReordering();}).catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
+init().then(()=>{
+ refreshStudySpaceUI();
+ try{renderLearningCenter();}catch(err){console.error('Learning center render:',err);}
+ renderBookmarks();renderFormulas();
+ try{initToolsReordering();}catch(err){console.error('Tools ordering:',err);}
+}).catch(err=>{console.error('App init:',err);$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
 
 
 // V42: přizpůsobitelné pořadí panelů a nástrojů v sekci Nástroje.
