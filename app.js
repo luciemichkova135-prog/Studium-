@@ -587,9 +587,47 @@ document.addEventListener('click',function(event){
  switchStudySpace(button.dataset.studySpace);
 },true);
 // Spusť aplikaci až po definici všech rozšíření, aby žádný inicializační hook nepřišel pozdě.
-init().then(()=>{refreshStudySpaceUI();renderLearningCenter();renderBookmarks();renderFormulas();}).catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
+init().then(()=>{refreshStudySpaceUI();renderLearningCenter();renderBookmarks();renderFormulas();initToolsReordering();}).catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
 
-// V40: příprava na přijímací zkoušky z matematiky a českého jazyka.
+
+// V42: přizpůsobitelné pořadí panelů a nástrojů v sekci Nástroje.
+function initToolsReordering(){
+ const root=document.getElementById('toolsView');
+ if(!root)return;
+ const groups=[
+  {parent:root,selector:':scope > .panel',key:'toolsPanelOrder',prefix:'panel'},
+  {parent:root.querySelector('.learning-grid'),selector:':scope > div',key:'toolsCardOrder',prefix:'card'}
+ ];
+ groups.forEach(group=>{
+  const parent=group.parent;
+  if(!parent)return;
+  let items=[...parent.querySelectorAll(group.selector)];
+  items.forEach((item,index)=>{if(!item.dataset.reorderId)item.dataset.reorderId=group.prefix+'-'+index;});
+  let saved=[];
+  try{saved=JSON.parse(getWorkspaceItem(group.key)||'[]');}catch(e){saved=[];}
+  if(Array.isArray(saved)&&saved.length){
+   const rank=new Map(saved.map((id,i)=>[id,i]));
+   items.sort((a,b)=>(rank.get(a.dataset.reorderId)??999)-(rank.get(b.dataset.reorderId)??999));
+   items.forEach(item=>parent.appendChild(item));
+  }
+  function persist(){
+   setWorkspaceItem(group.key,JSON.stringify([...parent.querySelectorAll(group.selector)].map(el=>el.dataset.reorderId)));
+  }
+  items=[...parent.querySelectorAll(group.selector)];
+  items.forEach(item=>{
+   if(item.querySelector(':scope > .reorder-controls'))return;
+   const controls=document.createElement('div');
+   controls.className='reorder-controls';
+   const label=document.createElement('span');label.textContent='Pořadí';
+   const up=document.createElement('button');up.type='button';up.className='reorder-button';up.textContent='↑';up.title='Přesunout výše';up.setAttribute('aria-label','Přesunout výše');
+   const down=document.createElement('button');down.type='button';down.className='reorder-button';down.textContent='↓';down.title='Přesunout níže';down.setAttribute('aria-label','Přesunout níže');
+   up.addEventListener('click',()=>{const prev=item.previousElementSibling;if(prev&&prev.matches(group.selector)){parent.insertBefore(item,prev);persist();}});
+   down.addEventListener('click',()=>{const next=item.nextElementSibling;if(next&&next.matches(group.selector)){parent.insertBefore(next,item);persist();}});
+   controls.append(label,up,down);item.insertBefore(controls,item.firstChild);
+  });
+ });
+}
+// V42: příprava na přijímací zkoušky z matematiky a českého jazyka.
 examNotes.entranceMathTarget=examNotes.entranceMathTarget??45;
 examNotes.entranceMathLatest=examNotes.entranceMathLatest??'';
 examNotes.entranceMath=examNotes.entranceMath??'';
@@ -628,5 +666,5 @@ function saveEntranceExamPrep(kind){
 }
 document.getElementById('saveEntranceMath')?.addEventListener('click',()=>saveEntranceExamPrep('math'));
 document.getElementById('saveEntranceCzech')?.addEventListener('click',()=>saveEntranceExamPrep('czech'));
-const _renderLearningCenterV40=renderLearningCenter;
-renderLearningCenter=function(){_renderLearningCenterV40();renderEntranceExamPrep();};
+const _renderLearningCenterV42=renderLearningCenter;
+renderLearningCenter=function(){_renderLearningCenterV42();renderEntranceExamPrep();};
