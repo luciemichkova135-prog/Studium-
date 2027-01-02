@@ -1,4 +1,4 @@
-const CACHE="moje-studium-v41-oprava-navigace";
+const CACHE="moje-studium-v43-oprava-inicializace";
 const SETTINGS_CACHE="moje-studium-settings";
 const FILES=["./","./index.html","./style.css","./app.js","./curriculum.json","./manifest.webmanifest","./icon.svg"];
 const MODE_URL=new URL("__network_mode__",self.registration.scope).href;
