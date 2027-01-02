@@ -379,11 +379,59 @@ function renderMilestones(){const host=$("#milestones");if(!host)return;const to
  const items=[['🌱','První krok','Zaznamenala jsi první studijní aktivitu.',studyLog.length>0],['📘','10 jedniček',`${done}/10 podtémat se známkou 1.`,done>=10],['🏅','50 jedniček',`${done}/50 podtémat se známkou 1.`,done>=50],['🧠','První kapitola',`${chapters}/1 kompletně zvládnutá kapitola.`,chapters>=1],['📝','10 testů',`${tests}/10 dokončených testů.`,tests>=10],['⏱️','První hodina',`${hours.toFixed(1)}/1 hodina soustředěného studia.`,hours>=1],['🔥','Studijní týden',`${days}/7 různých studijních dnů.`,days>=7],['🎓','Všechna témata',`${done}/${topics.length} podtémat se známkou 1.`,done===topics.length]];
  host.innerHTML=items.map(x=>`<div class="milestone ${x[3]?'':'locked'}"><div class="medal">${x[0]}</div><b>${x[1]} ${x[3]?'✓':'🔒'}</b><small>${x[2]}</small></div>`).join("");}
 function formatClock(seconds){const h=Math.floor(seconds/3600),m=Math.floor(seconds%3600/60),s=Math.floor(seconds%60);return [h,m,s].map(x=>String(x).padStart(2,'0')).join(':');}
-function timerElapsed(){return activeTimer?Math.max(0,Math.floor((Date.now()-activeTimer.startedAt)/1000)):0;}
-function refreshTimerUI(){const display=$("#timerDisplay");if(display)display.textContent=formatClock(timerElapsed());const start=$("#timerStart"),stop=$("#timerStop");if(start&&stop){start.disabled=!!activeTimer;stop.disabled=!activeTimer;}const status=$("#timerStatus");if(status)status.textContent=activeTimer?`Běží časovač: ${activeTimer.subject} · ${activeTimer.chapter} · ${activeTimer.topic}`:'Čas se ukládá až po ukončení měření.';}
-function startStudyTimer(){if(activeTimer){toast('Časovač už běží.');return;}if(!currentTopic)return;activeTimer={startedAt:Date.now(),subject:currentSubject,chapter:currentChapter,topic:currentTopic.title};setWorkspaceItem('mojeStudiumTimer',JSON.stringify(activeTimer));if(!timerInterval)timerInterval=setInterval(refreshTimerUI,1000);refreshTimerUI();toast('Časovač spuštěn.');}
-function stopStudyTimer(){if(!activeTimer){toast('Časovač neběží.');return;}const elapsed=timerElapsed(),entry={date:new Date().toISOString(),subject:activeTimer.subject,chapter:activeTimer.chapter,topic:activeTimer.topic,durationSeconds:elapsed,type:'time'};studyLog.push(entry);activeTimer=null;removeWorkspaceItem('mojeStudiumTimer');save();refreshTimerUI();renderMilestones();renderDailyPlan();if($('#statsView').classList.contains('active'))renderStats();toast(`Uloženo ${Math.round(elapsed/60)} minut studia.`);}
-function renderTopicTimer(){refreshTimerUI();const start=$("#timerStart"),stop=$("#timerStop");if(start)start.onclick=startStudyTimer;if(stop)stop.onclick=stopStudyTimer;}
+function timerElapsed(){if(!activeTimer)return 0;return Math.max(0,Number(activeTimer.elapsedSeconds)||0)+(activeTimer.startedAt?Math.max(0,Math.floor((Date.now()-activeTimer.startedAt)/1000)):0);}
+function timerTotals(subject,chapter,topic){
+ const rows=studyLog.filter(x=>x.type==='time'&&x.subject===subject&&(!chapter||x.chapter===chapter)&&(!topic||x.topic===topic));
+ return rows.reduce((n,x)=>n+(Number(x.durationSeconds)||0),0);
+}
+function refreshTimerUI(){
+ const display=$("#timerDisplay");
+ const belongs=activeTimer&&activeTimer.subject===currentSubject&&activeTimer.chapter===currentChapter&&activeTimer.topic===(currentTopic?.title||"");
+ if(display)display.textContent=belongs?formatClock(timerElapsed()):'00:00:00';
+ const start=$("#timerStart"),pause=$("#timerPause"),stop=$("#timerStop");
+ if(start){start.disabled=!!activeTimer&&!activeTimer.paused;start.textContent=activeTimer&&activeTimer.paused&&belongs?'▶ Pokračovat':'▶ Spustit';}
+ if(pause)pause.disabled=!belongs||!!activeTimer?.paused;
+ if(stop)stop.disabled=!belongs;
+ const status=$("#timerStatus");
+ if(status)status.textContent=!activeTimer?'Čas můžeš spustit, pozastavit a později v něm pokračovat.':!belongs?`Právě měříš: ${activeTimer.subject} · ${activeTimer.chapter} · ${activeTimer.topic}`:activeTimer.paused?'Časovač je pozastavený. Můžeš v něm pokračovat nebo měření ukončit.':`Běží časovač: ${activeTimer.subject} · ${activeTimer.chapter} · ${activeTimer.topic}`;
+ const topicTotal=timerTotals(currentSubject,currentChapter,currentTopic?.title||"")+(belongs?timerElapsed():0);
+ const subjectTotal=timerTotals(currentSubject,null,null)+(activeTimer&&activeTimer.subject===currentSubject?timerElapsed():0);
+ const totals=$("#timerTotals");
+ if(totals)totals.innerHTML=`<div><span>Celkem toto téma</span><b>${formatClock(topicTotal)}</b></div><div><span>Celkem předmět ${escapeHtml(currentSubject)}</span><b>${formatClock(subjectTotal)}</b></div>`;
+}
+function persistActiveTimer(){if(activeTimer)setWorkspaceItem('mojeStudiumTimer',JSON.stringify(activeTimer));else removeWorkspaceItem('mojeStudiumTimer');}
+function startStudyTimer(){
+ if(activeTimer){
+  if(activeTimer.subject!==currentSubject||activeTimer.chapter!==currentChapter||activeTimer.topic!==currentTopic?.title){toast('Nejdřív dokonči nebo pozastav aktuální měření.');return;}
+  if(!activeTimer.paused){toast('Časovač už běží.');return;}
+  activeTimer.paused=false;activeTimer.startedAt=Date.now();persistActiveTimer();
+ }else{
+  if(!currentTopic)return;
+  activeTimer={startedAt:Date.now(),elapsedSeconds:0,paused:false,subject:currentSubject,chapter:currentChapter,topic:currentTopic.title};
+  persistActiveTimer();
+ }
+ if(!timerInterval)timerInterval=setInterval(refreshTimerUI,1000);
+ refreshTimerUI();toast(activeTimer.elapsedSeconds?'Měření pokračuje.':'Časovač spuštěn.');
+}
+function pauseStudyTimer(){
+ if(!activeTimer||activeTimer.paused)return;
+ activeTimer.elapsedSeconds=timerElapsed();activeTimer.startedAt=null;activeTimer.paused=true;persistActiveTimer();refreshTimerUI();toast('Časovač pozastaven. Čas zůstává uložený.');
+}
+function stopStudyTimer(){
+ if(!activeTimer)return;
+ const elapsed=timerElapsed();
+ if(elapsed>0)studyLog.push({date:new Date().toISOString(),subject:activeTimer.subject,chapter:activeTimer.chapter,topic:activeTimer.topic,durationSeconds:elapsed,type:'time'});
+ activeTimer=null;persistActiveTimer();save();refreshTimerUI();renderMilestones();renderDailyPlan();if($('#statsView').classList.contains('active'))renderStats();toast(`Uloženo ${formatClock(elapsed)} studia.`);
+}
+function renderTopicTimer(){
+ // Backward compatibility with a timer saved by V38.
+ if(activeTimer&&activeTimer.elapsedSeconds===undefined){activeTimer.elapsedSeconds=0;activeTimer.paused=false;}
+ refreshTimerUI();
+ const start=$("#timerStart"),pause=$("#timerPause"),stop=$("#timerStop");
+ if(start)start.onclick=startStudyTimer;
+ if(pause)pause.onclick=pauseStudyTimer;
+ if(stop)stop.onclick=stopStudyTimer;
+}
 function languageTermsFor(topic){return TERM_GLOSSARY[topic.title]||[];}
 function renderTopicLanguage(){const host=$("#topicLanguage");if(!host||!currentTopic)return;const labels={cs:'Čeština',en:'English',ja:'日本語'},terms=languageTermsFor(currentTopic);let html=`<p class="muted small">Aktuální režim: <b>${labels[languageMode]}</b></p>`;
  if(languageMode==='cs')html+='<p class="language-note">Přepni na angličtinu nebo japonštinu pro zobrazení odborných ekvivalentů.</p>';

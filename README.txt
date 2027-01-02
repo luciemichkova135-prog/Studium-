@@ -70,3 +70,11 @@ V38 – OPRAVA UKLÁDÁNÍ, PLÁNU A TESTŮ
 - Výsledek Cermat testu ukládá také známku kapitoly a je ověřen zpětným načtením uložených dat.
 - Automatické spuštění testu po nastavení známky 1 zůstává aktivní; chyba ukládání už nepřeruší jeho spuštění.
 - Celý plán Cermat trvá tři měsíce.
+
+
+V39 – ČASOVAČ S PAUZOU A SOUČTEM ČASU
+- Časovač lze pozastavit a později obnovit; pozastavená doba se nezapočítává.
+- Ukončení uloží celou odpracovanou dobu včetně předchozích částí před pauzou.
+- U každého tématu se zobrazuje součet všech dokončených měření.
+- U každého předmětu se zobrazuje součet všech jeho měření.
+- Opakovaná měření se sčítají a souhrny se po ukončení okamžitě aktualizují.

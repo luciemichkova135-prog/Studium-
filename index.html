@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="cs">
 <head>
-<meta name="app-version" content="38">
+<meta name="app-version" content="39">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2459c7"><meta name="description" content="Osobní offline studijní přehled matematiky, fyziky a chemie.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
   <button class="back" id="topicBack">← Zpět na kapitolu</button><div class="page-heading"><p class="eyebrow" id="topicCrumb"></p><h1 id="topicTitle"></h1><p class="muted">Oddělujeme vlastní odhad od toho, co prokážeš v testech.</p></div>
   <div class="panel mastery-panel"><div class="section-head"><div><p class="eyebrow">MŮJ ODHAD ZNALOSTÍ</p><h2 id="masteryLabel">Můj odhad: 5 / 5</h2></div><div class="mastery-number" id="masteryNumber">5</div></div><input id="masterySlider" type="range" min="1" max="5" step="1" value="5"><button class="text-button" id="toggleTopicBookmark">☆ Přidat do oblíbených</button><div class="scale-labels"><span>5 · Neumím</span><span>1 · Výborně</span></div><p id="masteryDescription" class="muted small"></p></div>
   <div class="panel evidence-panel"><div class="section-head"><div><p class="eyebrow">OVĚŘENÉ ZNALOSTI</p><h2>Výsledek testů</h2></div></div><div id="provenStatus" class="muted small">Zatím nemáš výsledek testu pro toto téma.</div></div>
-  <div class="panel timer-panel"><div class="section-head"><div><p class="eyebrow">SOUSTŘEDĚNÍ</p><h2>Časovač studia</h2></div><div class="timer-clock" id="timerDisplay">00:00:00</div></div><p class="muted small" id="timerStatus">Změř si skutečný čas věnovaný tomuto tématu.</p><div class="action-row"><button class="primary" id="timerStart">▶ Spustit</button><button class="secondary" id="timerStop" disabled>■ Ukončit a uložit</button></div></div>
+  <div class="panel timer-panel"><div class="section-head"><div><p class="eyebrow">SOUSTŘEDĚNÍ</p><h2>Časovač studia</h2></div><div class="timer-clock" id="timerDisplay">00:00:00</div></div><p class="muted small" id="timerStatus">Změř si skutečný čas věnovaný tomuto tématu.</p><div class="action-row"><button class="primary" id="timerStart">▶ Spustit</button><button class="secondary" id="timerPause" disabled>Ⅱ Pozastavit</button><button class="secondary" id="timerStop" disabled>■ Ukončit a uložit</button></div><div class="timer-totals" id="timerTotals"><div><span>Celkem toto téma</span><b>00:00:00</b></div><div><span>Celkem předmět</span><b>00:00:00</b></div></div></div>
   <div class="tabs" id="topicTabs"><button class="selected" data-tab="overview">Přehled</button><button data-tab="theory">Vysvětlení</button><button data-tab="examples">Ukázkové příklady</button><button data-tab="note">Moje poznámky</button><button data-tab="practice">Procvičování</button></div>
   <div class="panel tab-content" id="tabContent"></div>
   <div class="action-row"><button class="primary" id="studyDone">✓ Zaznamenat studium</button><button class="secondary" id="topicBack2">Zpět</button></div>
