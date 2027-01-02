@@ -637,42 +637,88 @@ document.addEventListener('click',function(event){
   try{renderHome();showView('homeView');}catch(error){console.error('Home navigation error:',error);}
  }
 },true);
-// V42: přizpůsobitelné pořadí panelů a nástrojů v sekci Nástroje.
+// V48: dlouhé podržení otevře editor pořadí; položky lze přetahovat a uložit.
 function initToolsReordering(){
  const root=document.getElementById('toolsView');
  if(!root)return;
  const groups=[
-  {parent:root,selector:':scope > .panel',key:'toolsPanelOrder',prefix:'panel'},
-  {parent:root.querySelector('.learning-grid'),selector:':scope > div',key:'toolsCardOrder',prefix:'card'}
+  {parent:root,selector:':scope > .panel',key:'toolsPanelOrder',prefix:'panel',name:'Nástroje na stránce'},
+  {parent:root.querySelector('.learning-grid'),selector:':scope > div',key:'toolsCardOrder',prefix:'card',name:'Nástroje studijního centra'}
  ];
+ const getTitle=(item,index)=>{
+  const heading=item.querySelector(':scope > h2, :scope > h3');
+  return (heading?.textContent||'Nástroj '+(index+1)).trim();
+ };
  groups.forEach(group=>{
-  const parent=group.parent;
-  if(!parent)return;
-  let items=[...parent.querySelectorAll(group.selector)];
+  if(!group.parent)return;
+  let items=[...group.parent.querySelectorAll(group.selector)];
   items.forEach((item,index)=>{if(!item.dataset.reorderId)item.dataset.reorderId=group.prefix+'-'+index;});
-  let saved=[];
-  try{saved=JSON.parse(getWorkspaceItem(group.key)||'[]');}catch(e){saved=[];}
+  let saved=[];try{saved=JSON.parse(getWorkspaceItem(group.key)||'[]');}catch(e){saved=[];}
   if(Array.isArray(saved)&&saved.length){
    const rank=new Map(saved.map((id,i)=>[id,i]));
    items.sort((a,b)=>(rank.get(a.dataset.reorderId)??999)-(rank.get(b.dataset.reorderId)??999));
-   items.forEach(item=>parent.appendChild(item));
+   items.forEach(item=>group.parent.appendChild(item));
   }
-  function persist(){
-   setWorkspaceItem(group.key,JSON.stringify([...parent.querySelectorAll(group.selector)].map(el=>el.dataset.reorderId)));
-  }
-  items=[...parent.querySelectorAll(group.selector)];
-  items.forEach(item=>{
-   if(item.querySelector(':scope > .reorder-controls'))return;
-   const controls=document.createElement('div');
-   controls.className='reorder-controls';
-   const label=document.createElement('span');label.textContent='Pořadí';
-   const up=document.createElement('button');up.type='button';up.className='reorder-button';up.textContent='↑';up.title='Přesunout výše';up.setAttribute('aria-label','Přesunout výše');
-   const down=document.createElement('button');down.type='button';down.className='reorder-button';down.textContent='↓';down.title='Přesunout níže';down.setAttribute('aria-label','Přesunout níže');
-   up.addEventListener('click',()=>{const prev=item.previousElementSibling;if(prev&&prev.matches(group.selector)){parent.insertBefore(item,prev);persist();}});
-   down.addEventListener('click',()=>{const next=item.nextElementSibling;if(next&&next.matches(group.selector)){parent.insertBefore(next,item);persist();}});
-   controls.append(label,up,down);item.insertBefore(controls,item.firstChild);
-  });
+  group.parent.dataset.reorderGroup=group.key;
  });
+ let modal=null;
+ function closeModal(){if(modal){modal.remove();modal=null;}}
+ function openEditor(group){
+  closeModal();
+  const list=[...group.parent.querySelectorAll(group.selector)];
+  const overlay=document.createElement('div');overlay.className='order-editor-overlay';
+  const dialog=document.createElement('div');dialog.className='order-editor';dialog.setAttribute('role','dialog');dialog.setAttribute('aria-modal','true');
+  const heading=document.createElement('h2');heading.textContent='Upravit pořadí';
+  const hint=document.createElement('p');hint.className='muted small';hint.textContent='Podrž položku a přetáhni ji na požadované místo.';
+  const ul=document.createElement('div');ul.className='order-editor-list';
+  list.forEach((item,index)=>{
+   const row=document.createElement('div');row.className='order-editor-item';row.draggable=false;row.dataset.reorderId=item.dataset.reorderId;row.dataset.index=String(index);
+   const grip=document.createElement('span');grip.className='order-editor-grip';grip.textContent='⠿';grip.setAttribute('aria-hidden','true');
+   const name=document.createElement('span');name.className='order-editor-name';name.textContent=getTitle(item,index);
+   row.append(grip,name);ul.appendChild(row);
+  });
+  let dragging=null;
+  ul.addEventListener('pointerdown',e=>{const row=e.target.closest('.order-editor-item');if(!row)return;dragging=row;row.classList.add('is-dragging');try{row.setPointerCapture(e.pointerId);}catch(_){};});
+  ul.addEventListener('pointermove',e=>{
+   if(!dragging)return;
+   const over=document.elementFromPoint(e.clientX,e.clientY)?.closest('.order-editor-item');
+   if(!over||over===dragging)return;
+   const r=over.getBoundingClientRect();
+   ul.insertBefore(dragging,e.clientY<r.top+r.height/2?over:over.nextSibling);
+  });
+  const stopDrag=()=>{if(dragging){dragging.classList.remove('is-dragging');dragging=null;}};
+  ul.addEventListener('pointerup',stopDrag);ul.addEventListener('pointercancel',stopDrag);
+  const actions=document.createElement('div');actions.className='order-editor-actions';
+  const cancel=document.createElement('button');cancel.type='button';cancel.className='secondary';cancel.textContent='Zrušit';cancel.addEventListener('click',closeModal);
+  const save=document.createElement('button');save.type='button';save.className='primary';save.textContent='Uložit';
+  save.addEventListener('click',()=>{
+   const ordered=[...ul.querySelectorAll('.order-editor-item')].map(row=>row.dataset.reorderId);
+   const rank=new Map(ordered.map((id,i)=>[id,i]));
+   const current=[...group.parent.querySelectorAll(group.selector)].sort((a,b)=>(rank.get(a.dataset.reorderId)??999)-(rank.get(b.dataset.reorderId)??999));
+   current.forEach(item=>group.parent.appendChild(item));
+   setWorkspaceItem(group.key,JSON.stringify(ordered));
+   closeModal();
+  });
+  actions.append(cancel,save);dialog.append(heading,hint,ul,actions);overlay.appendChild(dialog);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)closeModal();});
+  document.body.appendChild(overlay);modal=overlay;
+ }
+ // Long press on a panel opens the panel-order list; long press inside the study grid opens its card list.
+ let pressTimer=null,pressTarget=null;
+ root.addEventListener('pointerdown',e=>{
+  if(e.target.closest('button,input,textarea,select,a,label,.order-editor-overlay'))return;
+  const card=e.target.closest('.learning-grid > div');
+  let panel=e.target.closest('.panel');
+  if(panel&&panel.parentElement!==root)panel=null;
+  const target=card||panel;
+  if(!target)return;
+  const group=groups.find(g=>g.parent&&(g.parent===target.parentElement));
+  if(!group)return;
+  pressTarget=target;
+  pressTimer=setTimeout(()=>{pressTimer=null;openEditor(group);},650);
+ });
+ const cancelPress=()=>{if(pressTimer){clearTimeout(pressTimer);pressTimer=null;}pressTarget=null;};
+ root.addEventListener('pointerup',cancelPress);root.addEventListener('pointercancel',cancelPress);root.addEventListener('pointermove',e=>{if(pressTimer&&pressTarget){const r=pressTarget.getBoundingClientRect();if(e.clientX<r.left-12||e.clientX>r.right+12||e.clientY<r.top-12||e.clientY>r.bottom+12)cancelPress();}});
 }
 // V42: příprava na přijímací zkoušky z matematiky a českého jazyka.
 examNotes.entranceMathTarget=examNotes.entranceMathTarget??45;

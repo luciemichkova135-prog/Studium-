@@ -1,4 +1,4 @@
-const CACHE="moje-studium-v47-cermat-start-nav";
+const CACHE="moje-studium-v48-drag-reorder";
 const SETTINGS_CACHE="moje-studium-settings";
 const FILES=["./","./index.html","./style.css","./app.js","./curriculum.json","./manifest.webmanifest","./icon.svg"];
 const MODE_URL=new URL("__network_mode__",self.registration.scope).href;
