@@ -588,3 +588,45 @@ document.addEventListener('click',function(event){
 },true);
 // Spusť aplikaci až po definici všech rozšíření, aby žádný inicializační hook nepřišel pozdě.
 init().then(()=>{refreshStudySpaceUI();renderLearningCenter();renderBookmarks();renderFormulas();}).catch(()=>{$("#totalCounts").textContent="Nepodařilo se načíst studijní osnovu. Otevři aplikaci přes webový server.";});
+
+// V40: příprava na přijímací zkoušky z matematiky a českého jazyka.
+examNotes.entranceMathTarget=examNotes.entranceMathTarget??45;
+examNotes.entranceMathLatest=examNotes.entranceMathLatest??'';
+examNotes.entranceMath=examNotes.entranceMath??'';
+examNotes.entranceCzechTarget=examNotes.entranceCzechTarget??45;
+examNotes.entranceCzechLatest=examNotes.entranceCzechLatest??'';
+examNotes.entranceCzech=examNotes.entranceCzech??'';
+function renderEntranceExamPrep(){
+  const fields={
+    entranceMathTarget:examNotes.entranceMathTarget,
+    entranceMathLatest:examNotes.entranceMathLatest,
+    entranceMathNotes:examNotes.entranceMath,
+    entranceCzechTarget:examNotes.entranceCzechTarget,
+    entranceCzechLatest:examNotes.entranceCzechLatest,
+    entranceCzechNotes:examNotes.entranceCzech
+  };
+  Object.entries(fields).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.value=value??'';});
+}
+function saveEntranceExamPrep(kind){
+  const prefix=kind==='math'?'entranceMath':'entranceCzech';
+  const target=document.getElementById(prefix+'Target');
+  const latest=document.getElementById(prefix+'Latest');
+  const notes=document.getElementById(prefix+'Notes');
+  const status=document.getElementById('entranceSavedStatus');
+  if(!target||!latest||!notes)return;
+  const t=Number(target.value);
+  const l=latest.value.trim()===''?'':Number(latest.value);
+  if(!Number.isFinite(t)||t<0||t>50||(l!==''&&(!Number.isFinite(l)||l<0||l>50))){
+    if(status)status.textContent='Zadej skóre v rozmezí 0 až 50 bodů.';
+    return;
+  }
+  examNotes[prefix+'Target']=t;
+  examNotes[prefix+'Latest']=l;
+  examNotes[prefix]=notes.value;
+  saveLearningData();
+  if(status)status.textContent=(kind==='math'?'Matematika':'Český jazyk')+': cílové skóre, poslední výsledek a poznámky byly uloženy.';
+}
+document.getElementById('saveEntranceMath')?.addEventListener('click',()=>saveEntranceExamPrep('math'));
+document.getElementById('saveEntranceCzech')?.addEventListener('click',()=>saveEntranceExamPrep('czech'));
+const _renderLearningCenterV40=renderLearningCenter;
+renderLearningCenter=function(){_renderLearningCenterV40();renderEntranceExamPrep();};
